@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T18:00:06Z",
-  "generated_local": "2026-12-14 04:00 Australia/Brisbane",
+  "generated_at": "2026-12-13T18:03:26Z",
+  "generated_local": "2026-12-14 04:03 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2035,
+  "spoken_wav_count": 2058,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 703,
-      "pending": 2316,
+      "ready": 726,
+      "pending": 2293,
       "keep_uk": 73,
-      "pct": 23.3,
+      "pct": 24.0,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 703,
-          "pending": 2316,
+          "ready": 726,
+          "pending": 2293,
           "keep_uk": 73,
-          "pct": 23.3,
+          "pct": 24.0,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Skif."
             },
             {
-              "sid": "43910",
-              "en_text": "I wanted to talk about Squint."
+              "sid": "45493",
+              "en_text": "Alright, I’ll leave you to it."
             },
             {
-              "sid": "32968",
-              "en_text": "I gave it some thought, and I’m not doing it."
+              "sid": "35162",
+              "en_text": "Alright, I’ll do it. But no vodka as payment."
             },
             {
               "sid": "51566",
@@ -4779,85 +4779,85 @@
             },
             {
               "sid": "48813",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Move out of my way. Take a break, soldier."
             },
             {
               "sid": "48814",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m a friendly. Captain Senkevych sent me."
             },
             {
               "sid": "48816",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Easy now. I’m just a stalker. What happened here?"
             },
             {
               "sid": "48834",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for Shterev. Where is he?"
             },
             {
               "sid": "48835",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did you end up here, Lieutenant?"
             },
             {
               "sid": "48836",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why didn't you leave? You know where the exit is."
             },
             {
               "sid": "48840",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "\"Titmouse,\" Lieutenant. I'm not your enemy."
             },
             {
               "sid": "48842",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "At least one."
             },
             {
               "sid": "48843",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Shterev, Lieutenant. I just need him."
             },
             {
               "sid": "48845",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "We're on the same side."
             },
             {
               "sid": "48848",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Shterev?"
             },
             {
               "sid": "48851",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Too bad, Lieutenant..."
             },
             {
               "sid": "48852",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Don't get worked up. Let's talk."
             },
             {
               "sid": "48866",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Lieutenant, wake up! I’ve got something that’ll help you come to your senses."
             },
@@ -5397,25 +5397,25 @@
             },
             {
               "sid": "50059",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Where’s your commander? Is he alive?"
             },
             {
               "sid": "50062",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for Shterev. Have you found him?"
             },
             {
               "sid": "50066",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here. Help yourself."
             },
             {
               "sid": "50068",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t even have enough for myself."
             },
@@ -5541,7 +5541,7 @@
             },
             {
               "sid": "50334",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your commander saw me and went straight for the gun. So, no."
             },
@@ -7869,7 +7869,7 @@
             },
             {
               "sid": "54449",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yeah. And inside, there was a really good gun."
             },
@@ -15693,13 +15693,13 @@
             },
             {
               "sid": "69415",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not just him. Unknowns on Azimuth took out the Ward before I arrived."
             },
             {
               "sid": "69416",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Foma was with them. He tried to kill me, Strider."
             },
@@ -15711,7 +15711,7 @@
             },
             {
               "sid": "69418",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need to get to Icarus, and the sooner the better. Faust had a reason to leave the island just now."
             },

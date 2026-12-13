@@ -15,10 +15,10 @@
   "groups": [
     {
       "id": "skif",
-      "title": "Skif (player)",
+      "title": "Player",
       "priority": 1,
       "speakers": ["pc"],
-      "notes": "Protagonist. Highest visibility; finish first."
+      "notes": "Skif — player character. Highest visibility; finish first."
     },
     {
       "id": "english_bandits",

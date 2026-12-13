@@ -17,7 +17,7 @@
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="topnav">
   <a class="mark" href="index.html">Voices of the <span>Zone</span></a>
-  <nav aria-label="Primary"><a href="index.html">Briefing</a><a href="characters.html">Characters</a><a href="progress/index.html">Samples</a><a href="field-notes.html" class="active" aria-current="page">Field notes</a></nav>
+  <nav aria-label="Primary"><a href="index.html">Briefing</a><a href="characters.html">Characters</a><a href="progress/index.html">Samples</a><a href="voice-guide.html">Voice guide</a><a href="field-notes.html" class="active" aria-current="page">Field notes</a></nav>
 </header>
 <main id="main">
 <section class="page-hero">
@@ -29,7 +29,7 @@
     </nav>
     <div class="stamp-row">
       <span class="chip live">Archive</span>
-      <span class="chip">Updated 2026-12-13 17:29 Australia/Brisbane</span>
+      <span class="chip">Updated 2026-12-14 00:55 Australia/Brisbane</span>
     </div>
     <h1 class="brand" style="font-size:clamp(2rem,6vw,3.6rem)">Field<em>notes</em></h1>
     <p class="lede">Wins, failures, and the method we are running now — so we do not repeat the dead ends.</p>
@@ -95,10 +95,14 @@
     <dl class="method">
       <div class="method-row"><dt>Engine</dt><dd>Chatterbox</dd></div>
       <div class="method-row"><dt>Timbre</dt><dd>Canonical dry UA profile (never EN lock)</dd></div>
-      <div class="method-row"><dt>Cadence</dt><dd>Soft guide from vanilla EN active duration when _en.wav exists</dd></div>
+      <div class="method-row"><dt>Cadence</dt><dd>EN active duration soft guide + word-count floor</dd></div>
       <div class="method-row"><dt>Not UA length</dt><dd>Matching Ukrainian timing leaked pauses — abandoned</dd></div>
-      <div class="method-row"><dt>Internal gaps</dt><dd>Compress holes over ~0.16s</dd></div>
+      <div class="method-row"><dt>Sentence pauses</dt><dd>After . ~0.7s; after ? ~0.6s; avoid 2–4s</dd></div>
+      <div class="method-row"><dt>Edges</dt><dd>Lead/tail pad so first/last consonants aren’t clipped</dd></div>
+      <div class="method-row"><dt>Internal gaps</dt><dd>Crush only holes &gt; ~1.2s; keep a ~0.55s breath</dd></div>
+      <div class="method-row"><dt>Pronunciation</dt><dd>SIRCAA spoken as SIRCA (on-screen spelling unchanged)</dd></div>
       <div class="method-row"><dt>Verify</dt><dd>Whisper word check; retry on drops or far EN cadence</dd></div>
+      <div class="method-row"><dt>Quality bible</dt><dd><a href="voice-guide.html">Voice guide</a> — symptom → check for every bad take</dd></div>
     </dl>
   </div>
 </section>
@@ -107,13 +111,14 @@
   <h2>Audio from GitHub</h2>
   <p class="sub">Embedded base64 MP3 samples play once the HTML is open — including from this private repo. Separate raw.githubusercontent.com MP3 links still need auth. Full wav trees stay off GitHub.</p>
   <p><a class="btn primary" href="characters.html">Review characters</a>
+     <a class="btn ghost" href="voice-guide.html">Voice guide</a>
      <a class="btn ghost" href="docs/PROJECT.md">Raw markdown</a></p>
 </section>
 </main>
 
 <footer class="site-foot" role="contentinfo">
-  Private archive · Spoken wavs on disk: 2264 ·
-  Updated <span id="gen">2026-12-13 17:29 Australia/Brisbane</span>
+  Private archive · Spoken wavs on disk: 3062 ·
+  Updated <span id="gen">2026-12-14 00:55 Australia/Brisbane</span>
   · Samples play from embedded audio · Vanilla paks untouched
 </footer>
 </div>

@@ -1,0 +1,153 @@
+# Voices of the Zone — Voice Guide
+
+**Canonical reference for synthesis + review.**  
+Code path: `v5_cosyvoice/speak_all.py` loads these rules as constants / rewrites.  
+When a line sounds wrong, use the **Symptom → check** table below before changing knobs.
+
+Last updated: 2026-12-14 (Australia/Brisbane)
+
+---
+
+## 1. Goals (pass / fail)
+
+A Spoken line is good when:
+
+1. **Timbre** sounds like the Ukrainian character (Zone voice), not a UK/US casting swap.
+2. **Words** are complete — no chewed first consonant, no cut-off last word.
+3. **Pace** feels like natural English; not UA pause holes, not glued rush.
+4. **Sentence endings** breathe briefly after `.` / `?` / `!` (about half a second to one second).
+5. **Names / Zone terms** use the pronunciation table — display spelling can stay vanilla.
+
+Fail any of those → do not mark the character done; redo the sid.
+
+---
+
+## 2. Pronunciation (spoken spelling)
+
+Display text on the listen site stays vanilla. TTS + Whisper verify use the spoken form.
+
+| Written | Spoken | Notes |
+|---------|--------|--------|
+| SIRCAA | **SIRCA** | Drop the trailing “AA” syllable. |
+
+Add new rows here **and** in `speak_all._PRONOUNCE` together. Never change only one side.
+
+---
+
+## 3. Pausing (reading guide → pipeline)
+
+Pitch rise/drop is **not** controllable in Chatterbox. We approximate with **gap length** after sentence chunks and by not crushing natural breaths.
+
+### After a period (`.`)
+
+- **Length:** clear brief breath — roughly **0.5–1 s** (pipeline: `PERIOD_GAP_S ≈ 0.70`).
+- Slightly longer (toward **1–2 s**) only when the next sentence is a clear topic shift — do **not** make this the default.
+- Stretch the final word slightly in performance when possible; never invent 2–4 s dead air.
+
+### After a question mark (`?`)
+
+- **Length:** roughly **0.5–1 s** (pipeline: `QUESTION_GAP_S ≈ 0.60`).
+- Gives the listener a beat to register the question.
+
+### After `!`
+
+- Similar short breath (`EXCLAIM_GAP_S ≈ 0.55`).
+
+### Quick tips (natural flow)
+
+- **Don’t drag pauses:** 2–4 s in normal reading sounds hesitant / choppy.
+- **Reset breath** at sentence endings so the model doesn’t run out of air mid-thought.
+- **Internal mid-clause holes** from the model: crush only absurd gaps (`MAX_INTERNAL_GAP_S ≈ 1.2`); when crushing, keep ~0.55 s breath.
+
+### What we do **not** do
+
+- Match Ukrainian file length (leaks UA pauses into English).
+- Lock speaker to English vanilla (pulls wrong casting).
+- Expect pitch contours from TTS — review for gap + wording only.
+
+---
+
+## 4. Edges & clipping
+
+| Symptom | Likely cause | Fix / check |
+|---------|----------------|-------------|
+| Half the first word missing | Aggressive trim / player starts hot | `trim_and_pad` pad ≥ ~95 ms; `EDGE_LEAD_MS`; softer thresh (~−48 dB) |
+| Last word incomplete / cut | Token budget too tight; EN cadence shorter than words need | `cadence_with_word_floor`; raise `max_steps` headroom; `EDGE_TAIL_MS` |
+| Words glued across sentences | Gaps crushed too hard | Raise `MAX_INTERNAL_GAP_S`; use `gap_after_phrase` in `assemble` |
+| Mid-sentence empty hole | Old UA length-lock / line-local UA silence | Confirm lock is `canonical_dry_{speaker}.wav`; no UA duration lock |
+| Sounds hesitant / stop-start | Gaps too long (2–4 s) | Lower period/question gaps; don’t pad topic-shift by default |
+| Wrong accent / casting | EN speaker lock | Timbre must stay UA profile |
+| SIRCAA said as “sir-cah-ah” | Missing pronounce rewrite | Confirm `prep_english_text` → SIRCA; redo sid |
+| Whisper “missing” a name | ASR miss, not always a bad take | Listen; names often false alarms |
+| Pain / laugh invented by TTS | Should have kept UA | `should_keep_uk_original` / combat stems |
+
+---
+
+## 5. Cadence (EN soft guide)
+
+1. If vanilla `_en.wav` exists → use its **active speech** duration as a soft target.
+2. Apply a **word-count floor** so a truncated EN ref cannot starve the take.
+3. Score takes: prefer complete wording first, then closeness to cadence.
+4. Never paste Ukrainian silence structure into English.
+
+---
+
+## 6. Pipeline map (where the guide lives in code)
+
+| Stage | Module / function | Guide section |
+|-------|-------------------|---------------|
+| Text prep | `prep_english_text`, `_PRONOUNCE` | §2 Pronunciation; ellipsis → period |
+| Chunking | `english_chunks` | §3 sentence boundaries for pauses |
+| Token budget | `bounds_for_english`, `cadence_with_word_floor` | §5 Cadence; §4 endings |
+| Generate | `generate_phrases` | §1 wording complete |
+| Glue | `assemble` + `gap_after_phrase` | §3 Pausing |
+| Gap crush | `compress_internal_gaps` | §3 tips / mid-clause holes |
+| Edges | `protect_edges`, `trim_and_pad` | §4 clipping |
+| Verify | Whisper + `score_take` | §1 + §4 ASR notes |
+| Keep UA | `should_keep_uk_original` | Non-speech policy |
+| Redo | `redo_spoken_sids.py` | Re-apply full guide after rule changes |
+
+Constants live at the top of `speak_all.py` and must stay aligned with this document.
+
+---
+
+## 7. Review checklist (per line / per character)
+
+Listen with the line text open:
+
+- [ ] First phoneme audible (no clipped onset)
+- [ ] Last word finishes
+- [ ] Brief breath after `.` / `?` — not glued, not a long stall
+- [ ] No mid-clause dead air
+- [ ] Timbre still Zone / UA character
+- [ ] Pronunciations match §2
+- [ ] Non-speech lines still Ukrainian originals
+
+If several lines share one symptom → fix the **guide/code rule**, then batch-redo those sids. Do not one-off-edit wavs.
+
+---
+
+## 8. When rules change
+
+1. Update **this file** first (symptoms + tables).
+2. Mirror numbers / rewrites in `speak_all.py`.
+3. Rebuild field-notes / listen site (`build_character_progress.py`).
+4. `redo_spoken_sids.py` for affected sids (e.g. all SIRCAA lines after §2 change).
+5. Note the date at the top of this guide.
+
+---
+
+## Sources (pause craft)
+
+Human reading cues adapted for TTS gap control:
+
+- Period / question pause lengths and “don’t drag 2–4 s” — adult literacy / presentation pause practice.
+- Pitch cues documented for humans; **not** applied in Chatterbox (gaps only).
+
+## Related tooling reviewed
+
+**[WindChimeEcho/read-bridge](https://github.com/WindChimeEcho/read-bridge)** (language-learning reader):
+
+- **Not a TTS quality stack.** Playback is Web Speech / Android system TTS / stub Volcengine — no neural VO pipeline, no pause craft, no pronunciation lexicon we can lift into Chatterbox.
+- **Worth borrowing:** English sentence boundary detection via [`sbd`](https://www.npmjs.com/package/sbd) so abbreviations (`Dr.`, `p.m.`, `Capt.`) don’t fake a sentence end and inject a period-gap. Mirrored in `speak_all.english_chunks` with abbreviation protection.
+- **Not worth adopting:** their AI “sentence analysis” prompts (reading comprehension), UI reader chrome, or swapping our engine for system TTS.

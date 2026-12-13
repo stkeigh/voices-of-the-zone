@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Pauses, pronunciation, clipping, and cadence rules for Spoken English review.">
+<meta name="color-scheme" content="dark">
+<title>Voice guide — Voices of the Zone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/zone.css">
+<script defer src="assets/site.js"></script>
+</head>
+<body class="zone">
+<div class="fog" aria-hidden="true"></div>
+<div class="shell">
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topnav">
+  <a class="mark" href="index.html">Voices of the <span>Zone</span></a>
+  <nav aria-label="Primary"><a href="index.html">Briefing</a><a href="characters.html">Characters</a><a href="progress/index.html">Samples</a><a href="voice-guide.html" class="active" aria-current="page">Voice guide</a><a href="field-notes.html">Field notes</a></nav>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="hero-bg" role="img" aria-label="Zone landscape"></div>
+  <div class="hero-inner">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Briefing</a><span aria-hidden="true">/</span>
+      <span aria-current="page">Voice guide</span>
+    </nav>
+    <div class="stamp-row">
+      <span class="chip live">Living doc</span>
+      <span class="chip">Updated 2026-12-14 00:55 Australia/Brisbane</span>
+    </div>
+    <h1 class="brand" style="font-size:clamp(2rem,6vw,3.6rem)">Voice<em>guide</em></h1>
+    <p class="lede">Canonical rules for synthesis and review. When a line sounds wrong, use Symptom → check before changing knobs.</p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Pass / fail</h2>
+  <p class="sub">Source of truth also on disk as <a href="docs/VOICE_GUIDE.md"><code>docs/VOICE_GUIDE.md</code></a>. Pipeline constants in <code>speak_all.py</code> must match.</p>
+  <div class="panel">
+    <ol>
+      <li><b>Timbre</b> — Zone / Ukrainian character, not a UK/US casting swap.</li>
+      <li><b>Words complete</b> — no chewed first consonant, no cut-off last word.</li>
+      <li><b>Pace</b> — natural English; not UA pause holes, not glued rush.</li>
+      <li><b>Sentence endings</b> — brief breath after . ? ! (~0.5–1 s).</li>
+      <li><b>Pronunciation</b> — spoken forms below; display spelling can stay vanilla.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Pronunciation</h2>
+  <div class="panel">
+    <table class="lines">
+      <thead><tr><th>Written</th><th>Spoken</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>SIRCAA</td><td><b>SIRCA</b></td><td>Drop the trailing AA syllable</td></tr>
+      </tbody>
+    </table>
+    <p class="sub" style="margin-top:0.75rem">Add rows here <b>and</b> in <code>speak_all._PRONOUNCE</code> together.</p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Pausing</h2>
+  <p class="sub">Pitch rise/drop is not controllable in Chatterbox — we use gap length after sentence chunks.</p>
+  <div class="grid-2">
+    <div class="panel">
+      <h3>After .</h3>
+      <ul>
+        <li>~0.5–1 s breath (pipeline ~0.70 s).</li>
+        <li>Toward 1–2 s only on a clear topic shift — not the default.</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>After ? / !</h3>
+      <ul>
+        <li>? ~0.5–1 s (pipeline ~0.60 s).</li>
+        <li>! short breath (~0.55 s).</li>
+        <li>Never drag 2–4 s in normal reading.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Symptom → check</h2>
+  <div class="panel">
+    <table class="lines">
+      <thead><tr><th>Symptom</th><th>Likely cause</th><th>Fix / check</th></tr></thead>
+      <tbody>
+        <tr><td>Half the first word missing</td><td>Aggressive trim / hot start</td><td>trim pad ≥ ~95 ms; EDGE_LEAD; softer thresh</td></tr>
+        <tr><td>Last word incomplete</td><td>Token budget / short EN ref</td><td>cadence word floor; max_steps headroom; EDGE_TAIL</td></tr>
+        <tr><td>Words glued across sentences</td><td>Gaps crushed too hard</td><td>MAX_INTERNAL_GAP; gap_after_phrase</td></tr>
+        <tr><td>Mid-sentence empty hole</td><td>UA length-lock / line-local silence</td><td>canonical_dry lock; no UA duration lock</td></tr>
+        <tr><td>Hesitant / stop-start</td><td>Gaps too long (2–4 s)</td><td>Lower period/question gaps</td></tr>
+        <tr><td>Wrong accent / casting</td><td>EN speaker lock</td><td>Timbre must stay UA profile</td></tr>
+        <tr><td>SIRCAA as sir-cah-ah</td><td>Missing pronounce rewrite</td><td>prep_english_text → SIRCA; redo sid</td></tr>
+        <tr><td>Whisper missing a name</td><td>ASR miss</td><td>Listen; names often false alarms</td></tr>
+        <tr><td>Invented pain / laugh</td><td>Should keep UA</td><td>should_keep_uk_original / combat stems</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Review checklist</h2>
+  <div class="panel">
+    <ul>
+      <li>First phoneme audible</li>
+      <li>Last word finishes</li>
+      <li>Brief breath after . / ? — not glued, not a long stall</li>
+      <li>No mid-clause dead air</li>
+      <li>Timbre still Zone / UA</li>
+      <li>Pronunciations match the table</li>
+      <li>Non-speech still Ukrainian originals</li>
+    </ul>
+    <p class="sub">Shared symptom across many lines → fix the rule, then batch-redo. Do not one-off-edit wavs.</p>
+  </div>
+  <p><a class="btn primary" href="characters/pc.html">Review Skif</a>
+     <a class="btn ghost" href="docs/VOICE_GUIDE.md">Markdown source</a>
+     <a class="btn ghost" href="field-notes.html">Field notes</a></p>
+</section>
+</main>
+
+<footer class="site-foot" role="contentinfo">
+  Private archive · Spoken wavs on disk: 3062 ·
+  Updated <span id="gen">2026-12-14 00:55 Australia/Brisbane</span>
+  · Samples play from embedded audio · Vanilla paks untouched
+</footer>
+</div>
+</body></html>

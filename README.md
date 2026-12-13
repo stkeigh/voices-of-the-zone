@@ -9,6 +9,8 @@ Ukrainian performances kept for timbre. English rebuilt to sound like the Zone �
 | [index.html](index.html) | Briefing |
 | [characters.html](characters.html) | Character list |
 | [characters/](characters/) | One page per character (Skif, bandits, …) |
+| [voice-guide.html](voice-guide.html) | Living quality bible (pauses, pronunciation, symptom→check) |
+| [docs/VOICE_GUIDE.md](docs/VOICE_GUIDE.md) | Same guide as markdown — source of truth for `speak_all.py` |
 | [field-notes.html](field-notes.html) | Wins, failures, method |
 | [progress/index.html](progress/index.html) | Field samples overview |
 | [assets/](assets/) | Zone UI + Chernobyl hero |

@@ -36,15 +36,19 @@
 |------|----------------|
 | Engine | Chatterbox |
 | Timbre | Canonical dry **UA** profile per speaker (never EN lock) |
-| Cadence | Soft guide from vanilla **EN** active duration when the `_en.wav` exists |
+| Cadence | Soft guide from vanilla **EN** active duration when `_en.wav` exists, with a word-count floor so short EN refs don't truncate endings |
 | English length | Not matched to UA (that leaked pauses). EN duration only as a soft budget |
-| Internal gaps | Compress > ~0.16s holes |
+| Sentence pauses | After `.` ~0.7s; after `?` ~0.6s; after `!` ~0.55s. Avoid 2–4s (sounds hesitant). Pitch drop/rise is not controllable in Chatterbox — we use gap length only |
+| Edge protect | Lead/tail silence + softer trim so first/last consonants aren't clipped |
+| Internal gaps | Only crush holes longer than ~1.2s; keep ~0.55s breath when crushing |
+| Pronunciation | `SIRCAA` spoken as **SIRCA** (display text unchanged) |
 | Non-speech | Copy `uk_orig_wav` unchanged |
 | Verify | Whisper content-word check; retry on drops or far EN cadence |
+| Quality bible | **[VOICE_GUIDE.md](VOICE_GUIDE.md)** — pass/fail, pauses, pronunciations, symptom→check. Pipeline constants must match. |
 
 ## Character plan
 
-See [CHARACTERS.md](CHARACTERS.md). Site UI: [`../index.html`](../index.html) (briefing), [`../characters.html`](../characters.html) (roster), [`../progress/index.html`](../progress/index.html) (samples).
+See [CHARACTERS.md](CHARACTERS.md). Site UI: [`../index.html`](../index.html) (briefing), [`../characters.html`](../characters.html) (roster), [`../voice-guide.html`](../voice-guide.html) (quality rules), [`../progress/index.html`](../progress/index.html) (samples).
 
 ## Playing audio from GitHub
 

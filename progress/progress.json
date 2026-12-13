@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T20:19:39Z",
-  "generated_local": "2026-12-14 06:19 Australia/Brisbane",
+  "generated_at": "2026-12-13T20:23:05Z",
+  "generated_local": "2026-12-14 06:23 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2762,
+  "spoken_wav_count": 2788,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1429,
-      "pending": 1590,
+      "ready": 1455,
+      "pending": 1564,
       "keep_uk": 73,
-      "pct": 47.3,
+      "pct": 48.2,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1429,
-          "pending": 1590,
+          "ready": 1455,
+          "pending": 1564,
           "keep_uk": 73,
-          "pct": 47.3,
+          "pct": 48.2,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "53492",
-              "en_text": "Care to discuss your students?"
+              "sid": "53895",
+              "en_text": "All right. I’ll do what I can."
             },
             {
-              "sid": "46012",
-              "en_text": "I want some coupons in exchange for your gun."
+              "sid": "51516",
+              "en_text": "Why did the zombies just walk right past you?"
             },
             {
               "sid": "51566",
@@ -279,7 +279,7 @@
             },
             {
               "sid": "21648",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Can you remind me who you are again?"
             },
@@ -3099,19 +3099,19 @@
             },
             {
               "sid": "45391",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I helped you with mutants. Are you going to give me something in return?"
             },
             {
               "sid": "45397",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need to go. Goodbye."
             },
             {
               "sid": "45401",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Strelok? Who’s that?"
             },
@@ -3129,7 +3129,7 @@
             },
             {
               "sid": "45409",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who was buried here? A partner of yours?"
             },
@@ -4317,49 +4317,49 @@
             },
             {
               "sid": "48139",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What happened to you?"
             },
             {
               "sid": "48140",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Need a little hair of the dog? You reek of booze."
             },
             {
               "sid": "48141",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry, I don’t have time for this."
             },
             {
               "sid": "48147",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hold onto the anti-rad."
             },
             {
               "sid": "48148",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here, have some vodka."
             },
             {
               "sid": "48149",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got a scientific medkit. It’ll flush those radionuclides out in no time."
             },
             {
               "sid": "48153",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I can’t help you."
             },
             {
               "sid": "48156",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re okay. What’s wrong?"
             },
@@ -4551,25 +4551,25 @@
             },
             {
               "sid": "48444",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I brought you some medicine. It’ll help with the radiation—and your failing health, too."
             },
             {
               "sid": "48445",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You asked for some vodka—here it is. Go see a doctor."
             },
             {
               "sid": "48446",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hold onto the meds—I’ll help with the radiation."
             },
             {
               "sid": "48451",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry, but I can’t do anything about your condition."
             },
@@ -5007,13 +5007,13 @@
             },
             {
               "sid": "49127",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "These are the men you served with?"
             },
             {
               "sid": "49130",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Can you tell me more about that?"
             },
@@ -5025,7 +5025,7 @@
             },
             {
               "sid": "49139",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry, for disturbing you. I have to go."
             },
@@ -5145,13 +5145,13 @@
             },
             {
               "sid": "49447",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What happened if you’re drinking alone?"
             },
             {
               "sid": "49449",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll leave you to it. See you around."
             },
@@ -5655,7 +5655,7 @@
             },
             {
               "sid": "50530",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You won’t be seeing them again. They're all dead."
             },
@@ -6417,7 +6417,7 @@
             },
             {
               "sid": "51938",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m sorry for your loss. I need to go now."
             },
@@ -9597,7 +9597,7 @@
             },
             {
               "sid": "58303",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry for your loss. I’ll leave you to it. See you around."
             },
@@ -15855,7 +15855,7 @@
             },
             {
               "sid": "69699",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found a stash of energy drinks in the Poppy Field. Your handiwork? Pretty useful."
             },

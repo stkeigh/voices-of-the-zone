@@ -43,7 +43,7 @@ Private work log for the Spoken English rebuild. Goal: keep Ukrainian **timbre a
 
 ## Character plan
 
-See [CHARACTERS.md](CHARACTERS.md). Progress UI: [`../progress/index.html`](../progress/index.html).
+See [CHARACTERS.md](CHARACTERS.md). Site UI: [`../index.html`](../index.html) (briefing), [`../characters.html`](../characters.html) (roster), [`../progress/index.html`](../progress/index.html) (samples).
 
 ## Playing audio from GitHub
 

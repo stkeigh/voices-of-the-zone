@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T18:36:37Z",
-  "generated_local": "2026-12-14 04:36 Australia/Brisbane",
+  "generated_at": "2026-12-13T18:40:01Z",
+  "generated_local": "2026-12-14 04:40 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2295,
+  "spoken_wav_count": 2319,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 962,
-      "pending": 2057,
+      "ready": 986,
+      "pending": 2033,
       "keep_uk": 73,
-      "pct": 31.9,
+      "pct": 32.7,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 962,
-          "pending": 2057,
+          "ready": 986,
+          "pending": 2033,
           "keep_uk": 73,
-          "pct": 31.9,
+          "pct": 32.7,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -46,8 +46,8 @@
               "en_text": "Here’s your shipment, take it."
             },
             {
-              "sid": "39085",
-              "en_text": "Looks like you owe money to half of the Zone."
+              "sid": "32968",
+              "en_text": "I gave it some thought, and I’m not doing it."
             },
             {
               "sid": "51566",
@@ -1071,25 +1071,25 @@
             },
             {
               "sid": "36230",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A wager, huh? Let’s do it."
             },
             {
               "sid": "36232",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why would you want to mess with this?"
             },
             {
               "sid": "36234",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Is someone paying you to hunt blind dogs?"
             },
             {
               "sid": "36236",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m too busy right now."
             },
@@ -1881,49 +1881,49 @@
             },
             {
               "sid": "40330",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Where do I find these collars?"
             },
             {
               "sid": "40332",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Can I help with something?"
             },
             {
               "sid": "40334",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you know anything about these collars?"
             },
             {
               "sid": "40336",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I have to go."
             },
             {
               "sid": "40341",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Nightingale is dead."
             },
             {
               "sid": "40343",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Beats me. I don’t work with him."
             },
             {
               "sid": "40345",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "He’s working on something else."
             },
             {
               "sid": "40347",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here’s what I’ve got."
             },
@@ -1941,7 +1941,7 @@
             },
             {
               "sid": "40353",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hold on, I’ll bring them in a bit."
             },
@@ -1983,7 +1983,7 @@
             },
             {
               "sid": "40601",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll do it. Let’s go."
             },
@@ -5673,7 +5673,7 @@
             },
             {
               "sid": "50617",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Have you seen a wounded stalker around here?"
             },
@@ -6291,55 +6291,55 @@
             },
             {
               "sid": "51809",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Quiet sent me. I’m looking for a psi-installation. I’ve got a couple of questions, since you’re the one who wants it."
             },
             {
               "sid": "51811",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need to find the stalker who went looking for the installation before me. Did he ever come here? Looking for help, maybe?"
             },
             {
               "sid": "51813",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why are you looking for a psi-installation?"
             },
             {
               "sid": "51815",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why are you working with Quiet? What’s in it for you?"
             },
             {
               "sid": "51818",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your price is high, of course… Alright, so where do I find him?"
             },
             {
               "sid": "51822",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re asking too much. I’ll find Peat without your help."
             },
             {
               "sid": "51825",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remind me how much you wanted for the info on the wounded stalker?"
             },
             {
               "sid": "51827",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’ll pay. Where’s Peat?"
             },
             {
               "sid": "51829",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re charging too much for nothing."
             },

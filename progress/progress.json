@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T19:48:14Z",
-  "generated_local": "2026-12-14 05:48 Australia/Brisbane",
+  "generated_at": "2026-12-13T19:51:38Z",
+  "generated_local": "2026-12-14 05:51 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2564,
+  "spoken_wav_count": 2592,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1231,
-      "pending": 1788,
+      "ready": 1259,
+      "pending": 1760,
       "keep_uk": 73,
-      "pct": 40.8,
+      "pct": 41.7,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1231,
-          "pending": 1788,
+          "ready": 1259,
+          "pending": 1760,
           "keep_uk": 73,
-          "pct": 40.8,
+          "pct": 41.7,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "80819",
-              "en_text": "Here are all the mutant parts."
+              "sid": "58745",
+              "en_text": "What are you going to do next?"
             },
             {
-              "sid": "86653",
-              "en_text": "Why do you need the emitter? Want to sell it?"
+              "sid": "67438",
+              "en_text": "No one sent me. Guess today’s your lucky day."
             },
             {
               "sid": "51566",
@@ -129,25 +129,25 @@
             },
             {
               "sid": "9855",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No coupons, how about some ammo?"
             },
             {
               "sid": "9857",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right, here’s your money. What now?"
             },
             {
               "sid": "9911",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No, someone else did it before me."
             },
             {
               "sid": "9918",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yeah, I did, and I might do you next."
             },
@@ -2127,7 +2127,7 @@
             },
             {
               "sid": "41276",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Nice try. How many suckers have you shaken down like this?"
             },
@@ -3885,7 +3885,7 @@
             },
             {
               "sid": "47072",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Nah, I’ll pass on the bread."
             },
@@ -4941,13 +4941,13 @@
             },
             {
               "sid": "49047",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What will you owe me for?"
             },
             {
               "sid": "49049",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Well, whatever. I have to go."
             },
@@ -7509,7 +7509,7 @@
             },
             {
               "sid": "53502",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Watch your mouth. What are you doing here? You've got one chance to explain yourself."
             },
@@ -9801,31 +9801,31 @@
             },
             {
               "sid": "58716",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How can he be a Monolithian? He’s got the same uniform as you."
             },
             {
               "sid": "58719",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let me see what I can do."
             },
             {
               "sid": "58722",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No, guys. You’re on your own here."
             },
             {
               "sid": "58743",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I was just doing what he asked me to."
             },
             {
               "sid": "58745",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What are you going to do next?"
             },
@@ -10209,25 +10209,25 @@
             },
             {
               "sid": "59727",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’d love to know what for."
             },
             {
               "sid": "59760",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Choosing... Left."
             },
             {
               "sid": "59761",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let’s give it a try."
             },
             {
               "sid": "59762",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t like scams."
             },
@@ -10245,19 +10245,19 @@
             },
             {
               "sid": "59808",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve picked mine already."
             },
             {
               "sid": "59809",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. Take your pick."
             },
             {
               "sid": "59824",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Choosing... Right."
             },
@@ -10425,13 +10425,13 @@
             },
             {
               "sid": "60107",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I was just passing by. You can keep the collar."
             },
             {
               "sid": "60124",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Fine, I'll buy it. Even though it's a real rip-off."
             },
@@ -10983,25 +10983,25 @@
             },
             {
               "sid": "61279",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s this show of unrequited generosity all about?"
             },
             {
               "sid": "61282",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "We had a common enemy and we beat them together."
             },
             {
               "sid": "61284",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Cool off. I didn’t ask for this, all right?"
             },
             {
               "sid": "61286",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Without me you’d still be fighting Faust. I helped you and earned my share of the loot."
             },
@@ -14973,7 +14973,7 @@
             },
             {
               "sid": "67538",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Nothing from you."
             },

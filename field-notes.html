@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field notes — Voices of the Zone</title>
+<link rel="stylesheet" href="assets/zone.css">
+</head>
+<body class="zone">
+<div class="fog" aria-hidden="true"></div>
+<div class="shell">
+
+<header class="topnav">
+  <div class="mark">Voices of the <span>Zone</span></div>
+  <nav><a href="index.html">Briefing</a><a href="characters.html">Characters</a><a href="progress/index.html">Field samples</a><a href="field-notes.html" class="active">Field notes</a></nav>
+</header>
+<section class="page-hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-inner" style="position:relative;z-index:1">
+    <div class="stamp-row">
+      <span class="chip live">Archive</span>
+      <span class="chip">Updated 2026-12-13 15:22 Australia/Brisbane</span>
+    </div>
+    <h1 class="brand" style="font-size:clamp(2rem,6vw,3.6rem)">Field<em>notes</em></h1>
+    <p class="lede">Wins, failures, and the method we are running now — so we do not repeat the dead ends.</p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Mission</h2>
+  <p class="sub"><b>Voices of the Zone</b> — keep Ukrainian timbre and character, speak natural English (not a Cockney, Scottish, or American casting call), rebuild lip sync to the English audio. Local only. Vanilla GOG paks untouched; we ship zzzz_ override packs.</p>
+</section>
+
+<section class="section">
+  <h2>What we are doing</h2>
+  <div class="panel">
+    <ul>
+      <li>Inventory every voice line and mark keep-UA vs synthesize.</li>
+      <li>Synthesize speech with Chatterbox locked to a canonical dry Ukrainian profile for timbre.</li>
+      <li>Keep Ukrainian originals for non-speech: pain, effort, death, laughs, empty stage directions.</li>
+      <li>Exception: non-verbal / stage-laugh lines that still contain spoken English → synthesize.</li>
+      <li>Character by character — Skif (Player) first, then heavily English bandits.</li>
+      <li>Lip sync: reuse Unreal faces when timing fits; new ACL anims when English diverges.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Wins</h2>
+  <div class="grid-2">
+    <div class="panel">
+      <ul>
+        <li><b>Timbre lock works</b> — Zone-sounding voices, not imported casting.</li>
+        <li><b>Natural English flow</b> — dropping UA length lock fixed mid-sentence holes.</li>
+        <li><b>Keep-UA for grunts</b> — no invented pain voices.</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <ul>
+        <li><b>Honest inventory</b> — ~26k lines; only speech gets TTS.</li>
+        <li><b>Private listen site</b> — embedded samples for review.</li>
+        <li><b>Lip-sync probe path</b> — ready when English duration diverges.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Failures / dead ends</h2>
+  <div class="panel">
+    <ul>
+      <li>UA length lock / phrase stretching leaked Ukrainian pauses into English.</li>
+      <li>Line-local UA reference leaked that line’s silence pattern — use canonical dry profiles.</li>
+      <li>Broad combat stem matching wrongly kept spoken banter (“Taken cover!”).</li>
+      <li>Copying English vanilla grunts — wrong actor; always Ukrainian original for keep lines.</li>
+      <li>Bulk “Spoken all” before Skif was done burned GPU on low-visibility lines.</li>
+      <li>GitHub Pages on a private repo is a poor fit for private audio.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Current method</h2>
+  <div class="panel">
+    <dl class="method">
+      <div class="method-row"><dt>Engine</dt><dd>Chatterbox</dd></div>
+      <div class="method-row"><dt>Timbre</dt><dd>Canonical dry UA profile per speaker</dd></div>
+      <div class="method-row"><dt>English length</dt><dd>Free — not matched to UA</dd></div>
+      <div class="method-row"><dt>Internal gaps</dt><dd>Compress holes over ~0.16s</dd></div>
+      <div class="method-row"><dt>Non-speech</dt><dd>Copy uk_orig_wav unchanged</dd></div>
+      <div class="method-row"><dt>Verify</dt><dd>Whisper content-word check; retry on drops</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Audio from GitHub</h2>
+  <p class="sub">Embedded base64 MP3 samples play once the HTML is open — including from this private repo. Separate raw.githubusercontent.com MP3 links still need auth. Full wav trees stay off GitHub.</p>
+  <p><a class="btn" href="characters.html">Character list</a>
+     <a class="btn ghost" href="docs/PROJECT.md">Raw markdown</a></p>
+</section>
+
+
+<footer class="site-foot">
+  Private archive · Spoken wavs on disk: 1536 ·
+  Updated <span id="gen">2026-12-13 15:22 Australia/Brisbane</span>
+  · Open HTML from a clone/ZIP to hear samples · Vanilla paks untouched
+</footer>
+</div>
+</body></html>

@@ -4,17 +4,14 @@ Private listen / docs site for the S.T.A.L.K.E.R. 2 Ukrainian→English voice mo
 
 Ukrainian performances kept for timbre. English rebuilt to sound like the Zone — not a Cockney, Scottish, or American casting call.
 
-**Open locally** (clone or Download ZIP) — embedded samples play from the HTML.
-
 | Path | What |
 |------|------|
-| [index.html](index.html) | Briefing — what the project does |
-| [characters.html](characters.html) | Operative roster — character completion |
-| [progress/index.html](progress/index.html) | Field samples + full line lists |
-| [assets/zone.css](assets/zone.css) | Zone UI |
-| [docs/PROJECT.md](docs/PROJECT.md) | Wins, failures, method |
-| [docs/CHARACTERS.md](docs/CHARACTERS.md) | Skif → bandits plan |
-| [docs/AUDIO_ON_GITHUB.md](docs/AUDIO_ON_GITHUB.md) | How audio playback works |
+| [index.html](index.html) | Briefing |
+| [characters.html](characters.html) | Character list |
+| [characters/](characters/) | One page per character (Skif, bandits, …) |
+| [field-notes.html](field-notes.html) | Wins, failures, method |
+| [progress/index.html](progress/index.html) | Field samples overview |
+| [assets/](assets/) | Zone UI + Chernobyl hero |
 
 ```bat
 python build_character_progress.py --push

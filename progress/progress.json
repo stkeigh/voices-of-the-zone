@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T05:19:15Z",
-  "generated_local": "2026-12-13 15:19 Australia/Brisbane",
+  "generated_at": "2026-12-13T05:22:46Z",
+  "generated_local": "2026-12-13 15:22 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1506,
+  "spoken_wav_count": 1536,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 173,
-      "pending": 2846,
+      "ready": 203,
+      "pending": 2816,
       "keep_uk": 73,
-      "pct": 5.7,
+      "pct": 6.7,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 173,
-          "pending": 2846,
+          "ready": 203,
+          "pending": 2816,
           "keep_uk": 73,
-          "pct": 5.7,
+          "pct": 6.7,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Nope."
             },
             {
-              "sid": "65669",
-              "en_text": "I’ve already got a detector."
+              "sid": "65655",
+              "en_text": "What the fuck happened here?"
             },
             {
-              "sid": "15523",
-              "en_text": "What kind of artifact? How could it help you?"
+              "sid": "45642",
+              "en_text": "I’m a man of my word. Here are your sensors."
             },
             {
               "sid": "3761",
@@ -1503,145 +1503,145 @@
             },
             {
               "sid": "39025",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t feel like running errands. Got anything good?"
             },
             {
               "sid": "39028",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sure, I can handle it."
             },
             {
               "sid": "39031",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How much does he owe you?"
             },
             {
               "sid": "39035",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who's this Lummox?"
             },
             {
               "sid": "39037",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry, Warlock, but I’m not concerned about your debtors."
             },
             {
               "sid": "39039",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How’s your debtor doing?"
             },
             {
               "sid": "39042",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me more about Valik Lummox?"
             },
             {
               "sid": "39044",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right, that’s enough."
             },
             {
               "sid": "39046",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I have bad news. Valik Lummox is dead."
             },
             {
               "sid": "39048",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here, take this. As payment for his debt."
             },
             {
               "sid": "39050",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here, take this. As payment for his debt."
             },
             {
               "sid": "39051",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It’s not my fault you lend money to morons. He was begging to get himself shot."
             },
             {
               "sid": "39065",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got it. Chill the hell out."
             },
             {
               "sid": "39069",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re not the only one Valik Lummox owes money to. I have come to collect his debt."
             },
             {
               "sid": "39071",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And if I don’t? What are you going to do about that?"
             },
             {
               "sid": "39075",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I can decide for myself."
             },
             {
               "sid": "39081",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Pay up your debt to Warlock first. He promised me a cut."
             },
             {
               "sid": "39085",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Looks like you owe money to half of the Zone."
             },
             {
               "sid": "39088",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s going on in here?"
             },
             {
               "sid": "39117",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Easy there. I just want to talk."
             },
             {
               "sid": "39120",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Try it. I dare you."
             },
             {
               "sid": "39123",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No need to shoot. I’m leaving."
             },
             {
               "sid": "39126",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "They want your stash. Just tell me where it is."
             },
             {
               "sid": "39130",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You owe money to Warlock."
             },
@@ -1665,13 +1665,13 @@
             },
             {
               "sid": "39413",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "There were no artifacts in the cache."
             },
             {
               "sid": "39415",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got a bullet for you, would that do?"
             },
@@ -5943,19 +5943,19 @@
             },
             {
               "sid": "51327",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Fine, I’ll do it."
             },
             {
               "sid": "51329",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That’s a lot of dead bodies. How did they die?"
             },
             {
               "sid": "51333",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remind me, what do I need to get for you?"
             },
@@ -6045,7 +6045,7 @@
             },
             {
               "sid": "51473",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What were you two talking about?"
             },

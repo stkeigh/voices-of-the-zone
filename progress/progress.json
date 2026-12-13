@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T17:17:23Z",
-  "generated_local": "2026-12-14 03:17 Australia/Brisbane",
+  "generated_at": "2026-12-13T17:20:38Z",
+  "generated_local": "2026-12-14 03:20 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1821,
+  "spoken_wav_count": 1843,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 490,
-      "pending": 2529,
+      "ready": 512,
+      "pending": 2507,
       "keep_uk": 73,
-      "pct": 16.2,
+      "pct": 17.0,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 490,
-          "pending": 2529,
+          "ready": 512,
+          "pending": 2507,
           "keep_uk": 73,
-          "pct": 16.2,
+          "pct": 17.0,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,8 +42,8 @@
               "en_text": "Skif."
             },
             {
-              "sid": "40623",
-              "en_text": "Just tell me what to do next."
+              "sid": "46569",
+              "en_text": "Tell me more about that Shah."
             },
             {
               "sid": "45642",
@@ -951,49 +951,49 @@
             },
             {
               "sid": "35002",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "About that missing shipment of yours — do you still need help recovering it?"
             },
             {
               "sid": "35007",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’ll take the job."
             },
             {
               "sid": "35009",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That’s not the kind of job I’m looking for."
             },
             {
               "sid": "35011",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You wanted me to find that shipment your courier couldn’t deliver."
             },
             {
               "sid": "35015",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Guess I know who hired your courier. Everything’s on the PDA."
             },
             {
               "sid": "35017",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your courier is dead. I found the body."
             },
             {
               "sid": "35019",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got your goods. The job's done."
             },
             {
               "sid": "35021",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’ll get going."
             },
@@ -2205,7 +2205,7 @@
             },
             {
               "sid": "42277",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You tied with Nestor?"
             },
@@ -16881,7 +16881,7 @@
             },
             {
               "sid": "86546",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What are you talking about?"
             },
@@ -16899,13 +16899,13 @@
             },
             {
               "sid": "86638",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Coming up. Let’s get the coupons."
             },
             {
               "sid": "86639",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Emitter or bullet to the head?"
             },
@@ -16941,25 +16941,25 @@
             },
             {
               "sid": "86661",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And who are you? What did you forget in this place?"
             },
             {
               "sid": "86674",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don't have time for this. Good luck."
             },
             {
               "sid": "86678",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here’s your Emitter. Good luck."
             },
             {
               "sid": "86680",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not so fast. Give me the Emitter."
             },
@@ -16971,13 +16971,13 @@
             },
             {
               "sid": "86689",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "If you’re really working for serious people, share your profits, and the Emitter is yours."
             },
             {
               "sid": "86690",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Ugh, very interesting. Now, give me the Emitter."
             },
@@ -17007,25 +17007,25 @@
             },
             {
               "sid": "86721",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yeah, you mean the Aggression Suppressor? Why would I want to take that down?"
             },
             {
               "sid": "86724",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm hearing. What have to do?"
             },
             {
               "sid": "86730",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kind of cognitive distortions?"
             },
             {
               "sid": "86744",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Don't you feel bad for those you tortured?"
             },

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T21:51:21Z",
-  "generated_local": "2026-12-14 07:51 Australia/Brisbane",
+  "generated_at": "2026-12-13T21:54:45Z",
+  "generated_local": "2026-12-14 07:54 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 3020,
+  "spoken_wav_count": 3048,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1686,
-      "pending": 1333,
+      "ready": 1714,
+      "pending": 1305,
       "keep_uk": 73,
-      "pct": 55.8,
+      "pct": 56.8,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1686,
-          "pending": 1333,
+          "ready": 1714,
+          "pending": 1305,
           "keep_uk": 73,
-          "pct": 55.8,
+          "pct": 56.8,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "58745",
-              "en_text": "What are you going to do next?"
+              "sid": "49369",
+              "en_text": "Alright, give me that package."
             },
             {
-              "sid": "67352",
-              "en_text": "Tell me about yourself. Been in the Zone long?"
+              "sid": "51329",
+              "en_text": "That’s a lot of dead bodies. How did they die?"
             },
             {
               "sid": "51566",
@@ -87,7 +87,7 @@
             },
             {
               "sid": "376",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need a guide."
             },
@@ -10593,7 +10593,7 @@
             },
             {
               "sid": "60525",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What was I saying?"
             },
@@ -15675,19 +15675,19 @@
             },
             {
               "sid": "69379",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Changed my mind."
             },
             {
               "sid": "69380",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I changed my plans."
             },
             {
               "sid": "69381",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got another idea."
             },
@@ -15717,25 +15717,25 @@
             },
             {
               "sid": "69419",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Oh, fuck!"
             },
             {
               "sid": "69420",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hm. Interesting..."
             },
             {
               "sid": "69421",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I should look harder..."
             },
             {
               "sid": "69422",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I knew this would happen!"
             },
@@ -15759,19 +15759,19 @@
             },
             {
               "sid": "69426",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Looks like I'm not alone here..."
             },
             {
               "sid": "69427",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Quiet, quiet now..."
             },
             {
               "sid": "69428",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hush…"
             },
@@ -15789,19 +15789,19 @@
             },
             {
               "sid": "69431",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No time for that now."
             },
             {
               "sid": "69432",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let's do it later."
             },
             {
               "sid": "69433",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Best not to touch this…"
             },
@@ -15813,13 +15813,13 @@
             },
             {
               "sid": "69435",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll get to it later."
             },
             {
               "sid": "69436",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Oh, wow!"
             },
@@ -16131,13 +16131,13 @@
             },
             {
               "sid": "70490",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hush…"
             },
             {
               "sid": "70491",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Oh, wow!"
             },
@@ -16149,7 +16149,7 @@
             },
             {
               "sid": "70493",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll get to it later."
             },
@@ -16161,19 +16161,19 @@
             },
             {
               "sid": "70495",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Best not to touch this…"
             },
             {
               "sid": "70496",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No time for that now."
             },
             {
               "sid": "70497",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let's do it later."
             },
@@ -16185,7 +16185,7 @@
             },
             {
               "sid": "70499",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Looks like I'm not alone here..."
             },
@@ -16215,25 +16215,25 @@
             },
             {
               "sid": "70504",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Oh, fuck!"
             },
             {
               "sid": "70505",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hm. Interesting..."
             },
             {
               "sid": "70506",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I should look harder..."
             },
             {
               "sid": "70507",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I knew this would happen!"
             },

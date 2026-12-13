@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T20:11:17Z",
-  "generated_local": "2026-12-14 06:11 Australia/Brisbane",
+  "generated_at": "2026-12-13T20:14:43Z",
+  "generated_local": "2026-12-14 06:14 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2700,
+  "spoken_wav_count": 2728,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1367,
-      "pending": 1652,
+      "ready": 1395,
+      "pending": 1624,
       "keep_uk": 73,
-      "pct": 45.3,
+      "pct": 46.2,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1367,
-          "pending": 1652,
+          "ready": 1395,
+          "pending": 1624,
           "keep_uk": 73,
-          "pct": 45.3,
+          "pct": 46.2,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -46,8 +46,8 @@
               "en_text": "Where are you thinking to run?"
             },
             {
-              "sid": "46012",
-              "en_text": "I want some coupons in exchange for your gun."
+              "sid": "47066",
+              "en_text": "You say you got the finest bread in the Zone?"
             },
             {
               "sid": "51566",
@@ -9789,7 +9789,7 @@
             },
             {
               "sid": "58698",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why did you bury him?"
             },
@@ -11715,19 +11715,19 @@
             },
             {
               "sid": "63988",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay. Where’s he looking?"
             },
             {
               "sid": "63990",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kind of mutant was it?"
             },
             {
               "sid": "63992",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I've got no time for this."
             },
@@ -12045,25 +12045,25 @@
             },
             {
               "sid": "64572",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A simple ‘thank you’ won’t do. I’m more interested in the reward."
             },
             {
               "sid": "64574",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Then what brings you here, man?"
             },
             {
               "sid": "64581",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What happened after the Second Emission?"
             },
             {
               "sid": "64589",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who is this Yoga guy?"
             },
@@ -13485,13 +13485,13 @@
             },
             {
               "sid": "65709",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kind of data were you gathering?"
             },
             {
               "sid": "65712",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay. Doesn’t sound too hard. You wait here, I’ll bring you your flash drive."
             },
@@ -13665,25 +13665,25 @@
             },
             {
               "sid": "65805",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Take it, soldier. I don’t want any trouble."
             },
             {
               "sid": "65810",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Maybe you still owe me something..."
             },
             {
               "sid": "65816",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who’s this Trickster guy? I heard him over the radio."
             },
             {
               "sid": "65817",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright then, grab your flash drive. And hurry up before the Ward comes to check on their patrol."
             },
@@ -14055,13 +14055,13 @@
             },
             {
               "sid": "66375",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So that's why you're shaking with this flash drive. But why does the Ward want it?"
             },
             {
               "sid": "66379",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Well, for such valuable data, there's an extra fee."
             },
@@ -14925,7 +14925,7 @@
             },
             {
               "sid": "67404",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Another time, okay? I don’t think your flash drive is going anywhere."
             },
@@ -15381,7 +15381,7 @@
             },
             {
               "sid": "68043",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not here, soldiers. Let the professor go and leave us alone."
             },
@@ -16293,49 +16293,49 @@
             },
             {
               "sid": "73037",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What special missions do you have?"
             },
             {
               "sid": "73054",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hello, stalker."
             },
             {
               "sid": "73056",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Didn't gather everything we needed. Will come back later."
             },
             {
               "sid": "73058",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I can't do this special order."
             },
             {
               "sid": "73060",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got everything you need."
             },
             {
               "sid": "73096",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Researchers don't happen to need any mutant parts, do they?"
             },
             {
               "sid": "73166",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Order's ready."
             },
             {
               "sid": "73168",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here are your mutant bits."
             },
@@ -16383,13 +16383,13 @@
             },
             {
               "sid": "73475",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "In progress. Need a bit more time."
             },
             {
               "sid": "73477",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm working on it."
             },

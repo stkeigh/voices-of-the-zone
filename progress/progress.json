@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T15:22:31Z",
-  "generated_local": "2026-12-14 01:22 Australia/Brisbane",
+  "generated_at": "2026-12-13T15:24:59Z",
+  "generated_local": "2026-12-14 01:24 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -38,54 +38,54 @@
           "status_label": "Ready for review",
           "samples": [
             {
-              "sid": "59007",
-              "en_text": "Tell me about Zalissya."
+              "sid": "273",
+              "en_text": "Hello."
             },
             {
-              "sid": "38689",
-              "en_text": "What exactly does a guide do?"
+              "sid": "289",
+              "en_text": "Want to trade?"
             },
             {
-              "sid": "38684",
-              "en_text": "Why does the Zone need technicians?"
+              "sid": "276",
+              "en_text": "See you around."
             },
             {
-              "sid": "59024",
-              "en_text": "I would like to mend relations with the free stalkers."
+              "sid": "297",
+              "en_text": "I need healing."
             },
             {
-              "sid": "62492",
-              "en_text": "Your men don't seem happy to see me, Captain. Can you put in a good word for me?"
+              "sid": "294",
+              "en_text": "I need upgrades."
             }
           ],
           "lines": [
             {
               "sid": "273",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hello."
             },
             {
               "sid": "276",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "See you around."
             },
             {
               "sid": "289",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Want to trade?"
             },
             {
               "sid": "294",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need upgrades."
             },
             {
               "sid": "297",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need healing."
             },
@@ -1411,13 +1411,13 @@
             },
             {
               "sid": "38684",
-              "status": "ready",
+              "status": "pending",
               "keep_reason": "",
               "en_text": "Why does the Zone need technicians?"
             },
             {
               "sid": "38689",
-              "status": "ready",
+              "status": "pending",
               "keep_reason": "",
               "en_text": "What exactly does a guide do?"
             },
@@ -10015,13 +10015,13 @@
             },
             {
               "sid": "59007",
-              "status": "ready",
+              "status": "pending",
               "keep_reason": "",
               "en_text": "Tell me about Zalissya."
             },
             {
               "sid": "59024",
-              "status": "ready",
+              "status": "pending",
               "keep_reason": "",
               "en_text": "I would like to mend relations with the free stalkers."
             },
@@ -11209,7 +11209,7 @@
             },
             {
               "sid": "62492",
-              "status": "ready",
+              "status": "pending",
               "keep_reason": "",
               "en_text": "Your men don't seem happy to see me, Captain. Can you put in a good word for me?"
             },

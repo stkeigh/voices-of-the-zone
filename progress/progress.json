@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T17:25:22Z",
-  "generated_local": "2026-12-14 03:25 Australia/Brisbane",
+  "generated_at": "2026-12-13T17:28:38Z",
+  "generated_local": "2026-12-14 03:28 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1871,
+  "spoken_wav_count": 1903,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 540,
-      "pending": 2479,
+      "ready": 572,
+      "pending": 2447,
       "keep_uk": 73,
-      "pct": 17.9,
+      "pct": 18.9,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 540,
-          "pending": 2479,
+          "ready": 572,
+          "pending": 2447,
           "keep_uk": 73,
-          "pct": 17.9,
+          "pct": 18.9,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Skif."
             },
             {
-              "sid": "46569",
-              "en_text": "Tell me more about that Shah."
+              "sid": "51682",
+              "en_text": "That's all I was looking for."
             },
             {
-              "sid": "45642",
-              "en_text": "I’m a man of my word. Here are your sensors."
+              "sid": "15523",
+              "en_text": "What kind of artifact? How could it help you?"
             },
             {
               "sid": "51566",
@@ -1005,7 +1005,7 @@
             },
             {
               "sid": "35147",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here’s to our health."
             },
@@ -1029,25 +1029,25 @@
             },
             {
               "sid": "35157",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Well, I might pass. I'm looking for work."
             },
             {
               "sid": "35162",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, I’ll do it. But no vodka as payment."
             },
             {
               "sid": "35165",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why don’t you do it yourself?"
             },
             {
               "sid": "35169",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Scavenging through other people’ stash isn't my thing."
             },
@@ -2667,109 +2667,109 @@
             },
             {
               "sid": "44790",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Could you remind me what we agreed on?"
             },
             {
               "sid": "44793",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, clear."
             },
             {
               "sid": "44814",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Misha and Grisha asked me to put some vodka in your stashes. It’s to protect you against radiation."
             },
             {
               "sid": "44816",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Exploring the countryside."
             },
             {
               "sid": "44818",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And there was a stash all on its own. Nice stuff, well hidden."
             },
             {
               "sid": "44824",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Doesn’t vodka cure radiation?"
             },
             {
               "sid": "44826",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Misha and Grisha asked me to deliver some vodka. The rest is none of my business."
             },
             {
               "sid": "44834",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I got some. Here you go."
             },
             {
               "sid": "44838",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I have some vodka. It’s a normal way to protect yourself from radiation."
             },
             {
               "sid": "44840",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry, but I don’t have any anti-rad on me."
             },
             {
               "sid": "44847",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It was Misha and Grisha who wanted to give you vodka."
             },
             {
               "sid": "44849",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Misha and Grisha said you need anti-rad."
             },
             {
               "sid": "44859",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You asked me to put vodka in his stashes. I did that."
             },
             {
               "sid": "44860",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Panas can’t stand digging through trash with you anymore. He wants to explore the Zone."
             },
             {
               "sid": "44861",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Maybe they gave me methanol? He didn’t come back."
             },
             {
               "sid": "44869",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Drink yourselves. I’ll skip it."
             },
             {
               "sid": "44874",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Panas wanted to venture further into the Zone. Are you okay?"
             },
             {
               "sid": "44875",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve had enough fun. I’ve got other things to do."
             },
@@ -7317,13 +7317,13 @@
             },
             {
               "sid": "53378",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright. He won’t bother us again."
             },
             {
               "sid": "53382",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Zakhar survived."
             },
@@ -7359,19 +7359,19 @@
             },
             {
               "sid": "53405",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry, can’t help you with this."
             },
             {
               "sid": "53408",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Need a hand dealing with Babay?"
             },
             {
               "sid": "53412",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let's go then. What's the plan?"
             },
@@ -7383,7 +7383,7 @@
             },
             {
               "sid": "53422",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t want to talk to him."
             },
@@ -7395,13 +7395,13 @@
             },
             {
               "sid": "53427",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What can you tell me about him?"
             },
             {
               "sid": "53431",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What was your plan for taking down Zakhar Babay?"
             },
@@ -7413,7 +7413,7 @@
             },
             {
               "sid": "53434",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Still need help with Zakhar Babay?"
             },

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T20:26:31Z",
-  "generated_local": "2026-12-14 06:26 Australia/Brisbane",
+  "generated_at": "2026-12-13T20:29:57Z",
+  "generated_local": "2026-12-14 06:29 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2819,
+  "spoken_wav_count": 2842,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1486,
-      "pending": 1533,
+      "ready": 1509,
+      "pending": 1510,
       "keep_uk": 73,
-      "pct": 49.2,
+      "pct": 50.0,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1486,
-          "pending": 1533,
+          "ready": 1509,
+          "pending": 1510,
           "keep_uk": 73,
-          "pct": 49.2,
+          "pct": 50.0,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "53492",
-              "en_text": "Care to discuss your students?"
+              "sid": "54010",
+              "en_text": "Here’s your shipment, take it."
             },
             {
-              "sid": "47066",
-              "en_text": "You say you got the finest bread in the Zone?"
+              "sid": "67438",
+              "en_text": "No one sent me. Guess today’s your lucky day."
             },
             {
               "sid": "51566",
@@ -10815,61 +10815,61 @@
             },
             {
               "sid": "60854",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay, tell me."
             },
             {
               "sid": "60857",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You know, that’s the last thing I expected to hear. You really think a joke’s going to make a difference?"
             },
             {
               "sid": "60859",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No, thanks. I’ll handle this myself."
             },
             {
               "sid": "60864",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A stalker walks into a bar, and the bartender asks him…"
             },
             {
               "sid": "60865",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "‘How do you save a Noontider from drowning?’"
             },
             {
               "sid": "60866",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Take your foot off his head."
             },
             {
               "sid": "60868",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You don’t. The Monolith's calling him to rock bottom."
             },
             {
               "sid": "60874",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "‘Why do bandits from Garbage always reek of stale booze?’"
             },
             {
               "sid": "60875",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "‘So the other bandits can tell them apart from the zombies.’"
             },
             {
               "sid": "60877",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "‘Because when they drink, they have to toast to all of their dead kingpins.’"
             },
@@ -10881,19 +10881,19 @@
             },
             {
               "sid": "60892",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Somehow Sidorovich ended up in the hospital, and the doctor told him..."
             },
             {
               "sid": "60894",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Apologies in advance, but your neighbor in the next room… is lying dead on the floor."
             },
             {
               "sid": "60895",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sultan. So you guard your own pot!"
             },
@@ -10911,19 +10911,19 @@
             },
             {
               "sid": "60906",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What's the difference between you and…"
             },
             {
               "sid": "60907",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "An onion? When I cut into an onion, I cry!"
             },
             {
               "sid": "60909",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Spark? The size of your Scar."
             },
@@ -11457,13 +11457,13 @@
             },
             {
               "sid": "63657",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s the situation at Garbage right now?"
             },
             {
               "sid": "63664",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right, bye."
             },
@@ -11745,25 +11745,25 @@
             },
             {
               "sid": "64045",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And the experienced one yells, ‘They’re bullshit about the anomaly!’ An old joke even I know."
             },
             {
               "sid": "64049",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here's a tip: a joke is funnier if you don’t forget the ending."
             },
             {
               "sid": "64051",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remember it, then call me. I don’t have time for this."
             },
             {
               "sid": "64054",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve heard a few jokes. Trying to help."
             },
@@ -11775,7 +11775,7 @@
             },
             {
               "sid": "64096",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry, no time. I’m leaving."
             },

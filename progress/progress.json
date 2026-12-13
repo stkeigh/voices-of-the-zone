@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T21:12:18Z",
-  "generated_local": "2026-12-14 07:12 Australia/Brisbane",
+  "generated_at": "2026-12-13T21:15:45Z",
+  "generated_local": "2026-12-14 07:15 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2952,
+  "spoken_wav_count": 2977,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1619,
-      "pending": 1400,
+      "ready": 1644,
+      "pending": 1375,
       "keep_uk": 73,
-      "pct": 53.6,
+      "pct": 54.5,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1619,
-          "pending": 1400,
+          "ready": 1644,
+          "pending": 1375,
           "keep_uk": 73,
-          "pct": 53.6,
+          "pct": 54.5,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "63432",
-              "en_text": "Your guess is as good as mine."
+              "sid": "67414",
+              "en_text": "Got anything more interesting?"
             },
             {
-              "sid": "57264",
-              "en_text": "Used to having Beard back on the Sultansk yet?"
+              "sid": "64132",
+              "en_text": "Do you remember asking me to get the artifact?"
             },
             {
               "sid": "51566",
@@ -633,7 +633,7 @@
             },
             {
               "sid": "28052",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here. Don't lose it again."
             },
@@ -711,25 +711,25 @@
             },
             {
               "sid": "29154",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why didn’t you shoot it yourself?"
             },
             {
               "sid": "29162",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re not the first one who runs from the Flesh, huh?"
             },
             {
               "sid": "29169",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here's an AK magazine. Should be enough unless you start shooting at crows."
             },
             {
               "sid": "29172",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry, I don’t have any ammo to spare."
             },
@@ -741,13 +741,13 @@
             },
             {
               "sid": "29938",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Thanks? That's all I get? I saved your life, man."
             },
             {
               "sid": "29939",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Don’t turn your back on people like that again. Not in the Zone."
             },
@@ -1947,7 +1947,7 @@
             },
             {
               "sid": "40480",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How’s it going, what’s new?"
             },
@@ -2295,13 +2295,13 @@
             },
             {
               "sid": "43218",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. Here you go."
             },
             {
               "sid": "43220",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Something wanted to share with you."
             },
@@ -5343,7 +5343,7 @@
             },
             {
               "sid": "49888",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So... it got lost somewhere."
             },
@@ -8913,67 +8913,67 @@
             },
             {
               "sid": "56968",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Agreed. Just let me get down from here first."
             },
             {
               "sid": "56970",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Whoever finds the stash, they take it."
             },
             {
               "sid": "56972",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "There’s nothing for me to give you. The stash is empty."
             },
             {
               "sid": "56974",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So this is your hideout? That's why you were trying to climb those beams, huh?"
             },
             {
               "sid": "56977",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s wrong with the bridge?"
             },
             {
               "sid": "56979",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So why'd you climb up there in the first place?"
             },
             {
               "sid": "56981",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It's amazing enough to risk a fall from way up there?"
             },
             {
               "sid": "56983",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You mean you climbed up there just to enjoy the view?"
             },
             {
               "sid": "56985",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you need any help?"
             },
             {
               "sid": "56987",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Nothing. Guess I’ll head off now."
             },
             {
               "sid": "56989",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. Have to go. See you."
             },
@@ -9651,13 +9651,13 @@
             },
             {
               "sid": "58489",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I can only spare a 5.56 magazine."
             },
             {
               "sid": "58490",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I can spare some 12 gauge shotgun shells — just what you need for Fleshes."
             },
@@ -9885,7 +9885,7 @@
             },
             {
               "sid": "58892",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Mm, clear. I have to go."
             },

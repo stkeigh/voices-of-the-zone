@@ -29,7 +29,7 @@
     </nav>
     <div class="stamp-row">
       <span class="chip live">Archive</span>
-      <span class="chip">Updated 2026-12-13 15:42 Australia/Brisbane</span>
+      <span class="chip">Updated 2026-12-13 15:45 Australia/Brisbane</span>
     </div>
     <h1 class="brand" style="font-size:clamp(2rem,6vw,3.6rem)">Field<em>notes</em></h1>
     <p class="lede">Wins, failures, and the method we are running now — so we do not repeat the dead ends.</p>
@@ -94,11 +94,11 @@
   <div class="panel">
     <dl class="method">
       <div class="method-row"><dt>Engine</dt><dd>Chatterbox</dd></div>
-      <div class="method-row"><dt>Timbre</dt><dd>Canonical dry UA profile per speaker</dd></div>
-      <div class="method-row"><dt>English length</dt><dd>Free — not matched to UA</dd></div>
+      <div class="method-row"><dt>Timbre</dt><dd>Canonical dry UA profile (never EN lock)</dd></div>
+      <div class="method-row"><dt>Cadence</dt><dd>Soft guide from vanilla EN active duration when _en.wav exists</dd></div>
+      <div class="method-row"><dt>Not UA length</dt><dd>Matching Ukrainian timing leaked pauses — abandoned</dd></div>
       <div class="method-row"><dt>Internal gaps</dt><dd>Compress holes over ~0.16s</dd></div>
-      <div class="method-row"><dt>Non-speech</dt><dd>Copy uk_orig_wav unchanged</dd></div>
-      <div class="method-row"><dt>Verify</dt><dd>Whisper content-word check; retry on drops</dd></div>
+      <div class="method-row"><dt>Verify</dt><dd>Whisper word check; retry on drops or far EN cadence</dd></div>
     </dl>
   </div>
 </section>
@@ -112,8 +112,8 @@
 </main>
 
 <footer class="site-foot" role="contentinfo">
-  Private archive · Spoken wavs on disk: 1591 ·
-  Updated <span id="gen">2026-12-13 15:42 Australia/Brisbane</span>
+  Private archive · Spoken wavs on disk: 1592 ·
+  Updated <span id="gen">2026-12-13 15:45 Australia/Brisbane</span>
   · Samples play from embedded audio · Vanilla paks untouched
 </footer>
 </div>

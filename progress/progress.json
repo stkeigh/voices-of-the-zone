@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T16:33:34Z",
-  "generated_local": "2026-12-14 02:33 Australia/Brisbane",
+  "generated_at": "2026-12-13T16:51:45Z",
+  "generated_local": "2026-12-14 02:51 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1592,
+  "spoken_wav_count": 1616,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 262,
-      "pending": 2757,
+      "ready": 286,
+      "pending": 2733,
       "keep_uk": 73,
-      "pct": 8.7,
+      "pct": 9.5,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 262,
-          "pending": 2757,
+          "ready": 286,
+          "pending": 2733,
           "keep_uk": 73,
-          "pct": 8.7,
+          "pct": 9.5,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,16 +42,16 @@
               "en_text": "Nope."
             },
             {
-              "sid": "65655",
-              "en_text": "What the fuck happened here?"
+              "sid": "51686",
+              "en_text": "I’d rather not get involved."
             },
             {
-              "sid": "70697",
-              "en_text": "Screw you, then. I’ll figure it out myself."
+              "sid": "45642",
+              "en_text": "I’m a man of my word. Here are your sensors."
             },
             {
-              "sid": "51297",
-              "en_text": "A stalker named Mityay asked me to get a family heirloom of his. A religious icon. It should be somewhere out there in the Poppy Field, in a root cellar."
+              "sid": "51566",
+              "en_text": "Mastiff’s group got wiped out by a deadly mutant. Mastiff himself was rescued by a Monolithian and taken away to recover. Dew and his men came to kill the Monolithian. I had to intervene."
             }
           ],
           "lines": [
@@ -2499,37 +2499,37 @@
             },
             {
               "sid": "44357",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Lens sent me. He said he lost contact with your group."
             },
             {
               "sid": "44360",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What happened?"
             },
             {
               "sid": "44363",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need to get going."
             },
             {
               "sid": "44367",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sure, I can help. Do you know where the Monolithian took Mastiff?"
             },
             {
               "sid": "44369",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me exactly what happened."
             },
             {
               "sid": "44373",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What's a Monolithian?"
             },
@@ -2577,7 +2577,7 @@
             },
             {
               "sid": "44496",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need to keep going."
             },
@@ -2601,49 +2601,49 @@
             },
             {
               "sid": "44653",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You can count on me."
             },
             {
               "sid": "44655",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re on your own here."
             },
             {
               "sid": "44657",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re too late. I already killed him."
             },
             {
               "sid": "44659",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I came here to find Mastiff."
             },
             {
               "sid": "44661",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Saturday is wrong. The Monolithian didn’t kill anyone. He rescued Mastiff."
             },
             {
               "sid": "44662",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I already checked the building. There’s nobody there."
             },
             {
               "sid": "44679",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I hear you."
             },
             {
               "sid": "44681",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I talked to the Ninth. He’s innocent."
             },
@@ -6099,7 +6099,7 @@
             },
             {
               "sid": "51525",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sounds like your group was attacked by a mutant. A Poltergeist."
             },
@@ -6135,19 +6135,19 @@
             },
             {
               "sid": "51542",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I figured out what happened to Mastiff’s group."
             },
             {
               "sid": "51543",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Mastiff’s group got wiped out. Mastiff himself was being held hostage by a Monolithian inside an abandoned apartment building. I made sure the Monolithian won’t cause any more problems."
             },
             {
               "sid": "51566",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Mastiff’s group got wiped out by a deadly mutant. Mastiff himself was rescued by a Monolithian and taken away to recover. Dew and his men came to kill the Monolithian. I had to intervene."
             },
@@ -6405,13 +6405,13 @@
             },
             {
               "sid": "51893",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Mastiff’s group got wiped out, and Mastiff himself got knocked unconscious. A Monolithian took him to an abandoned house."
             },
             {
               "sid": "51895",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I saw Dew and his men on my way out of the Monolithian’s building."
             },
@@ -11325,13 +11325,13 @@
             },
             {
               "sid": "63430",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Right. He did."
             },
             {
               "sid": "63432",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your guess is as good as mine."
             },
@@ -11475,7 +11475,7 @@
             },
             {
               "sid": "63677",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about the Slag Heap."
             },

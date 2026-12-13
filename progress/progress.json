@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T18:13:25Z",
-  "generated_local": "2026-12-14 04:13 Australia/Brisbane",
+  "generated_at": "2026-12-13T18:19:47Z",
+  "generated_local": "2026-12-14 04:19 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2138,
+  "spoken_wav_count": 2161,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 805,
-      "pending": 2214,
+      "ready": 828,
+      "pending": 2191,
       "keep_uk": 73,
-      "pct": 26.7,
+      "pct": 27.4,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 805,
-          "pending": 2214,
+          "ready": 828,
+          "pending": 2191,
           "keep_uk": 73,
-          "pct": 26.7,
+          "pct": 27.4,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -46,8 +46,8 @@
               "en_text": "Okay, if that's what you want."
             },
             {
-              "sid": "15523",
-              "en_text": "What kind of artifact? How could it help you?"
+              "sid": "32968",
+              "en_text": "I gave it some thought, and I’m not doing it."
             },
             {
               "sid": "51566",
@@ -4401,19 +4401,19 @@
             },
             {
               "sid": "48232",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve been informed that there’s a traitor in the Ward. He probably has Monolith connections. Can you help me find him?"
             },
             {
               "sid": "48240",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s that psi-signature?"
             },
             {
               "sid": "48243",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Deal. I’ll get your data."
             },
@@ -4443,7 +4443,7 @@
             },
             {
               "sid": "48262",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Found the traitor?"
             },
@@ -4473,31 +4473,31 @@
             },
             {
               "sid": "48293",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not bad. I found a strange device."
             },
             {
               "sid": "48296",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A psi beacon? What's that?"
             },
             {
               "sid": "48299",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "They altered it. How?"
             },
             {
               "sid": "48302",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did that psi beacon end up here?"
             },
             {
               "sid": "48307",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Get to the point."
             },
@@ -4509,7 +4509,7 @@
             },
             {
               "sid": "48312",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you know where the lieutenant is?"
             },
@@ -4527,7 +4527,7 @@
             },
             {
               "sid": "48359",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "If you ask me, Senkevych’s methods inspire more confidence."
             },
@@ -4617,19 +4617,19 @@
             },
             {
               "sid": "48522",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Skif. I'm with Spark."
             },
             {
               "sid": "48526",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Calm down, I’m a friendly. On a… scouting mission."
             },
             {
               "sid": "48555",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "One squad, but they’re about to get reinforced."
             },
@@ -5421,7 +5421,7 @@
             },
             {
               "sid": "50081",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Will do, doc."
             },
@@ -6057,7 +6057,7 @@
             },
             {
               "sid": "51493",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The captain isn't happy about your antennas. He even asked me to destroy them."
             },
@@ -6849,13 +6849,13 @@
             },
             {
               "sid": "52554",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "For this, you’re needed. I have info about a traitor at Icarus. Can you find him?"
             },
             {
               "sid": "52555",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So what exactly is going on here, anyway?"
             },
@@ -7755,7 +7755,7 @@
             },
             {
               "sid": "54162",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How would your data help us figure out what’s going on?"
             },
@@ -7773,7 +7773,7 @@
             },
             {
               "sid": "54210",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not bad. I found a portable sea installation. It had more rads than any anomaly."
             },
@@ -8091,13 +8091,13 @@
             },
             {
               "sid": "55317",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And you're pretty dead for a Warden."
             },
             {
               "sid": "55318",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Spark camp. Follow me, Sergeant. Time to earn your salary."
             },
@@ -8583,7 +8583,7 @@
             },
             {
               "sid": "56504",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did you know Spark was here?"
             },

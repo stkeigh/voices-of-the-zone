@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T14:55:07Z",
-  "generated_local": "2026-12-14 00:55 Australia/Brisbane",
+  "generated_at": "2026-12-13T15:20:35Z",
+  "generated_local": "2026-12-14 01:20 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -36,7 +36,24 @@
           "pct": 57.2,
           "status_class": "wip",
           "status_label": "Ready for review",
-          "samples": [],
+          "samples": [
+            {
+              "sid": "55282",
+              "en_text": "We?"
+            },
+            {
+              "sid": "45332",
+              "en_text": "I’m not interested in hunting."
+            },
+            {
+              "sid": "49113",
+              "en_text": "What’s so important about the cargo I brought?"
+            },
+            {
+              "sid": "51566",
+              "en_text": "Mastiff’s group got wiped out by a deadly mutant. Mastiff himself was rescued by a Monolithian and taken away to recover. Dew and his men came to kill the Monolithian. I had to intervene."
+            }
+          ],
           "lines": [
             {
               "sid": "273",
@@ -18616,7 +18633,24 @@
           "pct": 30.1,
           "status_class": "wip",
           "status_label": "Ready for review",
-          "samples": [],
+          "samples": [
+            {
+              "sid": "54949",
+              "en_text": "Gotcha!"
+            },
+            {
+              "sid": "54981",
+              "en_text": "Threw a fucking frag!"
+            },
+            {
+              "sid": "54973",
+              "en_text": "Till the last fucker's down!"
+            },
+            {
+              "sid": "54944",
+              "en_text": "Keep ‘em pinned, I’m heading straight up their asses!"
+            }
+          ],
           "lines": [
             {
               "sid": "54609",
@@ -28146,7 +28180,20 @@
           "pct": 100.0,
           "status_class": "done",
           "status_label": "Complete",
-          "samples": [],
+          "samples": [
+            {
+              "sid": "51625",
+              "en_text": "Look alive, boys! We got a client here!"
+            },
+            {
+              "sid": "51623",
+              "en_text": "Why don’t you shut your trap and keep your eyes peeled? We’re on patrol here."
+            },
+            {
+              "sid": "50540",
+              "en_text": "The Shah's right, you know. We keep starting shit with Duty, but the pricks never get off their lazy asses."
+            }
+          ],
           "lines": [
             {
               "sid": "50540",
@@ -31992,7 +32039,24 @@
           "pct": 100.0,
           "status_class": "done",
           "status_label": "Complete",
-          "samples": [],
+          "samples": [
+            {
+              "sid": "53554",
+              "en_text": "I’m busy!"
+            },
+            {
+              "sid": "38697",
+              "en_text": "What are you… dammit, I told you to throw your food away!"
+            },
+            {
+              "sid": "43084",
+              "en_text": "You’re back, huh? Lost something, did you? Oh, right! You lost your chance to become a legend, you pansy!"
+            },
+            {
+              "sid": "53482",
+              "en_text": "Hold on there, partner. I’m not giving away his special teachings for free. As the Legend says, there's nothing more valuable than hard-earned experience. You catch my drift?"
+            }
+          ],
           "lines": [
             {
               "sid": "38694",

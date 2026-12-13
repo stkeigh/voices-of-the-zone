@@ -1,14 +1,21 @@
-# stalker2-voice-listen
+# ZONE VOICES — stalker2-voice-listen
 
-Private listen / docs repo for the S.T.A.L.K.E.R. 2 Ukrainian→English voice mod.
+Private listen / docs site for the S.T.A.L.K.E.R. 2 Ukrainian→English voice mod.
+
+**Open locally** (clone or Download ZIP) — GitHub will not stream private audio in-page.
 
 | Path | What |
 |------|------|
-| [docs/PROJECT.md](docs/PROJECT.md) | Goals, wins, failures, method |
-| [docs/CHARACTERS.md](docs/CHARACTERS.md) | Skif → English bandits plan + skip rules |
-| [docs/AUDIO_ON_GITHUB.md](docs/AUDIO_ON_GITHUB.md) | How audio playback works with a private repo |
-| [characters.json](characters.json) | Priority groups for the batch runner |
-| [progress/index.html](progress/index.html) | Per-character live progress + sample players |
-| [index.html](index.html) | Broader Spoken character sample reel |
+| [index.html](index.html) | Briefing — what the project does |
+| [characters.html](characters.html) | Operative roster — character completion |
+| [progress/index.html](progress/index.html) | Field samples + full line lists |
+| [assets/zone.css](assets/zone.css) | Zone UI |
+| [docs/PROJECT.md](docs/PROJECT.md) | Wins, failures, method |
+| [docs/CHARACTERS.md](docs/CHARACTERS.md) | Skif → bandits plan |
+| [docs/AUDIO_ON_GITHUB.md](docs/AUDIO_ON_GITHUB.md) | Why audio is embedded / relative |
 
-Clone or download this repo and open the HTML files locally to hear samples. GitHub’s website will not stream private audio in-page without leaking credentials — see the audio doc.
+Rebuild from the work tree:
+
+```bat
+python build_character_progress.py --push
+```

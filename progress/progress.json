@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T16:51:45Z",
-  "generated_local": "2026-12-14 02:51 Australia/Brisbane",
+  "generated_at": "2026-12-13T16:57:57Z",
+  "generated_local": "2026-12-14 02:57 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1616,
+  "spoken_wav_count": 1639,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 286,
-      "pending": 2733,
+      "ready": 309,
+      "pending": 2710,
       "keep_uk": 73,
-      "pct": 9.5,
+      "pct": 10.2,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 286,
-          "pending": 2733,
+          "ready": 309,
+          "pending": 2710,
           "keep_uk": 73,
-          "pct": 9.5,
+          "pct": 10.2,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,8 +42,8 @@
               "en_text": "Nope."
             },
             {
-              "sid": "51686",
-              "en_text": "I’d rather not get involved."
+              "sid": "63677",
+              "en_text": "Tell me about the Slag Heap."
             },
             {
               "sid": "45642",
@@ -1197,19 +1197,19 @@
             },
             {
               "sid": "36818",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Scared? You must have me confused with someone else. Nothing to be scared about."
             },
             {
               "sid": "36820",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Should I be?"
             },
             {
               "sid": "36822",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m not done here yet. I just wanted to chat for a bit."
             },
@@ -2793,19 +2793,19 @@
             },
             {
               "sid": "44903",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for the Colonel. Zotov sent me."
             },
             {
               "sid": "44916",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright. I’ll join the assault."
             },
             {
               "sid": "44919",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why is the Ward looking for Nestor?"
             },
@@ -2889,25 +2889,25 @@
             },
             {
               "sid": "45043",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Calm down. I’m here to talk."
             },
             {
               "sid": "45048",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got everything I wanted. Go to the balcony with your hands up. The Wardens will know we made a deal."
             },
             {
               "sid": "45051",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m already involved. I just need to figure out how. What kinds of deals?"
             },
             {
               "sid": "45054",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Diode? Who’s that?"
             },
@@ -3177,7 +3177,7 @@
             },
             {
               "sid": "45463",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’ve got the Ward at your doorstep. Tell me where Nestor is, and Korshunov won’t send his men in."
             },
@@ -3243,7 +3243,7 @@
             },
             {
               "sid": "45577",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for the Colonel. Zotov sent me."
             },
@@ -3723,13 +3723,13 @@
             },
             {
               "sid": "46643",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Setting up ambushes. Attacking. Robbing."
             },
             {
               "sid": "46648",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I want to talk to this Chornozem guy first."
             },
@@ -3747,7 +3747,7 @@
             },
             {
               "sid": "46667",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What the hell, Colonel?"
             },
@@ -4083,25 +4083,25 @@
             },
             {
               "sid": "47728",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "They keep the place secure for SIRCAA."
             },
             {
               "sid": "47730",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Taking over the Zone. Stealing whatever they want."
             },
             {
               "sid": "47732",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And I hadn’t really thought about it."
             },
             {
               "sid": "47737",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "My current goal is to find Nestor."
             },
@@ -4371,7 +4371,7 @@
             },
             {
               "sid": "48200",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Skif."
             },
@@ -9015,19 +9015,19 @@
             },
             {
               "sid": "57184",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’d like to smooth things over with you guys. I can’t have a drink in peace when they’re staring at me like that. This isn’t a deal."
             },
             {
               "sid": "57187",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here. I hope this helps."
             },
             {
               "sid": "57188",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need to think about it."
             },

@@ -10,7 +10,7 @@
 4. **Exception:** `manifest_non_verbal` / stage-direction / laugh lines that still contain real speech → synthesize.
 5. Work **character by character**, starting with **Skif (`pc`)** then **heavily English bandits**.
 6. **Lip sync:** reuse Unreal face assets where timing fits; new ACL face anims when English length does not match.
-7. Docs + per-character progress live in this private GitHub repo: [stalker2-voice-listen](https://github.com/OctoKeights/stalker2-voice-listen).
+7. Docs + per-character progress live in this private GitHub repo: [Voices of the Zone](https://github.com/OctoKeights/Voices-Of-The-Zone).
 
 ## Wins
 

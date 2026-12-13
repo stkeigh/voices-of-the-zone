@@ -1,4 +1,4 @@
-# Voices of the Zone — stalker2-voice-listen
+# Voices of the Zone
 
 Private listen / docs site for the S.T.A.L.K.E.R. 2 Ukrainian→English voice mod.
 

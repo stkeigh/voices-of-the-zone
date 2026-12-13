@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T05:42:44Z",
-  "generated_local": "2026-12-13 15:42 Australia/Brisbane",
+  "generated_at": "2026-12-13T05:45:04Z",
+  "generated_local": "2026-12-13 15:45 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1591,
+  "spoken_wav_count": 1592,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 258,
-      "pending": 2761,
+      "ready": 259,
+      "pending": 2760,
       "keep_uk": 73,
-      "pct": 8.5,
+      "pct": 8.6,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 258,
-          "pending": 2761,
+          "ready": 259,
+          "pending": 2760,
           "keep_uk": 73,
-          "pct": 8.5,
+          "pct": 8.6,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [],
@@ -6388,7 +6388,7 @@
             },
             {
               "sid": "51893",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Mastiff’s group got wiped out, and Mastiff himself got knocked unconscious. A Monolithian took him to an abandoned house."
             },

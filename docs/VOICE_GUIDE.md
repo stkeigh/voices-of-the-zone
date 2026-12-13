@@ -76,6 +76,7 @@ Pitch rise/drop is **not** controllable in Chatterbox. We approximate with **gap
 | Words glued across sentences | Gaps crushed too hard | Raise `MAX_INTERNAL_GAP_S`; use `gap_after_phrase` in `assemble` |
 | Mid-sentence empty hole | Old UA length-lock / line-local UA silence | Confirm lock is `canonical_dry_{speaker}.wav`; no UA duration lock |
 | Sounds hesitant / stop-start | Gaps too long (2–4 s) | Lower period/question gaps; don’t pad topic-shift by default |
+| Question rise too sharp / cringy “me?” | Chatterbox exaggeration (expressiveness) | Redo with `redo_spoken_sids.py SID --exag-scale 0.5` (half intensity). True pitch isn’t editable |
 | Wrong accent / casting | EN speaker lock | Timbre must stay UA profile |
 | SIRCAA said as “sir-cah-ah” | Missing pronounce rewrite | Confirm `prep_english_text` → SIRCA; redo sid |
 | Whisper “missing” a name | ASR miss, not always a bad take | Listen; names often false alarms |

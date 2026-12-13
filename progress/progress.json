@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T16:57:57Z",
-  "generated_local": "2026-12-14 02:57 Australia/Brisbane",
+  "generated_at": "2026-12-13T17:01:10Z",
+  "generated_local": "2026-12-14 03:01 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1639,
+  "spoken_wav_count": 1669,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 309,
-      "pending": 2710,
+      "ready": 339,
+      "pending": 2680,
       "keep_uk": 73,
-      "pct": 10.2,
+      "pct": 11.2,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 309,
-          "pending": 2710,
+          "ready": 339,
+          "pending": 2680,
           "keep_uk": 73,
-          "pct": 10.2,
+          "pct": 11.2,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Nope."
             },
             {
-              "sid": "63677",
-              "en_text": "Tell me about the Slag Heap."
+              "sid": "38689",
+              "en_text": "What exactly does a guide do?"
             },
             {
-              "sid": "45642",
-              "en_text": "I’m a man of my word. Here are your sensors."
+              "sid": "15523",
+              "en_text": "What kind of artifact? How could it help you?"
             },
             {
               "sid": "51566",
@@ -1647,19 +1647,19 @@
             },
             {
               "sid": "39336",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "With whom exactly am I talking?"
             },
             {
               "sid": "39337",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "For now? Are you threatening me?"
             },
             {
               "sid": "39338",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kind of game are you playing?"
             },
@@ -1677,7 +1677,7 @@
             },
             {
               "sid": "39473",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, got it."
             },
@@ -2079,7 +2079,7 @@
             },
             {
               "sid": "40800",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s with all this security?"
             },
@@ -2913,13 +2913,13 @@
             },
             {
               "sid": "45066",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Diode, Nestor’s tech. He might know where his boss went."
             },
             {
               "sid": "45067",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You didn’t tell me you were going to shoot Chornozem and leave me alone against his entire gang!"
             },
@@ -2991,61 +2991,61 @@
             },
             {
               "sid": "45274",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yeah, I trust Richter. He’s the one who gave us your coordinates. Said you could help find Nestor."
             },
             {
               "sid": "45275",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You can’t trust nobody. Always better to ask: what’s in it for me?"
             },
             {
               "sid": "45277",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Nestor."
             },
             {
               "sid": "45281",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'll see what I can do to help your people."
             },
             {
               "sid": "45285",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why don’t you rescue your men on your own? Am I really that special?"
             },
             {
               "sid": "45287",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What do you need Nestor for?"
             },
             {
               "sid": "45290",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Too organized for drifters. Who are you?"
             },
             {
               "sid": "45313",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "When I was there, someone called and helped me get out. One of yours?"
             },
             {
               "sid": "45315",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your people are gone. Seems like you already know that, don’t you?"
             },
             {
               "sid": "45317",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found something while I was in there."
             },
@@ -3405,25 +3405,25 @@
             },
             {
               "sid": "45918",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You heard anything about this spot?"
             },
             {
               "sid": "45934",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why were you trying to get here?"
             },
             {
               "sid": "45936",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What happened on the way here with you?"
             },
             {
               "sid": "45978",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "He was in good spirits."
             },
@@ -3549,7 +3549,7 @@
             },
             {
               "sid": "46064",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need information about scanners, and I’m looking for a man named Nestor. Do you know him?"
             },
@@ -3735,13 +3735,13 @@
             },
             {
               "sid": "46650",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Agree to your terms."
             },
             {
               "sid": "46653",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll join the assault."
             },
@@ -4107,19 +4107,19 @@
             },
             {
               "sid": "47740",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why assault it? The bandits would be more talkative alive."
             },
             {
               "sid": "47746",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And who are you working for, anyway?"
             },
             {
               "sid": "47748",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you think you can change the Zone? No one’s ever succeeded at that before."
             },
@@ -4137,19 +4137,19 @@
             },
             {
               "sid": "47774",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "There’s only information about Nestor."
             },
             {
               "sid": "47793",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Nothing so far. It might help if I knew what I was looking for."
             },
             {
               "sid": "47794",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve already looked. Nothing unusual."
             },

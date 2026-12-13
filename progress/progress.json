@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T21:05:50Z",
-  "generated_local": "2026-12-14 07:05 Australia/Brisbane",
+  "generated_at": "2026-12-13T21:12:18Z",
+  "generated_local": "2026-12-14 07:12 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2925,
+  "spoken_wav_count": 2952,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1592,
-      "pending": 1427,
+      "ready": 1619,
+      "pending": 1400,
       "keep_uk": 73,
-      "pct": 52.7,
+      "pct": 53.6,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1592,
-          "pending": 1427,
+          "ready": 1619,
+          "pending": 1400,
           "keep_uk": 73,
-          "pct": 52.7,
+          "pct": 53.6,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "54560",
-              "en_text": "Easy now. I’m already leaving."
+              "sid": "63432",
+              "en_text": "Your guess is as good as mine."
             },
             {
-              "sid": "54449",
-              "en_text": "Yeah. And inside, there was a really good gun."
+              "sid": "57264",
+              "en_text": "Used to having Beard back on the Sultansk yet?"
             },
             {
               "sid": "51566",
@@ -621,13 +621,13 @@
             },
             {
               "sid": "28021",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’ll pull it out for you."
             },
             {
               "sid": "28022",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No. Do it yourself."
             },
@@ -639,25 +639,25 @@
             },
             {
               "sid": "28054",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t see your name on the gun. Guess it’s mine now."
             },
             {
               "sid": "28055",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Right. That’s why the gun is mine now."
             },
             {
               "sid": "28096",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You're still alive without a gun, huh? Nice."
             },
             {
               "sid": "28098",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How's the gun? Any misfires?"
             },
@@ -1701,7 +1701,7 @@
             },
             {
               "sid": "39524",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I read you."
             },
@@ -1767,31 +1767,31 @@
             },
             {
               "sid": "39726",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t know who Gonzo is, but everyone here is dead."
             },
             {
               "sid": "39730",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got it, I’ll try to find it."
             },
             {
               "sid": "39734",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, I reckon I'll pass on this one. I don’t really like it."
             },
             {
               "sid": "39736",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found a PDA on a dead Freedom member. Edik the Dome. You know him?"
             },
             {
               "sid": "39742",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Nothing special — other than a pile of dead bodies, of course."
             },
@@ -2433,7 +2433,7 @@
             },
             {
               "sid": "44228",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why won’t you retrieve it on your own?"
             },
@@ -3909,7 +3909,7 @@
             },
             {
               "sid": "47086",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got no clue what’s happening here."
             },
@@ -7161,19 +7161,19 @@
             },
             {
               "sid": "53210",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What the hell are you doing here?"
             },
             {
               "sid": "53213",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why didn’t you come to help when I was fighting that mutant?"
             },
             {
               "sid": "53216",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m heading off while there’s still time someone doesn’t decide to attack."
             },
@@ -8241,55 +8241,55 @@
             },
             {
               "sid": "55703",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yes. A warning would’ve been nice, by the way."
             },
             {
               "sid": "55706",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Relax, the mutant's been dealt with. You’re free to go."
             },
             {
               "sid": "55709",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re a scientist, right? What were you doing here?"
             },
             {
               "sid": "55713",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "When you ask for help, don’t keep people in the dark. That kind of thing can get you shot."
             },
             {
               "sid": "55715",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I have to go. Good luck."
             },
             {
               "sid": "55717",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Someone’s coming to pick you up?"
             },
             {
               "sid": "55720",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Relax, that mutant is gone. I have to get going."
             },
             {
               "sid": "55722",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Go to the Slag Heap. Stick to the roads. If you run into bandits, give them everything you've got. If it’s mutants, run like hell. Once you get there, hire a guide. Don't haggle."
             },
             {
               "sid": "55725",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Gather all the supplies from your colleagues, stay quiet, and wait for the evacuation group."
             },
@@ -8637,7 +8637,7 @@
             },
             {
               "sid": "56622",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I sorted out the mutant."
             },

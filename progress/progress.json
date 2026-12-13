@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T18:19:47Z",
-  "generated_local": "2026-12-14 04:19 Australia/Brisbane",
+  "generated_at": "2026-12-13T18:23:08Z",
+  "generated_local": "2026-12-14 04:23 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2161,
+  "spoken_wav_count": 2187,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 828,
-      "pending": 2191,
+      "ready": 854,
+      "pending": 2165,
       "keep_uk": 73,
-      "pct": 27.4,
+      "pct": 28.3,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 828,
-          "pending": 2191,
+          "ready": 854,
+          "pending": 2165,
           "keep_uk": 73,
-          "pct": 27.4,
+          "pct": 28.3,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,8 +42,8 @@
               "en_text": "We?"
             },
             {
-              "sid": "52963",
-              "en_text": "Okay, if that's what you want."
+              "sid": "53370",
+              "en_text": "Where are you thinking to run?"
             },
             {
               "sid": "32968",
@@ -1119,7 +1119,7 @@
             },
             {
               "sid": "36398",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I can't do what you asked."
             },
@@ -1131,7 +1131,7 @@
             },
             {
               "sid": "36402",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, alright, fine. I'll do it."
             },
@@ -1215,13 +1215,13 @@
             },
             {
               "sid": "36877",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I took care of those mutants."
             },
             {
               "sid": "37020",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Is this what you asked me to bring you?"
             },
@@ -4383,19 +4383,19 @@
             },
             {
               "sid": "48221",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "One of your people is a rat."
             },
             {
               "sid": "48228",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who is Kryvenko? Why do you suspect him?"
             },
             {
               "sid": "48230",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. We have a deal."
             },
@@ -4425,7 +4425,7 @@
             },
             {
               "sid": "48248",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Did you find out anything about the Monolithian PDA? Nothing should get in the way of tracking it now."
             },
@@ -4461,13 +4461,13 @@
             },
             {
               "sid": "48286",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So what kind of device is this, Captain?"
             },
             {
               "sid": "48290",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Can we track him? I’d like to talk to him too."
             },
@@ -4503,7 +4503,7 @@
             },
             {
               "sid": "48310",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "From the Ward to the Monolith? How is that possible?"
             },
@@ -4521,7 +4521,7 @@
             },
             {
               "sid": "48351",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'll talk to Kryvenko first."
             },
@@ -5661,7 +5661,7 @@
             },
             {
               "sid": "50558",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That’s all that’s left of it."
             },
@@ -6051,7 +6051,7 @@
             },
             {
               "sid": "51490",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I intercepted a message about a plot to sabotage Icarus. It was sent over an old frequency — a Monolithian one. Just like the PDA the traitor used to communicate."
             },
@@ -6843,7 +6843,7 @@
             },
             {
               "sid": "52546",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What's the point of these antennas?"
             },
@@ -7749,7 +7749,7 @@
             },
             {
               "sid": "54160",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’ll take care of it."
             },
@@ -7761,13 +7761,13 @@
             },
             {
               "sid": "54205",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Some weird device. It was giving off more radiation than an anomaly. I didn’t feel right until I broke it to pieces."
             },
             {
               "sid": "54206",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A compact T installation. I’ve seen one of those before. It had more radiation than any anomaly."
             },
@@ -8229,13 +8229,13 @@
             },
             {
               "sid": "55663",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remind me where I can find Shterev?"
             },
             {
               "sid": "55666",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remind me where I can find Shterev."
             },
@@ -11619,19 +11619,19 @@
             },
             {
               "sid": "63819",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I had a little chat with those thugs. There were no survivors."
             },
             {
               "sid": "63821",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I took care of those stalkers for you."
             },
             {
               "sid": "63825",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found out what happened to that man of yours. He's dead."
             },
@@ -11811,19 +11811,19 @@
             },
             {
               "sid": "64132",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you remember asking me to get the artifact?"
             },
             {
               "sid": "64134",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here it is. I'd like my payment now."
             },
             {
               "sid": "64136",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I haven't found it yet."
             },

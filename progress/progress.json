@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T18:48:17Z",
-  "generated_local": "2026-12-14 04:48 Australia/Brisbane",
+  "generated_at": "2026-12-13T18:51:42Z",
+  "generated_local": "2026-12-14 04:51 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2380,
+  "spoken_wav_count": 2413,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1047,
-      "pending": 1972,
+      "ready": 1080,
+      "pending": 1939,
       "keep_uk": 73,
-      "pct": 34.7,
+      "pct": 35.8,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1047,
-          "pending": 1972,
+          "ready": 1080,
+          "pending": 1939,
           "keep_uk": 73,
-          "pct": 34.7,
+          "pct": 35.8,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "55091",
-              "en_text": "And what do you want me to do?"
+              "sid": "54560",
+              "en_text": "Easy now. I’m already leaving."
             },
             {
-              "sid": "35162",
-              "en_text": "Alright, I’ll do it. But no vodka as payment."
+              "sid": "50662",
+              "en_text": "Did he say anything at all? Is he conscious?"
             },
             {
               "sid": "51566",
@@ -4041,25 +4041,25 @@
             },
             {
               "sid": "47648",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay, let’s assume I’m in. What kind of show is this?"
             },
             {
               "sid": "47653",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I've got the money. Where do I spend it?"
             },
             {
               "sid": "47655",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You want the money or not?"
             },
             {
               "sid": "47658",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It's time to put an end to this circus."
             },
@@ -4161,19 +4161,19 @@
             },
             {
               "sid": "47860",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who the hell are you?"
             },
             {
               "sid": "47862",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s actually happening here?"
             },
             {
               "sid": "47865",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm from Beard. I'm looking for his men."
             },
@@ -4239,7 +4239,7 @@
             },
             {
               "sid": "48073",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did you end up getting captured?"
             },
@@ -4251,7 +4251,7 @@
             },
             {
               "sid": "48075",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did you get captured by the bandits?"
             },
@@ -4533,13 +4533,13 @@
             },
             {
               "sid": "48362",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Enough talk. Let them go."
             },
             {
               "sid": "48393",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Enough talk. Let him go."
             },
@@ -4665,67 +4665,67 @@
             },
             {
               "sid": "48625",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for work. Got any?"
             },
             {
               "sid": "48634",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Again, what exactly does Sultan need?"
             },
             {
               "sid": "48640",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Kalyna said you needed help with something."
             },
             {
               "sid": "48646",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You should find another helper."
             },
             {
               "sid": "48649",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What's so important inside the case?"
             },
             {
               "sid": "48651",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why don't you just send your own guys to get the case?"
             },
             {
               "sid": "48653",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'll bring you your case back."
             },
             {
               "sid": "48657",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got what you asked for."
             },
             {
               "sid": "48665",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The Sultan’s problem is solved."
             },
             {
               "sid": "48667",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And where else would they come from?"
             },
             {
               "sid": "48671",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kind of problem did you say you needed me for again?"
             },
@@ -5529,7 +5529,7 @@
             },
             {
               "sid": "50286",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "When Kalina hired me to take you out."
             },
@@ -5625,13 +5625,13 @@
             },
             {
               "sid": "50477",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "She's a real piece of work."
             },
             {
               "sid": "50479",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "But the Zone is still the Zone."
             },
@@ -7719,25 +7719,25 @@
             },
             {
               "sid": "54048",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Take the case if it's that important to you."
             },
             {
               "sid": "54051",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'll manage without the case."
             },
             {
               "sid": "54053",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "But it turned out to be empty. So why was it so important to you?"
             },
             {
               "sid": "54056",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I dealt with them."
             },
@@ -8109,7 +8109,7 @@
             },
             {
               "sid": "55329",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Some loners attacked me. They wanted your briefcase too."
             },
@@ -8379,19 +8379,19 @@
             },
             {
               "sid": "55903",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What about the Sultansk now?"
             },
             {
               "sid": "55907",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And where did Kalina disappear to?"
             },
             {
               "sid": "55909",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, I have to go."
             },

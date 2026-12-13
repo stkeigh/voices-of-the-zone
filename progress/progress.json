@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T17:20:38Z",
-  "generated_local": "2026-12-14 03:20 Australia/Brisbane",
+  "generated_at": "2026-12-13T17:25:22Z",
+  "generated_local": "2026-12-14 03:25 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1843,
+  "spoken_wav_count": 1871,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 512,
-      "pending": 2507,
+      "ready": 540,
+      "pending": 2479,
       "keep_uk": 73,
-      "pct": 17.0,
+      "pct": 17.9,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 512,
-          "pending": 2507,
+          "ready": 540,
+          "pending": 2479,
           "keep_uk": 73,
-          "pct": 17.0,
+          "pct": 17.9,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -999,7 +999,7 @@
             },
             {
               "sid": "35144",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hmm... Pour some. Why not?"
             },
@@ -1011,19 +1011,19 @@
             },
             {
               "sid": "35150",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here’s to the fallen."
             },
             {
               "sid": "35152",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let's... let's to the Zone."
             },
             {
               "sid": "35154",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here’s to good company."
             },
@@ -1053,7 +1053,7 @@
             },
             {
               "sid": "35174",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Did you already give your friend the vodka?"
             },
@@ -16827,55 +16827,55 @@
             },
             {
               "sid": "86453",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You said you had a job for me, a lab or something. Tell me."
             },
             {
               "sid": "86454",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you have any work for me?"
             },
             {
               "sid": "86458",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not that I recall."
             },
             {
               "sid": "86459",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That one down south? I've been there."
             },
             {
               "sid": "86464",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I can't right now."
             },
             {
               "sid": "86467",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Fine. Where should we start?"
             },
             {
               "sid": "86471",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You talked about a job. Still need that Emitter?"
             },
             {
               "sid": "86474",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I was in your lab. And you know, I didn't like it one bit."
             },
             {
               "sid": "86480",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your diggers didn't get drunk or scared. They all died on the lower level."
             },
@@ -16887,13 +16887,13 @@
             },
             {
               "sid": "86621",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry, but I don't have the emitter."
             },
             {
               "sid": "86623",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I forgot the emitter. It's yours."
             },
@@ -16911,31 +16911,31 @@
             },
             {
               "sid": "86644",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What exactly do you need?"
             },
             {
               "sid": "86646",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What do you know about this lower level?"
             },
             {
               "sid": "86648",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How do you know about that place?"
             },
             {
               "sid": "86653",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why do you need the emitter? Want to sell it?"
             },
             {
               "sid": "86658",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What do I get in return?"
             },
@@ -16965,7 +16965,7 @@
             },
             {
               "sid": "86686",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found out something... Turns out you yourself offered Nestor to use the Aggression Suppressor for questioning."
             },
@@ -16983,25 +16983,25 @@
             },
             {
               "sid": "86693",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You were the one melting people's minds."
             },
             {
               "sid": "86699",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Think it's broke. Had some issues on my way here."
             },
             {
               "sid": "86708",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And whose aggression does this Suppressor suppress?"
             },
             {
               "sid": "86711",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And what makes you so sure the suppressor is on the lower level of the lab?"
             },
@@ -17031,13 +17031,13 @@
             },
             {
               "sid": "86747",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Gave it to Mikheyev, its creator."
             },
             {
               "sid": "86758",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright. What do I need to do?"
             },

@@ -37,6 +37,16 @@ cd /d D:\Stalker2_VoiceMod_Work\v5_cosyvoice
 
 Or: `--speakers pc` / `--speakers general_bandits,gen_bandits_84696429,...`
 
+### Starting a new quality run (important)
+
+Archive old Spoken wavs for that speaker **first** so the listen site does not keep playing stale takes:
+
+```bat
+..\venv\Scripts\python.exe reset_speaker_run.py --speakers pc --push
+```
+
+Optional `--keep sid1,sid2` leaves preview lines in place. Archives land under `spoken_all/_runs_archive/`.
+
 After new wavs land, refresh + push:
 
 ```bat

@@ -127,13 +127,20 @@ If several lines share one symptom → fix the **guide/code rule**, then batch-r
 
 ---
 
-## 8. When rules change
+## 8. When rules change / starting a new run
 
 1. Update **this file** first (symptoms + tables).
 2. Mirror numbers / rewrites in `speak_all.py`.
-3. Rebuild field-notes / listen site (`build_character_progress.py`).
-4. `redo_spoken_sids.py` for affected sids (e.g. all SIRCAA lines after §2 change).
-5. Note the date at the top of this guide.
+3. **Remove old attempts from the ready pool** before regenerating a character — otherwise the listen site still plays stale takes and reviewers get the wrong idea:
+   ```bat
+   ..\venv\Scripts\python.exe reset_speaker_run.py --speakers pc --push
+   :: preview only: keep a few new takes while archiving the rest
+   ..\venv\Scripts\python.exe reset_speaker_run.py --speakers pc --keep 62492,38689,38684,59007,59024 --push
+   ```
+   Wavs move to `spoken_all/_runs_archive/<stamp>_<speaker>/` (not deleted). Site lines go back to **queued** until re-spoken.
+4. Rebuild / push listen site (the reset script does this when `--push` is set).
+5. Regenerate with `speak_all.py` or `redo_spoken_sids.py`.
+6. Note the date at the top of this guide.
 
 ---
 

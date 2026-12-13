@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T18:26:29Z",
-  "generated_local": "2026-12-14 04:26 Australia/Brisbane",
+  "generated_at": "2026-12-13T18:29:52Z",
+  "generated_local": "2026-12-14 04:29 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2212,
+  "spoken_wav_count": 2237,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 879,
-      "pending": 2140,
+      "ready": 904,
+      "pending": 2115,
       "keep_uk": 73,
-      "pct": 29.1,
+      "pct": 29.9,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 879,
-          "pending": 2140,
+          "ready": 904,
+          "pending": 2115,
           "keep_uk": 73,
-          "pct": 29.1,
+          "pct": 29.9,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "51533",
-              "en_text": "I’ve been there. They're dead."
+              "sid": "53391",
+              "en_text": "He didn't pay me for the deal."
             },
             {
-              "sid": "17091",
-              "en_text": "But it has to be me that goes there. Not you."
+              "sid": "35162",
+              "en_text": "Alright, I’ll do it. But no vodka as payment."
             },
             {
               "sid": "51566",
@@ -4953,31 +4953,31 @@
             },
             {
               "sid": "49083",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I brought some cargo. I believe it's yours."
             },
             {
               "sid": "49085",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It looks like you've got a problem. Maybe I can help."
             },
             {
               "sid": "49090",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm working for the Ward. Here's my pass."
             },
             {
               "sid": "49092",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why don't you allow loners on the island?"
             },
             {
               "sid": "49095",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What is this place, anyway?"
             },
@@ -4989,13 +4989,13 @@
             },
             {
               "sid": "49109",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I just stumbled across it. I came to the island looking for Strider."
             },
             {
               "sid": "49113",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s so important about the cargo I brought?"
             },
@@ -5313,7 +5313,7 @@
             },
             {
               "sid": "49657",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’ll get going."
             },
@@ -5349,19 +5349,19 @@
             },
             {
               "sid": "49959",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "For everyone… how come?"
             },
             {
               "sid": "49961",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What happened there?"
             },
             {
               "sid": "49963",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need to get on the roof. I want to help."
             },
@@ -6345,61 +6345,61 @@
             },
             {
               "sid": "51843",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What were you and Khors arguing about? Need a hand?"
             },
             {
               "sid": "51847",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The Noontiders don’t seem too upset about the zombie."
             },
             {
               "sid": "51849",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "One zombie and a switch? And Noontide still hasn’t dealt with it?"
             },
             {
               "sid": "51851",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll see what I can do about it."
             },
             {
               "sid": "51854",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’d rather not get involved right now."
             },
             {
               "sid": "51858",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The job is done."
             },
             {
               "sid": "51861",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I turned off the antenna, but I left Kvashka alone."
             },
             {
               "sid": "51870",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I turned off the antenna. You can take Kvashka’s body down."
             },
             {
               "sid": "51875",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Have you dealt with the psi-antenna and the zombie on the roof yet?"
             },
             {
               "sid": "51889",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "About the job you asked me to do…"
             },
@@ -7599,7 +7599,7 @@
             },
             {
               "sid": "53846",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I wanted to talk to you about that zombie on the roof."
             },
@@ -7659,7 +7659,7 @@
             },
             {
               "sid": "53895",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’ll do what I can."
             },
@@ -7989,7 +7989,7 @@
             },
             {
               "sid": "55106",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re right on time. You can send your guys home. Here are the coordinates."
             },
@@ -8001,7 +8001,7 @@
             },
             {
               "sid": "55111",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got bad news: none of them made it."
             },

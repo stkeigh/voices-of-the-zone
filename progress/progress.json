@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T18:03:26Z",
-  "generated_local": "2026-12-14 04:03 Australia/Brisbane",
+  "generated_at": "2026-12-13T18:06:47Z",
+  "generated_local": "2026-12-14 04:06 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2058,
+  "spoken_wav_count": 2084,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 726,
-      "pending": 2293,
+      "ready": 752,
+      "pending": 2267,
       "keep_uk": 73,
-      "pct": 24.0,
+      "pct": 24.9,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 726,
-          "pending": 2293,
+          "ready": 752,
+          "pending": 2267,
           "keep_uk": 73,
-          "pct": 24.0,
+          "pct": 24.9,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Skif."
             },
             {
-              "sid": "45493",
-              "en_text": "Alright, I’ll leave you to it."
+              "sid": "51533",
+              "en_text": "I’ve been there. They're dead."
             },
             {
-              "sid": "35162",
-              "en_text": "Alright, I’ll do it. But no vodka as payment."
+              "sid": "15523",
+              "en_text": "What kind of artifact? How could it help you?"
             },
             {
               "sid": "51566",
@@ -123,7 +123,7 @@
             },
             {
               "sid": "6050",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need some SIRCAA pills. Captain’s orders."
             },
@@ -4755,13 +4755,13 @@
             },
             {
               "sid": "48781",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I heard gunshots. What happened?"
             },
             {
               "sid": "48783",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Shh-shh-shh. Calm down. Captain Senkevych sent me. I’m here to help."
             },
@@ -4863,13 +4863,13 @@
             },
             {
               "sid": "48869",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What are you talking about? Who is ‘he’?"
             },
             {
               "sid": "48873",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why did you turn against your own? What did they offer you?"
             },
@@ -7023,7 +7023,7 @@
             },
             {
               "sid": "52971",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m not letting you out of here alive."
             },
@@ -7803,67 +7803,67 @@
             },
             {
               "sid": "54302",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You said you could help me."
             },
             {
               "sid": "54313",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So where do I find these sensors?"
             },
             {
               "sid": "54320",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How do you know who I’m looking for?"
             },
             {
               "sid": "54323",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "\"People you just can’t say no to\"? Who are they?"
             },
             {
               "sid": "54325",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That sounds threatening."
             },
             {
               "sid": "54328",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I think you had different people with you the last time we met."
             },
             {
               "sid": "54330",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And you agree with that?"
             },
             {
               "sid": "54355",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Thanks. I’ll go."
             },
             {
               "sid": "54359",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And what’s in it for you?"
             },
             {
               "sid": "54373",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What about you? What are you going to do?"
             },
             {
               "sid": "54376",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You were right. I found some sensors on the Warden’s body."
             },
@@ -7875,49 +7875,49 @@
             },
             {
               "sid": "54455",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got a permit from Colonel Korshunov."
             },
             {
               "sid": "54458",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Easy now. Why are you so nervous?"
             },
             {
               "sid": "54460",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for someone. And he's in there."
             },
             {
               "sid": "54463",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got a permit from Colonel Korshunov."
             },
             {
               "sid": "54466",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Easy now. Why are you so nervous?"
             },
             {
               "sid": "54553",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for someone, and he's in there."
             },
             {
               "sid": "54555",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Easy now. I’m already leaving."
             },
             {
               "sid": "54560",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Easy now. I’m already leaving."
             },
@@ -8037,7 +8037,7 @@
             },
             {
               "sid": "55226",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Lieutenant, wake up. You must have been under psi-influence."
             },

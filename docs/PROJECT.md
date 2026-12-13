@@ -1,6 +1,6 @@
 # S.T.A.L.K.E.R. 2 — Ukrainian → English voice mod
 
-Private work log for the Spoken English rebuild. Goal: keep Ukrainian **timbre and character**, speak natural English (no Scottish/British vanilla twang), and rebuild lip sync to the English audio. Everything stays local (no cloud migration). Vanilla GOG paks are never modified; we ship `zzzz_` override packs only.
+**Voices of the Zone** — private work log for the Spoken English rebuild. Goal: keep Ukrainian **timbre and character**, speak natural English (not a Cockney, Scottish, or American casting call), and rebuild lip sync to the English audio. Everything stays local (no cloud migration). Vanilla GOG paks are never modified; we ship `zzzz_` override packs only.
 
 ## What we are doing
 
@@ -14,7 +14,7 @@ Private work log for the Spoken English rebuild. Goal: keep Ukrainian **timbre a
 
 ## Wins
 
-- **Timbre lock works.** Chatterbox + Ukrainian reference keeps Zone-sounding voices instead of vanilla EN casting.
+- **Timbre lock works.** Chatterbox + Ukrainian reference keeps Zone-sounding voices — not Cockney, Scottish, or American casting.
 - **Natural English flow** (after dropping UA length/pause lock) fixed the mid-sentence stops and choppy Faust-style phrasing.
 - **Keep-UA for grunts** stopped the model inventing fake pain voices (e.g. sid 56496).
 - **Inventory + skip rules** make the scope honest: ~26k lines, only speech gets TTS.

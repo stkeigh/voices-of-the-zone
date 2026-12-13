@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T19:51:38Z",
-  "generated_local": "2026-12-14 05:51 Australia/Brisbane",
+  "generated_at": "2026-12-13T20:01:02Z",
+  "generated_local": "2026-12-14 06:01 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2592,
+  "spoken_wav_count": 2614,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1259,
-      "pending": 1760,
+      "ready": 1281,
+      "pending": 1738,
       "keep_uk": 73,
-      "pct": 41.7,
+      "pct": 42.4,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1259,
-          "pending": 1760,
+          "ready": 1281,
+          "pending": 1738,
           "keep_uk": 73,
-          "pct": 41.7,
+          "pct": 42.4,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "58745",
-              "en_text": "What are you going to do next?"
+              "sid": "54555",
+              "en_text": "Easy now. I’m already leaving."
             },
             {
-              "sid": "67438",
-              "en_text": "No one sent me. Guess today’s your lucky day."
+              "sid": "47066",
+              "en_text": "You say you got the finest bread in the Zone?"
             },
             {
               "sid": "51566",
@@ -777,13 +777,13 @@
             },
             {
               "sid": "31127",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right, all right. I’m already leaving."
             },
             {
               "sid": "31132",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not anymore. You have to share now."
             },
@@ -3831,55 +3831,55 @@
             },
             {
               "sid": "46998",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What are we waiting for?"
             },
             {
               "sid": "46999",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Are you the last in the line?"
             },
             {
               "sid": "47000",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Seriously, what’s with the crowd?"
             },
             {
               "sid": "47001",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And something… apart from bread is there?"
             },
             {
               "sid": "47003",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Then I'll be right behind you."
             },
             {
               "sid": "47004",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I should get going."
             },
             {
               "sid": "47065",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The same as everyone else: a loaf of bread."
             },
             {
               "sid": "47066",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You say you got the finest bread in the Zone?"
             },
             {
               "sid": "47071",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sure. If anyone asks, I’m behind you."
             },
@@ -4875,19 +4875,19 @@
             },
             {
               "sid": "48916",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here you go."
             },
             {
               "sid": "48917",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "None left for freebies."
             },
             {
               "sid": "48920",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What's up here?"
             },
@@ -4899,19 +4899,19 @@
             },
             {
               "sid": "48927",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kind of job was it?"
             },
             {
               "sid": "48931",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Based on the Freedom members’ messages, they hired you to take out loners, right?"
             },
             {
               "sid": "48932",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I have to go. See you around."
             },
@@ -4923,19 +4923,19 @@
             },
             {
               "sid": "48935",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What for? If it wasn’t you, they’d just find another gun for hire. There’s always someone else."
             },
             {
               "sid": "48937",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Lecture? No. I’ll just put you down like a dog."
             },
             {
               "sid": "48939",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got another plan. You pay me, and I don’t tell Sidorovich that you wanted to kill his boys."
             },
@@ -15471,13 +15471,13 @@
             },
             {
               "sid": "68167",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who’s this Vetal?"
             },
             {
               "sid": "68170",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let me patch you up first."
             },

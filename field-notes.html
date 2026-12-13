@@ -2,23 +2,34 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Wins, failures, and the Spoken method for Voices of the Zone.">
+<meta name="color-scheme" content="dark">
 <title>Field notes — Voices of the Zone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="assets/zone.css">
+<script defer src="assets/site.js"></script>
 </head>
 <body class="zone">
 <div class="fog" aria-hidden="true"></div>
 <div class="shell">
 
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="topnav">
-  <div class="mark">Voices of the <span>Zone</span></div>
-  <nav><a href="index.html">Briefing</a><a href="characters.html">Characters</a><a href="progress/index.html">Field samples</a><a href="field-notes.html" class="active">Field notes</a></nav>
+  <a class="mark" href="index.html">Voices of the <span>Zone</span></a>
+  <nav aria-label="Primary"><a href="index.html">Briefing</a><a href="characters.html">Characters</a><a href="progress/index.html">Samples</a><a href="field-notes.html" class="active" aria-current="page">Field notes</a></nav>
 </header>
+<main id="main">
 <section class="page-hero">
-  <div class="hero-bg" aria-hidden="true"></div>
-  <div class="hero-inner" style="position:relative;z-index:1">
+  <div class="hero-bg" role="img" aria-label="Zone landscape"></div>
+  <div class="hero-inner">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Briefing</a><span aria-hidden="true">/</span>
+      <span aria-current="page">Field notes</span>
+    </nav>
     <div class="stamp-row">
       <span class="chip live">Archive</span>
-      <span class="chip">Updated 2026-12-13 15:24 Australia/Brisbane</span>
+      <span class="chip">Updated 2026-12-13 15:28 Australia/Brisbane</span>
     </div>
     <h1 class="brand" style="font-size:clamp(2rem,6vw,3.6rem)">Field<em>notes</em></h1>
     <p class="lede">Wins, failures, and the method we are running now — so we do not repeat the dead ends.</p>
@@ -95,15 +106,15 @@
 <section class="section">
   <h2>Audio from GitHub</h2>
   <p class="sub">Embedded base64 MP3 samples play once the HTML is open — including from this private repo. Separate raw.githubusercontent.com MP3 links still need auth. Full wav trees stay off GitHub.</p>
-  <p><a class="btn" href="characters.html">Character list</a>
+  <p><a class="btn primary" href="characters.html">Review characters</a>
      <a class="btn ghost" href="docs/PROJECT.md">Raw markdown</a></p>
 </section>
+</main>
 
-
-<footer class="site-foot">
-  Private archive · Spoken wavs on disk: 1541 ·
-  Updated <span id="gen">2026-12-13 15:24 Australia/Brisbane</span>
-  · Open HTML from a clone/ZIP to hear samples · Vanilla paks untouched
+<footer class="site-foot" role="contentinfo">
+  Private archive · Spoken wavs on disk: 1542 ·
+  Updated <span id="gen">2026-12-13 15:28 Australia/Brisbane</span>
+  · Samples play from embedded audio · Vanilla paks untouched
 </footer>
 </div>
 </body></html>

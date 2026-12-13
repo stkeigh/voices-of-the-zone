@@ -2,30 +2,37 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ukrainian timbre. English rebuilt for the Zone — not a Cockney, Scottish, or American casting call.">
+<meta name="color-scheme" content="dark">
 <title>Voices of the Zone — S.T.A.L.K.E.R. 2 English rebuild</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="assets/zone.css">
+<script defer src="assets/site.js"></script>
 </head>
 <body class="zone">
 <div class="fog" aria-hidden="true"></div>
 <div class="shell">
 
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="topnav">
-  <div class="mark">Voices of the <span>Zone</span></div>
-  <nav><a href="index.html" class="active">Briefing</a><a href="characters.html">Characters</a><a href="progress/index.html">Field samples</a><a href="field-notes.html">Field notes</a></nav>
+  <a class="mark" href="index.html">Voices of the <span>Zone</span></a>
+  <nav aria-label="Primary"><a href="index.html" class="active" aria-current="page">Briefing</a><a href="characters.html">Characters</a><a href="progress/index.html">Samples</a><a href="field-notes.html">Field notes</a></nav>
 </header>
-<section class="hero">
-  <div class="hero-bg" aria-hidden="true"></div>
+<main id="main">
+<section class="hero" aria-label="Briefing">
+  <div class="hero-bg" role="img" aria-label="Misty Chernobyl nuclear plant across the Zone at dusk"></div>
   <div class="hero-inner">
-    <div class="stamp-row">
-      <span class="chip live">Signal active</span>
+    <div class="stamp-row" aria-label="Status">
+      <span class="chip live">Live rebuild</span>
       <span class="chip">UA → EN</span>
       <span class="chip">6.5% priority track</span>
     </div>
     <h1 class="brand">Voices<em>of the Zone</em></h1>
     <p class="lede">Ukrainian performances kept for timbre. English rebuilt to sound like the Zone — not a Cockney, Scottish, or American casting call. Character by character. Non-speech stays original.</p>
     <div class="cta-row">
-      <a class="btn" href="characters.html">Character list</a>
-      <a class="btn ghost" href="progress/index.html">Listen to samples</a>
+      <a class="btn primary" href="characters.html">Review characters</a>
+      <a class="btn ghost" href="characters/pc.html">Start with Skif</a>
     </div>
   </div>
 </section>
@@ -69,21 +76,27 @@
   </div>
 </section>
 
-<section class="section">
-  <h2>Character list</h2>
-  <p class="sub">Player first, then the bandits. Lines on disk are <b>ready for review</b>. Full list on the next page.</p>
-  <div class="roster"><a class="char-card" href="characters/pc.html" id="pc" data-name="skif (player) pc">
+<section class="section" aria-labelledby="track-heading">
+  <h2 id="track-heading">Priority characters</h2>
+  <p class="sub">Start with the player. Lines on disk are <b>ready for review</b> — listen, then move on.</p>
+  
+<div class="legend" aria-label="Status legend">
+  <span><span class="status-tag wip">Ready for review</span> synthesized — listen &amp; judge</span>
+  <span><span class="status-tag queued">Queued</span> not generated yet</span>
+  <span><span class="status-tag done">Complete</span> speech track finished</span>
+</div>
+  <div class="roster"><a class="char-card player" href="characters/pc.html" id="pc" data-name="skif (player) pc">
   <div>
     <div class="prio">#1 · Player</div>
     <h3>Skif (Player)</h3>
-    <p class="notes">208 ready for review · 2811 pending · 73 keep Ukrainian</p>
+    <p class="notes">209 ready for review · 2810 pending · 73 keep Ukrainian</p>
   </div>
   <div>
     <div class="stats">
       <span class="status-tag wip">Ready for review</span>
       <span><b>3092</b> lines</span>
     </div>
-    <div class="bar" style="--p:0.069"><i></i></div>
+    <div class="bar" style="--p:0.069" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="6" aria-label="Skif (Player) speech progress"><i></i></div>
   </div>
   <div class="pct">6.9%<small>speech done</small></div>
 </a><a class="char-card" href="characters/general_bandits.html" id="general_bandits" data-name="general bandits general_bandits">
@@ -97,7 +110,7 @@
       <span class="status-tag wip">Ready for review</span>
       <span><b>286</b> lines</span>
     </div>
-    <div class="bar" style="--p:0.301"><i></i></div>
+    <div class="bar" style="--p:0.301" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="30" aria-label="General Bandits speech progress"><i></i></div>
   </div>
   <div class="pct">30.1%<small>speech done</small></div>
 </a><a class="char-card" href="characters/gen_bandits_84696429.html" id="gen_bandits_84696429" data-name="bandit voice a gen_bandits_84696429">
@@ -111,7 +124,7 @@
       <span class="status-tag queued">Queued</span>
       <span><b>257</b> lines</span>
     </div>
-    <div class="bar" style="--p:0.0"><i></i></div>
+    <div class="bar" style="--p:0.0" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Bandit Voice A speech progress"><i></i></div>
   </div>
   <div class="pct">0.0%<small>speech done</small></div>
 </a><a class="char-card" href="characters/gen_bandits_84696430.html" id="gen_bandits_84696430" data-name="bandit voice b gen_bandits_84696430">
@@ -125,82 +138,19 @@
       <span class="status-tag queued">Queued</span>
       <span><b>257</b> lines</span>
     </div>
-    <div class="bar" style="--p:0.0"><i></i></div>
-  </div>
-  <div class="pct">0.0%<small>speech done</small></div>
-</a><a class="char-card" href="characters/gen_bandits_84696431.html" id="gen_bandits_84696431" data-name="bandit voice c gen_bandits_84696431">
-  <div>
-    <div class="prio">#2 · Heavily English bandits</div>
-    <h3>Bandit Voice C</h3>
-    <p class="notes">0 ready for review · 249 pending · 8 keep Ukrainian</p>
-  </div>
-  <div>
-    <div class="stats">
-      <span class="status-tag queued">Queued</span>
-      <span><b>257</b> lines</span>
-    </div>
-    <div class="bar" style="--p:0.0"><i></i></div>
-  </div>
-  <div class="pct">0.0%<small>speech done</small></div>
-</a><a class="char-card" href="characters/gen_bandits_84696432.html" id="gen_bandits_84696432" data-name="bandit voice d gen_bandits_84696432">
-  <div>
-    <div class="prio">#2 · Heavily English bandits</div>
-    <h3>Bandit Voice D</h3>
-    <p class="notes">0 ready for review · 249 pending · 8 keep Ukrainian</p>
-  </div>
-  <div>
-    <div class="stats">
-      <span class="status-tag queued">Queued</span>
-      <span><b>257</b> lines</span>
-    </div>
-    <div class="bar" style="--p:0.0"><i></i></div>
+    <div class="bar" style="--p:0.0" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Bandit Voice B speech progress"><i></i></div>
   </div>
   <div class="pct">0.0%<small>speech done</small></div>
 </a></div>
-  <p style="margin-top:1.25rem"><a class="btn" href="characters.html">Open full character list</a></p>
+  <p style="margin-top:1.25rem"><a class="btn" href="characters.html">Full character list</a>
+  <a class="btn ghost" href="field-notes.html">Why this method</a></p>
 </section>
+</main>
 
-<section class="section">
-  <h2>Hard lessons</h2>
-  <div class="grid-2">
-    <div class="panel">
-      <h3>Wins</h3>
-      <ul>
-        <li>UA timbre lock sounds like the Zone.</li>
-        <li>Dropping UA length lock fixed choppy Faust-style phrasing.</li>
-        <li>Honest inventory: speech vs non-speech.</li>
-      </ul>
-    </div>
-    <div class="panel">
-      <h3>Dead ends</h3>
-      <ul>
-        <li>Matching English duration to Ukrainian silence.</li>
-        <li>Line-local UA refs leaking pauses.</li>
-        <li>Speaking everything before Skif was done.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-
-<footer class="site-foot">
-  Private archive · Spoken wavs on disk: 1541 ·
-  Updated <span id="gen">2026-12-13 15:24 Australia/Brisbane</span>
-  · Open HTML from a clone/ZIP to hear samples · Vanilla paks untouched
+<footer class="site-foot" role="contentinfo">
+  Private archive · Spoken wavs on disk: 1542 ·
+  Updated <span id="gen">2026-12-13 15:28 Australia/Brisbane</span>
+  · Samples play from embedded audio · Vanilla paks untouched
 </footer>
 </div>
-<script>
-(function(){
-  async function tick(){
-    try {
-      const r = await fetch('progress/progress.json', { cache: 'no-store' });
-      if (!r.ok) return;
-      const j = await r.json();
-      const el = document.getElementById('gen');
-      if (el && j.generated_local && el.textContent !== j.generated_local) location.reload();
-    } catch (e) {}
-  }
-  setInterval(tick, 20000);
-})();
-</script>
 </body></html>

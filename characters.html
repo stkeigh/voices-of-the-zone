@@ -2,35 +2,56 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Character completion for the Spoken English rebuild. Review Skif first.">
+<meta name="color-scheme" content="dark">
 <title>Characters — Voices of the Zone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="assets/zone.css">
+<script defer src="assets/site.js"></script>
 </head>
 <body class="zone">
 <div class="fog" aria-hidden="true"></div>
 <div class="shell">
 
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="topnav">
-  <div class="mark">Voices of the <span>Zone</span></div>
-  <nav><a href="index.html">Briefing</a><a href="characters.html" class="active">Characters</a><a href="progress/index.html">Field samples</a><a href="field-notes.html">Field notes</a></nav>
+  <a class="mark" href="index.html">Voices of the <span>Zone</span></a>
+  <nav aria-label="Primary"><a href="index.html">Briefing</a><a href="characters.html" class="active" aria-current="page">Characters</a><a href="progress/index.html">Samples</a><a href="field-notes.html">Field notes</a></nav>
 </header>
+<main id="main">
 <div class="page-head">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="index.html">Briefing</a><span aria-hidden="true">/</span>
+    <span aria-current="page">Characters</span>
+  </nav>
   <h1>Character list</h1>
-  <p>Skif (Player) first, then bandits. Synthesized speech lines are <b>ready for review</b>. Pain / non-speech stay Ukrainian and do not count toward %. Updated 2026-12-13 15:24 Australia/Brisbane.</p>
+  <p>Skif (Player) first, then bandits. Synthesized lines are <b>ready for review</b>. Pain / non-speech stay Ukrainian and do not count toward %. Updated 2026-12-13 15:28 Australia/Brisbane.</p>
 </div>
 <section class="section">
-  <input class="filter" id="q" type="search" placeholder="Filter character / speaker id" oninput="filt()">
-  <div class="roster" id="roster"><a class="char-card" href="characters/pc.html" id="pc" data-name="skif (player) pc">
+  
+<div class="legend" aria-label="Status legend">
+  <span><span class="status-tag wip">Ready for review</span> synthesized — listen &amp; judge</span>
+  <span><span class="status-tag queued">Queued</span> not generated yet</span>
+  <span><span class="status-tag done">Complete</span> speech track finished</span>
+</div>
+  <div class="toolbar">
+    <label class="visually-hidden" for="q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">Filter characters</label>
+    <input class="filter" id="q" type="search" placeholder="Filter by name or speaker id" autocomplete="off">
+    <p class="filter-meta" id="filter-meta" aria-live="polite">12 characters</p>
+  </div>
+  <div class="roster" id="roster"><a class="char-card player" href="characters/pc.html" id="pc" data-name="skif (player) pc">
   <div>
     <div class="prio">#1 · Player</div>
     <h3>Skif (Player)</h3>
-    <p class="notes">208 ready for review · 2811 pending · 73 keep Ukrainian</p>
+    <p class="notes">209 ready for review · 2810 pending · 73 keep Ukrainian</p>
   </div>
   <div>
     <div class="stats">
       <span class="status-tag wip">Ready for review</span>
       <span><b>3092</b> lines</span>
     </div>
-    <div class="bar" style="--p:0.069"><i></i></div>
+    <div class="bar" style="--p:0.069" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="6" aria-label="Skif (Player) speech progress"><i></i></div>
   </div>
   <div class="pct">6.9%<small>speech done</small></div>
 </a><a class="char-card" href="characters/general_bandits.html" id="general_bandits" data-name="general bandits general_bandits">
@@ -44,7 +65,7 @@
       <span class="status-tag wip">Ready for review</span>
       <span><b>286</b> lines</span>
     </div>
-    <div class="bar" style="--p:0.301"><i></i></div>
+    <div class="bar" style="--p:0.301" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="30" aria-label="General Bandits speech progress"><i></i></div>
   </div>
   <div class="pct">30.1%<small>speech done</small></div>
 </a><a class="char-card" href="characters/gen_bandits_84696429.html" id="gen_bandits_84696429" data-name="bandit voice a gen_bandits_84696429">
@@ -58,7 +79,7 @@
       <span class="status-tag queued">Queued</span>
       <span><b>257</b> lines</span>
     </div>
-    <div class="bar" style="--p:0.0"><i></i></div>
+    <div class="bar" style="--p:0.0" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Bandit Voice A speech progress"><i></i></div>
   </div>
   <div class="pct">0.0%<small>speech done</small></div>
 </a><a class="char-card" href="characters/gen_bandits_84696430.html" id="gen_bandits_84696430" data-name="bandit voice b gen_bandits_84696430">
@@ -72,7 +93,7 @@
       <span class="status-tag queued">Queued</span>
       <span><b>257</b> lines</span>
     </div>
-    <div class="bar" style="--p:0.0"><i></i></div>
+    <div class="bar" style="--p:0.0" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Bandit Voice B speech progress"><i></i></div>
   </div>
   <div class="pct">0.0%<small>speech done</small></div>
 </a><a class="char-card" href="characters/gen_bandits_84696431.html" id="gen_bandits_84696431" data-name="bandit voice c gen_bandits_84696431">
@@ -86,7 +107,7 @@
       <span class="status-tag queued">Queued</span>
       <span><b>257</b> lines</span>
     </div>
-    <div class="bar" style="--p:0.0"><i></i></div>
+    <div class="bar" style="--p:0.0" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Bandit Voice C speech progress"><i></i></div>
   </div>
   <div class="pct">0.0%<small>speech done</small></div>
 </a><a class="char-card" href="characters/gen_bandits_84696432.html" id="gen_bandits_84696432" data-name="bandit voice d gen_bandits_84696432">
@@ -100,7 +121,7 @@
       <span class="status-tag queued">Queued</span>
       <span><b>257</b> lines</span>
     </div>
-    <div class="bar" style="--p:0.0"><i></i></div>
+    <div class="bar" style="--p:0.0" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Bandit Voice D speech progress"><i></i></div>
   </div>
   <div class="pct">0.0%<small>speech done</small></div>
 </a><a class="char-card" href="characters/gen_bandits_84696433.html" id="gen_bandits_84696433" data-name="bandit voice e gen_bandits_84696433">
@@ -114,7 +135,7 @@
       <span class="status-tag queued">Queued</span>
       <span><b>257</b> lines</span>
     </div>
-    <div class="bar" style="--p:0.0"><i></i></div>
+    <div class="bar" style="--p:0.0" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Bandit Voice E speech progress"><i></i></div>
   </div>
   <div class="pct">0.0%<small>speech done</small></div>
 </a><a class="char-card" href="characters/bandits.html" id="bandits" data-name="bandits bandits">
@@ -128,7 +149,7 @@
       <span class="status-tag queued">Queued</span>
       <span><b>1</b> lines</span>
     </div>
-    <div class="bar" style="--p:0.0"><i></i></div>
+    <div class="bar" style="--p:0.0" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Bandits speech progress"><i></i></div>
   </div>
   <div class="pct">0.0%<small>speech done</small></div>
 </a><a class="char-card" href="characters/bandit_svory.html" id="bandit_svory" data-name="bandit svory bandit_svory">
@@ -142,7 +163,7 @@
       <span class="status-tag done">Complete</span>
       <span><b>3</b> lines</span>
     </div>
-    <div class="bar" style="--p:1.0"><i></i></div>
+    <div class="bar" style="--p:1.0" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100" aria-label="Bandit Svory speech progress"><i></i></div>
   </div>
   <div class="pct">100.0%<small>speech done</small></div>
 </a><a class="char-card" href="characters/sram.html" id="sram" data-name="shram sram">
@@ -156,7 +177,7 @@
       <span class="status-tag queued">Queued</span>
       <span><b>631</b> lines</span>
     </div>
-    <div class="bar" style="--p:0.0"><i></i></div>
+    <div class="bar" style="--p:0.0" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Shram speech progress"><i></i></div>
   </div>
   <div class="pct">0.0%<small>speech done</small></div>
 </a><a class="char-card" href="characters/bespredel.html" id="bespredel" data-name="bespredel bespredel">
@@ -170,7 +191,7 @@
       <span class="status-tag done">Complete</span>
       <span><b>49</b> lines</span>
     </div>
-    <div class="bar" style="--p:1.0"><i></i></div>
+    <div class="bar" style="--p:1.0" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100" aria-label="Bespredel speech progress"><i></i></div>
   </div>
   <div class="pct">100.0%<small>speech done</small></div>
 </a><a class="char-card" href="characters/zombirovannyj_bandit_varana_sq103.html" id="zombirovannyj_bandit_varana_sq103" data-name="zombified bandit zombirovannyj_bandit_varana_sq103">
@@ -184,36 +205,17 @@
       <span class="status-tag queued">Queued</span>
       <span><b>2</b> lines</span>
     </div>
-    <div class="bar" style="--p:0.0"><i></i></div>
+    <div class="bar" style="--p:0.0" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Zombified Bandit speech progress"><i></i></div>
   </div>
   <div class="pct">0.0%<small>speech done</small></div>
 </a></div>
 </section>
+</main>
 
-<footer class="site-foot">
-  Private archive · Spoken wavs on disk: 1541 ·
-  Updated <span id="gen">2026-12-13 15:24 Australia/Brisbane</span>
-  · Open HTML from a clone/ZIP to hear samples · Vanilla paks untouched
+<footer class="site-foot" role="contentinfo">
+  Private archive · Spoken wavs on disk: 1542 ·
+  Updated <span id="gen">2026-12-13 15:28 Australia/Brisbane</span>
+  · Samples play from embedded audio · Vanilla paks untouched
 </footer>
 </div>
-<script>
-function filt(){
-  var q=document.getElementById('q').value.trim().toLowerCase();
-  document.querySelectorAll('.char-card').forEach(function(el){
-    el.style.display=!q||(el.dataset.name||'').indexOf(q)>=0?'':'none';
-  });
-}
-(function(){
-  async function tick(){
-    try {
-      const r = await fetch('progress/progress.json', { cache: 'no-store' });
-      if (!r.ok) return;
-      const j = await r.json();
-      const el = document.getElementById('gen');
-      if (el && j.generated_local && el.textContent !== j.generated_local) location.reload();
-    } catch (e) {}
-  }
-  setInterval(tick, 20000);
-})();
-</script>
 </body></html>

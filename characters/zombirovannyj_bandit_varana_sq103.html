@@ -2,20 +2,32 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Review Spoken English lines for Zombified Bandit.">
+<meta name="color-scheme" content="dark">
 <title>Zombified Bandit — Voices of the Zone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="../assets/zone.css">
+<script defer src="../assets/site.js"></script>
 </head>
 <body class="zone">
 <div class="fog" aria-hidden="true"></div>
 <div class="shell">
 
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="topnav">
-  <div class="mark">Voices of the <span>Zone</span></div>
-  <nav><a href="../index.html">Briefing</a><a href="../characters.html" class="active">Characters</a><a href="../progress/index.html">Field samples</a><a href="../field-notes.html">Field notes</a></nav>
+  <a class="mark" href="../index.html">Voices of the <span>Zone</span></a>
+  <nav aria-label="Primary"><a href="../index.html">Briefing</a><a href="../characters.html" class="active" aria-current="page">Characters</a><a href="../progress/index.html">Samples</a><a href="../field-notes.html">Field notes</a></nav>
 </header>
+<main id="main">
 <section class="page-hero">
-  <div class="hero-bg" aria-hidden="true"></div>
-  <div class="hero-inner" style="position:relative;z-index:1">
+  <div class="hero-bg" role="img" aria-label="Zone landscape"></div>
+  <div class="hero-inner">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html">Briefing</a><span aria-hidden="true">/</span>
+      <a href="../characters.html">Characters</a><span aria-hidden="true">/</span>
+      <span aria-current="page">Zombified Bandit</span>
+    </nav>
     <div class="stamp-row">
       <span class="chip">#3 Named bandit-adjacent</span>
       <span class="chip live">Queued</span>
@@ -34,31 +46,39 @@
       <span><b>0</b> keep Ukrainian</span>
       <span><b>2</b> total lines</span>
     </div>
-    <div class="bar" style="--p:0.0"><i></i></div>
+    <div class="bar" style="--p:0.0" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
   </div>
 </section>
-<section class="section">
-  <h2>Samples ready for review</h2>
-  <p class="sub">Embedded MP3s from the latest Spoken batch.</p>
-  <div class="samples"><p class="missing">No samples ready for review yet.</p></div>
+<section class="section" aria-labelledby="samples-h">
+  <h2 id="samples-h">Samples ready for review</h2>
+  <p class="sub">Listen first — this is the review loop. Embedded MP3s from the latest Spoken batch.</p>
+  <div class="samples"><p class="missing">No samples ready for review yet. Check back after the next batch.</p></div>
 </section>
-<section class="section">
-  <h2>All lines</h2>
-  <p class="sub">Filter in-browser with Ctrl+F. Status updates when the site is rebuilt.</p>
-  <table class="lines"><thead><tr><th>sid</th><th>status</th><th>text</th></tr></thead>
+<section class="section" aria-labelledby="lines-h">
+  <h2 id="lines-h">Line inventory</h2>
+  <p class="sub">Defaults to <b>ready for review</b> so you can judge new speech without noise from pending or keep-UA rows.</p>
+  <div class="tabs" id="line-tabs" role="tablist" aria-label="Filter lines by status">
+    <button type="button" role="tab" data-filter="ready" aria-selected="true">Ready for review (0)</button>
+    <button type="button" role="tab" data-filter="pending" aria-selected="false">Pending (2)</button>
+    <button type="button" role="tab" data-filter="keep_uk" aria-selected="false">Keep UA (0)</button>
+    <button type="button" role="tab" data-filter="all" aria-selected="false">All (2)</button>
+  </div>
+  <p class="filter-meta" id="line-count" aria-live="polite"></p>
+  <table class="lines" id="line-table"><thead><tr><th scope="col">sid</th><th scope="col">status</th><th scope="col">text</th></tr></thead>
   <tbody><tr class="pending"><td>86750</td><td>pending</td><td>I told… told you everything.</td></tr><tr class="pending"><td>86751</td><td>pending</td><td>Let me go… Please. I… Don&#x27;t know any more…</td></tr></tbody></table>
 </section>
 <section class="section">
-  <h2>Other characters</h2>
+  <h2>Continue</h2>
   <div class="cta-row" style="margin-top:.75rem"><a class="btn ghost" href="pc.html">Skif (Player)</a><a class="btn ghost" href="general_bandits.html">General Bandits</a><a class="btn ghost" href="gen_bandits_84696429.html">Bandit Voice A</a><a class="btn ghost" href="gen_bandits_84696430.html">Bandit Voice B</a><a class="btn ghost" href="gen_bandits_84696431.html">Bandit Voice C</a><a class="btn ghost" href="gen_bandits_84696432.html">Bandit Voice D</a><a class="btn ghost" href="gen_bandits_84696433.html">Bandit Voice E</a><a class="btn ghost" href="bandits.html">Bandits</a>
     <a class="btn" href="../characters.html">Full list</a>
   </div>
 </section>
+</main>
 
-<footer class="site-foot">
-  Private archive · Spoken wavs on disk: 1541 ·
-  Updated <span id="gen">2026-12-13 15:24 Australia/Brisbane</span>
-  · Open HTML from a clone/ZIP to hear samples · Vanilla paks untouched
+<footer class="site-foot" role="contentinfo">
+  Private archive · Spoken wavs on disk: 1542 ·
+  Updated <span id="gen">2026-12-13 15:28 Australia/Brisbane</span>
+  · Samples play from embedded audio · Vanilla paks untouched
 </footer>
 </div>
 </body></html>

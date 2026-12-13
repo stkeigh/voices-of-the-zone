@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T18:23:08Z",
-  "generated_local": "2026-12-14 04:23 Australia/Brisbane",
+  "generated_at": "2026-12-13T18:26:29Z",
+  "generated_local": "2026-12-14 04:26 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2187,
+  "spoken_wav_count": 2212,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 854,
-      "pending": 2165,
+      "ready": 879,
+      "pending": 2140,
       "keep_uk": 73,
-      "pct": 28.3,
+      "pct": 29.1,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 854,
-          "pending": 2165,
+          "ready": 879,
+          "pending": 2140,
           "keep_uk": 73,
-          "pct": 28.3,
+          "pct": 29.1,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "53370",
-              "en_text": "Where are you thinking to run?"
+              "sid": "51533",
+              "en_text": "I’ve been there. They're dead."
             },
             {
-              "sid": "32968",
-              "en_text": "I gave it some thought, and I’m not doing it."
+              "sid": "17091",
+              "en_text": "But it has to be me that goes there. Not you."
             },
             {
               "sid": "51566",
@@ -1113,7 +1113,7 @@
             },
             {
               "sid": "36377",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for work. Got anything?"
             },
@@ -1125,7 +1125,7 @@
             },
             {
               "sid": "36400",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Damn right I'm sure."
             },
@@ -1137,13 +1137,13 @@
             },
             {
               "sid": "36404",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Consider it done."
             },
             {
               "sid": "36406",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got anything else to offer?"
             },
@@ -2097,31 +2097,31 @@
             },
             {
               "sid": "41218",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Looking for work. What do you offer?"
             },
             {
               "sid": "41267",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I won’t help with this task. Sorry."
             },
             {
               "sid": "41269",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sure."
             },
             {
               "sid": "41271",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay, I changed my mind. I’ll do it."
             },
             {
               "sid": "41275",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Propose something else."
             },
@@ -4983,7 +4983,7 @@
             },
             {
               "sid": "49105",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got a package for you."
             },
@@ -5001,7 +5001,7 @@
             },
             {
               "sid": "49116",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I have some business on Wild Island. Your cargo just happened to turn up at the right time."
             },
@@ -7665,43 +7665,43 @@
             },
             {
               "sid": "53992",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Mute sent me. He said he’s not coming back. The rest of the group got ambushed."
             },
             {
               "sid": "53994",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The group you sent after the cargo got ambushed. I had to get to the island, so I volunteered to help."
             },
             {
               "sid": "54002",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The zombies are dead… again."
             },
             {
               "sid": "54004",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The mutants causing trouble on the stalker routes have evolved into their ultimate form. In other words, they’re dead."
             },
             {
               "sid": "54006",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You can forget about the raiders who were harassing your men."
             },
             {
               "sid": "54008",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Those stalkers trying to ride your coattails won’t be causing you any more trouble."
             },
             {
               "sid": "54010",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here’s your shipment, take it."
             },
@@ -7743,7 +7743,7 @@
             },
             {
               "sid": "54066",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, I’m in."
             },
@@ -11349,7 +11349,7 @@
             },
             {
               "sid": "63532",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found a gun for that golden boy of yours."
             },
@@ -11481,7 +11481,7 @@
             },
             {
               "sid": "63683",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "None of what you’re offering is interesting to me."
             },
@@ -11607,7 +11607,7 @@
             },
             {
               "sid": "63801",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not interested."
             },
@@ -11829,19 +11829,19 @@
             },
             {
               "sid": "64138",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "About the artifact you requested…"
             },
             {
               "sid": "64140",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here, you can have it."
             },
             {
               "sid": "64142",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t have it yet."
             },

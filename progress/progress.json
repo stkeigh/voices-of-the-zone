@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T05:22:46Z",
-  "generated_local": "2026-12-13 15:22 Australia/Brisbane",
+  "generated_at": "2026-12-13T05:24:41Z",
+  "generated_local": "2026-12-13 15:24 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1536,
+  "spoken_wav_count": 1541,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 203,
-      "pending": 2816,
+      "ready": 208,
+      "pending": 2811,
       "keep_uk": 73,
-      "pct": 6.7,
+      "pct": 6.9,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 203,
-          "pending": 2816,
+          "ready": 208,
+          "pending": 2811,
           "keep_uk": 73,
-          "pct": 6.7,
+          "pct": 6.9,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -46,8 +46,8 @@
               "en_text": "What the fuck happened here?"
             },
             {
-              "sid": "45642",
-              "en_text": "I’m a man of my word. Here are your sensors."
+              "sid": "15523",
+              "en_text": "What kind of artifact? How could it help you?"
             },
             {
               "sid": "3761",
@@ -5883,7 +5883,7 @@
             },
             {
               "sid": "51300",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I see you know your way around this place. What’s so dangerous about the Poppy Field?"
             },
@@ -5895,13 +5895,13 @@
             },
             {
               "sid": "51304",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Whatever. I have to go."
             },
             {
               "sid": "51306",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A stalker named Mityay asked me to get a religious icon from a root cellar in the Poppy Field, so I went there and picked it up."
             },
@@ -5967,7 +5967,7 @@
             },
             {
               "sid": "51337",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll figure it out."
             },
@@ -6225,7 +6225,7 @@
             },
             {
               "sid": "51726",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I brought what you asked for, but I don’t need the coordinates anymore."
             },

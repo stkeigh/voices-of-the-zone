@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T18:33:14Z",
-  "generated_local": "2026-12-14 04:33 Australia/Brisbane",
+  "generated_at": "2026-12-13T18:36:37Z",
+  "generated_local": "2026-12-14 04:36 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2267,
+  "spoken_wav_count": 2295,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 934,
-      "pending": 2085,
+      "ready": 962,
+      "pending": 2057,
       "keep_uk": 73,
-      "pct": 30.9,
+      "pct": 31.9,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 934,
-          "pending": 2085,
+          "ready": 962,
+          "pending": 2057,
           "keep_uk": 73,
-          "pct": 30.9,
+          "pct": 31.9,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "53895",
-              "en_text": "All right. I’ll do what I can."
+              "sid": "54010",
+              "en_text": "Here’s your shipment, take it."
             },
             {
-              "sid": "35162",
-              "en_text": "Alright, I’ll do it. But no vodka as payment."
+              "sid": "39085",
+              "en_text": "Looks like you owe money to half of the Zone."
             },
             {
               "sid": "51566",
@@ -1095,7 +1095,7 @@
             },
             {
               "sid": "36297",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "They say you buy these collars."
             },
@@ -1929,13 +1929,13 @@
             },
             {
               "sid": "40349",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found one of these on a bloodsucker."
             },
             {
               "sid": "40351",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Is there anything you can tell me about the guy who’s buying these collars?"
             },
@@ -5043,103 +5043,103 @@
             },
             {
               "sid": "49343",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Captain, could I be of some use?"
             },
             {
               "sid": "49354",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why don’t you just discharge him?"
             },
             {
               "sid": "49357",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll be back later. Maybe you’ll have something more serious for me then."
             },
             {
               "sid": "49364",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got any work for me?"
             },
             {
               "sid": "49369",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, give me that package."
             },
             {
               "sid": "49371",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who am I supposed to give this to?"
             },
             {
               "sid": "49373",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What's in the box, if you don't mind me asking?"
             },
             {
               "sid": "49377",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me again how I can help?"
             },
             {
               "sid": "49379",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You mentioned a crooked subordinate. Still want me to check up on him?"
             },
             {
               "sid": "49382",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you want to exchange business cards? Or are you going to take the merchandise?"
             },
             {
               "sid": "49384",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m just a courier. He doesn’t report to me."
             },
             {
               "sid": "49386",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why would a Warden want to have face time with some thugs?"
             },
             {
               "sid": "49394",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Delivered your package."
             },
             {
               "sid": "49397",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Return trip."
             },
             {
               "sid": "49406",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got news about that Khoteyev guy we talked about."
             },
             {
               "sid": "49408",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The sergeant was supplying equipment to the Sultan’s bandits."
             },
             {
               "sid": "49411",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yeah, got it, heading back."
             },
@@ -5859,13 +5859,13 @@
             },
             {
               "sid": "51283",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You said I could pick up my psi-suit."
             },
             {
               "sid": "51285",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Of course. I'm sure I'll need it."
             },
@@ -6003,7 +6003,7 @@
             },
             {
               "sid": "51389",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got it, I'll do it."
             },
@@ -6039,7 +6039,7 @@
             },
             {
               "sid": "51461",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not right now."
             },
@@ -6219,7 +6219,7 @@
             },
             {
               "sid": "51719",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It wasn't a meeting, it was a setup."
             },
@@ -8589,19 +8589,19 @@
             },
             {
               "sid": "56532",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Fine. What do you need me to do?"
             },
             {
               "sid": "56535",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I talked to Khoteyev. He asked me to deliver a package to some buyers."
             },
             {
               "sid": "56553",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You talked about a package. Still need help with it?"
             },

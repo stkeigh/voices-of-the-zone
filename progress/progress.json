@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T17:38:31Z",
-  "generated_local": "2026-12-14 03:38 Australia/Brisbane",
+  "generated_at": "2026-12-13T17:44:47Z",
+  "generated_local": "2026-12-14 03:44 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1984,
+  "spoken_wav_count": 2008,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 652,
-      "pending": 2367,
+      "ready": 676,
+      "pending": 2343,
       "keep_uk": 73,
-      "pct": 21.6,
+      "pct": 22.4,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 652,
-          "pending": 2367,
+          "ready": 676,
+          "pending": 2343,
           "keep_uk": 73,
-          "pct": 21.6,
+          "pct": 22.4,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Skif."
             },
             {
-              "sid": "39123",
-              "en_text": "No need to shoot. I’m leaving."
+              "sid": "40627",
+              "en_text": "Tell me more about the Sphere."
             },
             {
-              "sid": "35162",
-              "en_text": "Alright, I’ll do it. But no vodka as payment."
+              "sid": "17091",
+              "en_text": "But it has to be me that goes there. Not you."
             },
             {
               "sid": "51566",
@@ -5235,25 +5235,25 @@
             },
             {
               "sid": "49502",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need to talk to Strider."
             },
             {
               "sid": "49505",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What were you and that Faust guy arguing about?"
             },
             {
               "sid": "49507",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me more about what happened at the storage facility."
             },
             {
               "sid": "49509",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright. I’ll leave you to it."
             },
@@ -5427,13 +5427,13 @@
             },
             {
               "sid": "50101",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Like it or not, I’ve got things to do here."
             },
             {
               "sid": "50130",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who’s that guy you were arguing with?"
             },
@@ -5445,13 +5445,13 @@
             },
             {
               "sid": "50158",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Just the right amount, actually."
             },
             {
               "sid": "50161",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No extra anti-rad here."
             },
@@ -5463,7 +5463,7 @@
             },
             {
               "sid": "50169",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got some problems with stalkers, huh?"
             },
@@ -5547,61 +5547,61 @@
             },
             {
               "sid": "50372",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You mean you've never been to the Mainland?"
             },
             {
               "sid": "50374",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The Scanner. We'd better turn it off."
             },
             {
               "sid": "50377",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I want to talk to Strider. Do you know where he is?"
             },
             {
               "sid": "50381",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I haven't seen Emissions outside the Zone."
             },
             {
               "sid": "50384",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Actually, I need to talk to Strider."
             },
             {
               "sid": "50387",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "They announced my arrival over the radio."
             },
             {
               "sid": "50390",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So what?"
             },
             {
               "sid": "50393",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I have to go. See you around."
             },
             {
               "sid": "50402",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Like it or not, I still have things to do here."
             },
             {
               "sid": "50406",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll take some coupons instead."
             },
@@ -6453,7 +6453,7 @@
             },
             {
               "sid": "51968",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Scanner. We'd better turn it off."
             },
@@ -6495,7 +6495,7 @@
             },
             {
               "sid": "51998",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Strider said there was a way to trace the source of commands being sent to a Monolith PDA. He told me to talk to you."
             },
@@ -6507,7 +6507,7 @@
             },
             {
               "sid": "52006",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s the WPS?"
             },
@@ -6519,7 +6519,7 @@
             },
             {
               "sid": "52012",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The explosion at the storage facility was caused by a Scanner. Do you know anything about them?"
             },
@@ -7707,7 +7707,7 @@
             },
             {
               "sid": "54019",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m afraid I did."
             },

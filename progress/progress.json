@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T20:14:43Z",
-  "generated_local": "2026-12-14 06:14 Australia/Brisbane",
+  "generated_at": "2026-12-13T20:19:39Z",
+  "generated_local": "2026-12-14 06:19 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2728,
+  "spoken_wav_count": 2762,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1395,
-      "pending": 1624,
+      "ready": 1429,
+      "pending": 1590,
       "keep_uk": 73,
-      "pct": 46.2,
+      "pct": 47.3,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1395,
-          "pending": 1624,
+          "ready": 1429,
+          "pending": 1590,
           "keep_uk": 73,
-          "pct": 46.2,
+          "pct": 47.3,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "53370",
-              "en_text": "Where are you thinking to run?"
+              "sid": "53492",
+              "en_text": "Care to discuss your students?"
             },
             {
-              "sid": "47066",
-              "en_text": "You say you got the finest bread in the Zone?"
+              "sid": "46012",
+              "en_text": "I want some coupons in exchange for your gun."
             },
             {
               "sid": "51566",
@@ -3117,13 +3117,13 @@
             },
             {
               "sid": "45403",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And what about Tolik? How did he die?"
             },
             {
               "sid": "45408",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Mutants dug up the grave?"
             },
@@ -6153,49 +6153,49 @@
             },
             {
               "sid": "51579",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sure, let’s hear it."
             },
             {
               "sid": "51580",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why don’t you tell me how to track a chimera with fuel barrels? Bedlam’s still hunting one."
             },
             {
               "sid": "51581",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me how important it is to develop my anomaly sense? Amalgam almost died trying to do that."
             },
             {
               "sid": "51582",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’d better go. You can keep your tips."
             },
             {
               "sid": "51583",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Enough of this bullshit."
             },
             {
               "sid": "51587",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, so what are you suggesting?"
             },
             {
               "sid": "51588",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your coupons can’t silence me."
             },
             {
               "sid": "51589",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Fine, it’s none of my business."
             },
@@ -6915,13 +6915,13 @@
             },
             {
               "sid": "52918",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Legend? Or Snag, as the case may be? We had a deal, but your stash was a joke."
             },
             {
               "sid": "52919",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, I did mess up. I’m off now."
             },
@@ -7179,13 +7179,13 @@
             },
             {
               "sid": "53224",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay, give me another tip."
             },
             {
               "sid": "53227",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Third time’s the charm. Any more tips?"
             },
@@ -7497,13 +7497,13 @@
             },
             {
               "sid": "53492",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Care to discuss your students?"
             },
             {
               "sid": "53495",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’ve heard enough."
             },
@@ -9237,49 +9237,49 @@
             },
             {
               "sid": "57783",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Atten-hut!"
             },
             {
               "sid": "57785",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Get to that tree!"
             },
             {
               "sid": "57787",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Five squats! Let’s go!"
             },
             {
               "sid": "57793",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Lytvyn is a seasoned stalker. He can show you the ropes... if you stop fucking around."
             },
             {
               "sid": "57797",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Take care of yourselves, I’m going."
             },
             {
               "sid": "57802",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let him show you around the Zone or teach you about artifact hunting."
             },
             {
               "sid": "57808",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Don’t piss off Lytvyn. If you want to leave in one piece, cool it. Or better yet, just let him go."
             },
             {
               "sid": "57816",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do what you want, I’ve got to go."
             },
@@ -9585,13 +9585,13 @@
             },
             {
               "sid": "58297",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Something’s off. You say he cleaned you out, but here you are, playing guitar for him."
             },
             {
               "sid": "58301",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right, I’ll leave you to it. Have fun."
             },
@@ -9603,7 +9603,7 @@
             },
             {
               "sid": "58306",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who went and dug up this grave?"
             },
@@ -16341,43 +16341,43 @@
             },
             {
               "sid": "73408",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "In the Zone now everybody hunting mutant parts? Even newbies?"
             },
             {
               "sid": "73411",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Don't you get grossed out by all those mutant parts?"
             },
             {
               "sid": "73414",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Are you now doing hunting tours too?"
             },
             {
               "sid": "73417",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why did you start buying pieces of mutants?"
             },
             {
               "sid": "73420",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s the point of needing mutant parts?"
             },
             {
               "sid": "73423",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You're trading gear, so what do you need those mutant bits for?"
             },
             {
               "sid": "73427",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What does Malachite do with the mutant pieces?"
             },

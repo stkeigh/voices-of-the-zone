@@ -4,7 +4,7 @@
 Code path: `v5_cosyvoice/speak_all.py` loads these rules as constants / rewrites.  
 When a line sounds wrong, use the **Symptom → check** table below before changing knobs.
 
-Last updated: 2026-12-14 (Australia/Brisbane)
+Last updated: 2026-12-14 ~01:45 Australia/Brisbane
 
 ---
 
@@ -13,12 +13,15 @@ Last updated: 2026-12-14 (Australia/Brisbane)
 A Spoken line is good when:
 
 1. **Timbre** sounds like the Ukrainian character (Zone voice), not a UK/US casting swap.
-2. **Words** are complete — no chewed first consonant, no cut-off last word.
+2. **Words** are complete — no chewed first consonant, no cut-off last word, **no lead-in filler** (“Eh…”, “Uh…”, “Glow.”).
 3. **Pace** feels like natural English; not UA pause holes, not glued rush.
 4. **Sentence endings** breathe briefly after `.` / `?` / `!` (about half a second to one second).
 5. **Names / Zone terms** use the pronunciation table — display spelling can stay vanilla.
+6. **Short lines** (1–2 words: *Hello.*, *Got it.*) still sound natural — not thin, shouted, or garbled.
 
 Fail any of those → do not mark the character done; redo the sid.
+
+**Listen > Whisper.** ASR can report the right words while the take still sounds terrible (especially one-word greetings). Always ear-check short lines.
 
 ---
 
@@ -64,10 +67,11 @@ Pitch rise/drop is **not** controllable in Chatterbox. We approximate with **gap
 - Match Ukrainian file length (leaks UA pauses into English).
 - Lock speaker to English vanilla (pulls wrong casting).
 - Expect pitch contours from TTS — review for gap + wording only.
+- Trust the **first seed** on a short / filler-prone line — force alternate seeds on redo.
 
 ---
 
-## 4. Edges & clipping
+## 4. Edges, fillers & delivery
 
 | Symptom | Likely cause | Fix / check |
 |---------|----------------|-------------|
@@ -76,11 +80,31 @@ Pitch rise/drop is **not** controllable in Chatterbox. We approximate with **gap
 | Words glued across sentences | Gaps crushed too hard | Raise `MAX_INTERNAL_GAP_S`; use `gap_after_phrase` in `assemble` |
 | Mid-sentence empty hole | Old UA length-lock / line-local UA silence | Confirm lock is `canonical_dry_{speaker}.wav`; no UA duration lock |
 | Sounds hesitant / stop-start | Gaps too long (2–4 s) | Lower period/question gaps; don’t pad topic-shift by default |
-| Question rise too sharp / cringy “me?” | Chatterbox exaggeration (expressiveness) | Redo with `redo_spoken_sids.py SID --exag-scale 0.5` (half intensity). True pitch isn’t editable |
+| Question rise too sharp / cringy “me?” | Chatterbox exaggeration (expressiveness) | Redo with `redo_spoken_sids.py SID --exag-scale 0.5` (≈ half intensity). True pitch isn’t editable |
+| Lead-in junk: “Eh…”, “Uh…”, “Glow.” | Model false start; Whisper still may score content words OK | `leading_filler` / `score_take(..., hyp=)`; multi-seed until hyp is clean (`_tmp_redo_clean_starts.py` pattern) |
+| Short *Hello* thin / shouted / garbled | Default `EXAG 0.56` too hot for 1–2 word lines | Soft exag **≈ 0.28–0.40** (`SHORT_LINE_EXAG`); multi-seed; prefer **~0.5–0.85 s** active speech |
+| Whisper says correct text but take sounds bad | ASR ≠ quality | Ear-check; don’t keep on transcript alone |
 | Wrong accent / casting | EN speaker lock | Timbre must stay UA profile |
 | SIRCAA said as “sir-cah-ah” | Missing pronounce rewrite | Confirm `prep_english_text` → SIRCA; redo sid |
 | Whisper “missing” a name | ASR miss, not always a bad take | Listen; names often false alarms |
 | Pain / laugh invented by TTS | Should have kept UA | `should_keep_uk_original` / combat stems |
+
+### Short lines (1–2 words)
+
+Preview finding (Skif `#273` *Hello.*): default exaggeration often produces a clipped or weird greeting even when Whisper prints `Hello.`
+
+Rules:
+
+1. Use **softer exaggeration** (`SHORT_LINE_EXAG ≈ 0.34`, floor ~0.28) when `n_words ≤ 2`.
+2. Prefer active speech in **~0.50–0.85 s** — under ~0.4 s usually sounds chopped.
+3. Reject lead-in fillers and false starts (`Glow.`, `Quakello?`, doubled `Hello. Hello.`).
+4. Sample **several seeds**; keep the best scored clean take — do not stop on the first ASR match.
+
+### Lead-in fillers
+
+Reject / retry when Whisper hyp starts with filler-like noise (case-insensitive): `eh` / `ehh`, `uh`, `um`, `erm`, `ah`, `oh`, `hmm`, `mm`, `ngh`, `grr`, `glow`.
+
+Pipeline: `speak_all.leading_filler` + `score_take` puts filler ahead of cadence error so retries prefer a clean start.
 
 ---
 
@@ -88,7 +112,7 @@ Pitch rise/drop is **not** controllable in Chatterbox. We approximate with **gap
 
 1. If vanilla `_en.wav` exists → use its **active speech** duration as a soft target.
 2. Apply a **word-count floor** so a truncated EN ref cannot starve the take.
-3. Score takes: prefer complete wording first, then closeness to cadence.
+3. Score takes: **no lead-in filler** → complete wording → sane length → closeness to cadence.
 4. Never paste Ukrainian silence structure into English.
 
 ---
@@ -100,13 +124,15 @@ Pitch rise/drop is **not** controllable in Chatterbox. We approximate with **gap
 | Text prep | `prep_english_text`, `_PRONOUNCE` | §2 Pronunciation; ellipsis → period |
 | Chunking | `english_chunks` | §3 sentence boundaries for pauses |
 | Token budget | `bounds_for_english`, `cadence_with_word_floor` | §5 Cadence; §4 endings |
-| Generate | `generate_phrases` | §1 wording complete |
+| Generate | `generate_phrases` (+ soft `SHORT_LINE_EXAG` when ≤2 words) | §1 wording; §4 short lines |
 | Glue | `assemble` + `gap_after_phrase` | §3 Pausing |
 | Gap crush | `compress_internal_gaps` | §3 tips / mid-clause holes |
 | Edges | `protect_edges`, `trim_and_pad` | §4 clipping |
-| Verify | Whisper + `score_take` | §1 + §4 ASR notes |
+| Verify | Whisper + `leading_filler` + `score_take` | §1 + §4 fillers / ASR notes |
 | Keep UA | `should_keep_uk_original` | Non-speech policy |
-| Redo | `redo_spoken_sids.py` | Re-apply full guide after rule changes |
+| Soft redo | `redo_spoken_sids.py --exag-scale 0.5` / `--exag` | §4 sharp rises / short lines |
+| Clean-start pool | multi-seed + filler reject | §4 lead-in junk / short lines |
+| Archive | `reset_speaker_run.py` | §8 new runs |
 
 Constants live at the top of `speak_all.py` and must stay aligned with this document.
 
@@ -116,12 +142,14 @@ Constants live at the top of `speak_all.py` and must stay aligned with this docu
 
 Listen with the line text open:
 
-- [ ] First phoneme audible (no clipped onset)
+- [ ] First phoneme audible (no clipped onset, no “Eh/Uh/Glow” lead-in)
 - [ ] Last word finishes
 - [ ] Brief breath after `.` / `?` — not glued, not a long stall
 - [ ] No mid-clause dead air
 - [ ] Timbre still Zone / UA character
 - [ ] Pronunciations match §2
+- [ ] Short 1–2 word lines sound natural (not thin / shouted)
+- [ ] Question endings not shrieky (soften exag if needed)
 - [ ] Non-speech lines still Ukrainian originals
 
 If several lines share one symptom → fix the **guide/code rule**, then batch-redo those sids. Do not one-off-edit wavs.
@@ -131,16 +159,19 @@ If several lines share one symptom → fix the **guide/code rule**, then batch-r
 ## 8. When rules change / starting a new run
 
 1. Update **this file** first (symptoms + tables).
-2. Mirror numbers / rewrites in `speak_all.py`.
+2. Mirror numbers / rewrites in `speak_all.py` (`EXAG`, gaps, `_PRONOUNCE`, `SHORT_LINE_EXAG`, filler regex).
 3. **Remove old attempts from the ready pool** before regenerating a character — otherwise the listen site still plays stale takes and reviewers get the wrong idea:
    ```bat
    ..\venv\Scripts\python.exe reset_speaker_run.py --speakers pc --push
-   :: preview only: keep a few new takes while archiving the rest
-   ..\venv\Scripts\python.exe reset_speaker_run.py --speakers pc --keep 62492,38689,38684,59007,59024 --push
+   :: preview keep (Skif first-pass OK set, Dec 2026):
+   ..\venv\Scripts\python.exe reset_speaker_run.py --speakers pc --keep 273,276,289,294,297,62492 --push
    ```
    Wavs move to `spoken_all/_runs_archive/<stamp>_<speaker>/` (not deleted). Site lines go back to **queued** until re-spoken.
-4. Rebuild / push listen site (the reset script does this when `--push` is set).
-5. Regenerate with `speak_all.py` or `redo_spoken_sids.py`.
+4. Rebuild / push listen site (the reset script does this when `--push` is set). Preview page: `preview.html` (ready Skif cards only).
+5. Regenerate:
+   ```bat
+   ..\venv\Scripts\python.exe speak_all.py --priority-file github_listen\characters.json --priority-group skif
+   ```
 6. Note the date at the top of this guide.
 
 ---

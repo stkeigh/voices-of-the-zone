@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Operatives — Voices of the Zone</title>
+<title>Characters — Voices of the Zone</title>
 <link rel="stylesheet" href="assets/zone.css">
 </head>
 <body class="zone">
@@ -11,64 +11,47 @@
 
 <header class="topnav">
   <div class="mark">Voices of the <span>Zone</span></div>
-  <nav><a href="index.html">Briefing</a><a href="characters.html" class="active">Operatives</a><a href="progress/index.html">Field samples</a><a href="docs/PROJECT.md">Field notes</a></nav>
+  <nav><a href="index.html">Briefing</a><a href="characters.html" class="active">Characters</a><a href="progress/index.html">Field samples</a><a href="docs/PROJECT.md">Field notes</a></nav>
 </header>
 <div class="page-head">
-  <h1>Operative roster</h1>
-  <p>Character completion for the Spoken English rebuild. Speech lines only count toward % — pain and non-speech stay Ukrainian. Updated 2026-12-13 15:12 Australia/Brisbane.</p>
+  <h1>Character list</h1>
+  <p>Skif (Player) first, then bandits. Synthesized speech lines are <b>ready for review</b>. Pain / non-speech stay Ukrainian and do not count toward %. Updated 2026-12-13 15:19 Australia/Brisbane.</p>
 </div>
 <section class="section">
-  <input class="filter" id="q" type="search" placeholder="Filter operative / speaker id" oninput="filt()">
-  <div id="roster">
-<article class="panel" id="skif" style="margin-bottom:1.25rem">
-  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem;align-items:baseline">
-    <h3>#1 Skif (player)</h3>
-    <span class="status-tag wip">In the Zone · 4.0%</span>
-  </div>
-  <p>Protagonist. Highest visibility; finish first.</p>
-  <div class="bar" style="--p:0.04;margin-bottom:1rem"><i></i></div>
-  <div class="roster"><a class="char-card" href="progress/index.html#pc" data-name="skif pc">
+  <input class="filter" id="q" type="search" placeholder="Filter character / speaker id" oninput="filt()">
+  <div class="roster" id="roster"><a class="char-card" href="progress/index.html#pc" id="pc" data-name="skif (player) pc">
   <div>
-    <div class="prio">Skif (player) · pc</div>
-    <h3>Skif</h3>
-    <p class="notes">121 ready · 2898 pending · 73 keep Ukrainian</p>
+    <div class="prio">#1 · Player</div>
+    <h3>Skif (Player)</h3>
+    <p class="notes">173 ready for review · 2846 pending · 73 keep Ukrainian</p>
   </div>
   <div>
     <div class="stats">
-      <span class="status-tag wip">In the Zone</span>
+      <span class="status-tag wip">Ready for review</span>
       <span><b>3092</b> lines</span>
     </div>
-    <div class="bar" style="--p:0.04"><i></i></div>
+    <div class="bar" style="--p:0.057"><i></i></div>
   </div>
-  <div class="pct">4.0%<small>speech done</small></div>
-</a></div>
-</article>
-<article class="panel" id="english_bandits" style="margin-bottom:1.25rem">
-  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem;align-items:baseline">
-    <h3>#2 Heavily English bandits</h3>
-    <span class="status-tag wip">In the Zone · 5.2%</span>
-  </div>
-  <p>Generic bandit VO that plays as English-accented in vanilla. Do after Skif.</p>
-  <div class="bar" style="--p:0.052000000000000005;margin-bottom:1rem"><i></i></div>
-  <div class="roster"><a class="char-card" href="progress/index.html#general_bandits" data-name="general bandits general_bandits">
+  <div class="pct">5.7%<small>speech done</small></div>
+</a><a class="char-card" href="progress/index.html#general_bandits" id="general_bandits" data-name="general bandits general_bandits">
   <div>
-    <div class="prio">Heavily English bandits · general_bandits</div>
+    <div class="prio">#2 · Heavily English bandits</div>
     <h3>General Bandits</h3>
-    <p class="notes">75 ready · 174 pending · 37 keep Ukrainian</p>
+    <p class="notes">75 ready for review · 174 pending · 37 keep Ukrainian</p>
   </div>
   <div>
     <div class="stats">
-      <span class="status-tag wip">In the Zone</span>
+      <span class="status-tag wip">Ready for review</span>
       <span><b>286</b> lines</span>
     </div>
     <div class="bar" style="--p:0.301"><i></i></div>
   </div>
   <div class="pct">30.1%<small>speech done</small></div>
-</a><a class="char-card" href="progress/index.html#gen_bandits_84696429" data-name="bandit voice a gen_bandits_84696429">
+</a><a class="char-card" href="progress/index.html#gen_bandits_84696429" id="gen_bandits_84696429" data-name="bandit voice a gen_bandits_84696429">
   <div>
-    <div class="prio">Heavily English bandits · gen_bandits_84696429</div>
+    <div class="prio">#2 · Heavily English bandits</div>
     <h3>Bandit Voice A</h3>
-    <p class="notes">0 ready · 249 pending · 8 keep Ukrainian</p>
+    <p class="notes">0 ready for review · 249 pending · 8 keep Ukrainian</p>
   </div>
   <div>
     <div class="stats">
@@ -78,11 +61,11 @@
     <div class="bar" style="--p:0.0"><i></i></div>
   </div>
   <div class="pct">0.0%<small>speech done</small></div>
-</a><a class="char-card" href="progress/index.html#gen_bandits_84696430" data-name="bandit voice b gen_bandits_84696430">
+</a><a class="char-card" href="progress/index.html#gen_bandits_84696430" id="gen_bandits_84696430" data-name="bandit voice b gen_bandits_84696430">
   <div>
-    <div class="prio">Heavily English bandits · gen_bandits_84696430</div>
+    <div class="prio">#2 · Heavily English bandits</div>
     <h3>Bandit Voice B</h3>
-    <p class="notes">0 ready · 249 pending · 8 keep Ukrainian</p>
+    <p class="notes">0 ready for review · 249 pending · 8 keep Ukrainian</p>
   </div>
   <div>
     <div class="stats">
@@ -92,11 +75,11 @@
     <div class="bar" style="--p:0.0"><i></i></div>
   </div>
   <div class="pct">0.0%<small>speech done</small></div>
-</a><a class="char-card" href="progress/index.html#gen_bandits_84696431" data-name="bandit voice c gen_bandits_84696431">
+</a><a class="char-card" href="progress/index.html#gen_bandits_84696431" id="gen_bandits_84696431" data-name="bandit voice c gen_bandits_84696431">
   <div>
-    <div class="prio">Heavily English bandits · gen_bandits_84696431</div>
+    <div class="prio">#2 · Heavily English bandits</div>
     <h3>Bandit Voice C</h3>
-    <p class="notes">0 ready · 249 pending · 8 keep Ukrainian</p>
+    <p class="notes">0 ready for review · 249 pending · 8 keep Ukrainian</p>
   </div>
   <div>
     <div class="stats">
@@ -106,11 +89,11 @@
     <div class="bar" style="--p:0.0"><i></i></div>
   </div>
   <div class="pct">0.0%<small>speech done</small></div>
-</a><a class="char-card" href="progress/index.html#gen_bandits_84696432" data-name="bandit voice d gen_bandits_84696432">
+</a><a class="char-card" href="progress/index.html#gen_bandits_84696432" id="gen_bandits_84696432" data-name="bandit voice d gen_bandits_84696432">
   <div>
-    <div class="prio">Heavily English bandits · gen_bandits_84696432</div>
+    <div class="prio">#2 · Heavily English bandits</div>
     <h3>Bandit Voice D</h3>
-    <p class="notes">0 ready · 249 pending · 8 keep Ukrainian</p>
+    <p class="notes">0 ready for review · 249 pending · 8 keep Ukrainian</p>
   </div>
   <div>
     <div class="stats">
@@ -120,11 +103,11 @@
     <div class="bar" style="--p:0.0"><i></i></div>
   </div>
   <div class="pct">0.0%<small>speech done</small></div>
-</a><a class="char-card" href="progress/index.html#gen_bandits_84696433" data-name="bandit voice e gen_bandits_84696433">
+</a><a class="char-card" href="progress/index.html#gen_bandits_84696433" id="gen_bandits_84696433" data-name="bandit voice e gen_bandits_84696433">
   <div>
-    <div class="prio">Heavily English bandits · gen_bandits_84696433</div>
+    <div class="prio">#2 · Heavily English bandits</div>
     <h3>Bandit Voice E</h3>
-    <p class="notes">0 ready · 249 pending · 8 keep Ukrainian</p>
+    <p class="notes">0 ready for review · 249 pending · 8 keep Ukrainian</p>
   </div>
   <div>
     <div class="stats">
@@ -134,11 +117,11 @@
     <div class="bar" style="--p:0.0"><i></i></div>
   </div>
   <div class="pct">0.0%<small>speech done</small></div>
-</a><a class="char-card" href="progress/index.html#bandits" data-name="bandits bandits">
+</a><a class="char-card" href="progress/index.html#bandits" id="bandits" data-name="bandits bandits">
   <div>
-    <div class="prio">Heavily English bandits · bandits</div>
+    <div class="prio">#2 · Heavily English bandits</div>
     <h3>Bandits</h3>
-    <p class="notes">0 ready · 1 pending · 0 keep Ukrainian</p>
+    <p class="notes">0 ready for review · 1 pending · 0 keep Ukrainian</p>
   </div>
   <div>
     <div class="stats">
@@ -148,11 +131,11 @@
     <div class="bar" style="--p:0.0"><i></i></div>
   </div>
   <div class="pct">0.0%<small>speech done</small></div>
-</a><a class="char-card" href="progress/index.html#bandit_svory" data-name="bandit svory bandit_svory">
+</a><a class="char-card" href="progress/index.html#bandit_svory" id="bandit_svory" data-name="bandit svory bandit_svory">
   <div>
-    <div class="prio">Heavily English bandits · bandit_svory</div>
+    <div class="prio">#2 · Heavily English bandits</div>
     <h3>Bandit Svory</h3>
-    <p class="notes">3 ready · 0 pending · 0 keep Ukrainian</p>
+    <p class="notes">3 ready for review · 0 pending · 0 keep Ukrainian</p>
   </div>
   <div>
     <div class="stats">
@@ -162,20 +145,11 @@
     <div class="bar" style="--p:1.0"><i></i></div>
   </div>
   <div class="pct">100.0%<small>speech done</small></div>
-</a></div>
-</article>
-<article class="panel" id="named_bandits" style="margin-bottom:1.25rem">
-  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem;align-items:baseline">
-    <h3>#3 Named bandit-adjacent</h3>
-    <span class="status-tag wip">In the Zone · 7.8%</span>
-  </div>
-  <p>Named / quest bandits after the generic English pool.</p>
-  <div class="bar" style="--p:0.078;margin-bottom:1rem"><i></i></div>
-  <div class="roster"><a class="char-card" href="progress/index.html#sram" data-name="shram sram">
+</a><a class="char-card" href="progress/index.html#sram" id="sram" data-name="shram sram">
   <div>
-    <div class="prio">Named bandit-adjacent · sram</div>
+    <div class="prio">#3 · Named bandit-adjacent</div>
     <h3>Shram</h3>
-    <p class="notes">0 ready · 578 pending · 53 keep Ukrainian</p>
+    <p class="notes">0 ready for review · 578 pending · 53 keep Ukrainian</p>
   </div>
   <div>
     <div class="stats">
@@ -185,11 +159,11 @@
     <div class="bar" style="--p:0.0"><i></i></div>
   </div>
   <div class="pct">0.0%<small>speech done</small></div>
-</a><a class="char-card" href="progress/index.html#bespredel" data-name="bespredel bespredel">
+</a><a class="char-card" href="progress/index.html#bespredel" id="bespredel" data-name="bespredel bespredel">
   <div>
-    <div class="prio">Named bandit-adjacent · bespredel</div>
+    <div class="prio">#3 · Named bandit-adjacent</div>
     <h3>Bespredel</h3>
-    <p class="notes">49 ready · 0 pending · 0 keep Ukrainian</p>
+    <p class="notes">49 ready for review · 0 pending · 0 keep Ukrainian</p>
   </div>
   <div>
     <div class="stats">
@@ -199,11 +173,11 @@
     <div class="bar" style="--p:1.0"><i></i></div>
   </div>
   <div class="pct">100.0%<small>speech done</small></div>
-</a><a class="char-card" href="progress/index.html#zombirovannyj_bandit_varana_sq103" data-name="zombified bandit zombirovannyj_bandit_varana_sq103">
+</a><a class="char-card" href="progress/index.html#zombirovannyj_bandit_varana_sq103" id="zombirovannyj_bandit_varana_sq103" data-name="zombified bandit zombirovannyj_bandit_varana_sq103">
   <div>
-    <div class="prio">Named bandit-adjacent · zombirovannyj_bandit_varana_sq103</div>
+    <div class="prio">#3 · Named bandit-adjacent</div>
     <h3>Zombified Bandit</h3>
-    <p class="notes">0 ready · 2 pending · 0 keep Ukrainian</p>
+    <p class="notes">0 ready for review · 2 pending · 0 keep Ukrainian</p>
   </div>
   <div>
     <div class="stats">
@@ -214,12 +188,11 @@
   </div>
   <div class="pct">0.0%<small>speech done</small></div>
 </a></div>
-</article></div>
 </section>
 
 <footer class="site-foot">
-  Private archive · Spoken wavs on disk: 1454 ·
-  Updated <span id="gen">2026-12-13 15:12 Australia/Brisbane</span>
+  Private archive · Spoken wavs on disk: 1506 ·
+  Updated <span id="gen">2026-12-13 15:19 Australia/Brisbane</span>
   · Open HTML from a clone/ZIP to hear samples · Vanilla paks untouched
 </footer>
 </div>

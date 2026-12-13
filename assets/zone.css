@@ -811,9 +811,13 @@ table.lines {
 table.lines th,
 table.lines td {
   text-align: left;
-  padding: 0.4rem 0.45rem;
+  padding: 0.45rem 0.45rem;
   border-bottom: 1px solid var(--line);
+  vertical-align: middle;
+}
+table.lines td:nth-child(3) {
   vertical-align: top;
+  padding-top: 0.55rem;
 }
 table.lines th {
   color: var(--rust);
@@ -826,10 +830,76 @@ table.lines th {
   background: rgba(10, 12, 8, 0.95);
   z-index: 5;
 }
+table.lines td.listen {
+  width: min(22rem, 42vw);
+  min-width: 12rem;
+}
 tr.ready td:nth-child(2) { color: var(--warn); }
 tr.pending td:nth-child(2) { color: var(--fog-dim); }
 tr.keep_uk td:nth-child(2) { color: #7a8470; }
 tr[hidden] { display: none; }
+
+/* Narrow list player — matches dark compact review control */
+.line-player {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  height: 1.7rem;
+  padding: 0 0.35rem 0 0.2rem;
+  background: #0b0b0b;
+  border: 1px solid #1c1c1c;
+  color: #f2f2f2;
+  max-width: 22rem;
+  user-select: none;
+}
+.line-player audio { display: none; }
+.line-player .lp-play,
+.line-player .lp-mute {
+  flex: 0 0 auto;
+  width: 1.35rem;
+  height: 1.35rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #f2f2f2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.line-player .lp-play:hover,
+.line-player .lp-mute:hover {
+  color: #fff;
+}
+.line-player .lp-seek {
+  flex: 1 1 auto;
+  min-width: 3.5rem;
+  height: 0.28rem;
+  accent-color: #f2f2f2;
+  cursor: pointer;
+}
+.line-player .lp-vol {
+  flex: 0 0 3.2rem;
+  height: 0.28rem;
+  accent-color: #f2f2f2;
+  cursor: pointer;
+}
+.line-player .lp-time {
+  flex: 0 0 auto;
+  font-size: 0.68rem;
+  letter-spacing: 0.02em;
+  color: #f2f2f2;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  min-width: 4.6rem;
+}
+.line-player-empty {
+  color: var(--fog-dim);
+  font-size: 0.85rem;
+}
+.line-player.is-playing {
+  border-color: #333;
+}
 
 .site-foot {
   margin-top: 2rem;

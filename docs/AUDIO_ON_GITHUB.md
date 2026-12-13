@@ -16,7 +16,7 @@ What still fails on a private repo: `<audio src="https://raw.githubusercontent.c
 
 ## Practical workflow
 
-1. Docs + progress stay on [stalker2-voice-listen](https://github.com/OctoKeights/stalker2-voice-listen).
+1. Docs + progress stay on [Voices of the Zone](https://github.com/OctoKeights/Voices-Of-The-Zone).
 2. `build_character_progress.py` embeds a small set of sample MP3s per priority character.
 3. Open the HTML (from GitHub download, clone, or any viewer that loads the file) → play samples.
 4. Full Spoken wav trees stay on `D:\Stalker2_VoiceMod_Work` only.

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T05:28:28Z",
-  "generated_local": "2026-12-13 15:28 Australia/Brisbane",
+  "generated_at": "2026-12-13T05:34:05Z",
+  "generated_local": "2026-12-13 15:34 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1542,
+  "spoken_wav_count": 1544,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 209,
-      "pending": 2810,
+      "ready": 211,
+      "pending": 2808,
       "keep_uk": 73,
-      "pct": 6.9,
+      "pct": 7.0,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,30 +30,13 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 209,
-          "pending": 2810,
+          "ready": 211,
+          "pending": 2808,
           "keep_uk": 73,
-          "pct": 6.9,
+          "pct": 7.0,
           "status_class": "wip",
           "status_label": "Ready for review",
-          "samples": [
-            {
-              "sid": "44253",
-              "en_text": "Nope."
-            },
-            {
-              "sid": "65655",
-              "en_text": "What the fuck happened here?"
-            },
-            {
-              "sid": "17091",
-              "en_text": "But it has to be me that goes there. Not you."
-            },
-            {
-              "sid": "51297",
-              "en_text": "A stalker named Mityay asked me to get a family heirloom of his. A religious icon. It should be somewhere out there in the Poppy Field, in a root cellar."
-            }
-          ],
+          "samples": [],
           "lines": [
             {
               "sid": "273",
@@ -5913,7 +5896,7 @@
             },
             {
               "sid": "51312",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I had a deal with Mityay, and I’m going to follow through with it."
             },
@@ -6213,7 +6196,7 @@
             },
             {
               "sid": "51686",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’d rather not get involved."
             },
@@ -18633,24 +18616,7 @@
           "pct": 30.1,
           "status_class": "wip",
           "status_label": "Ready for review",
-          "samples": [
-            {
-              "sid": "54949",
-              "en_text": "Gotcha!"
-            },
-            {
-              "sid": "54981",
-              "en_text": "Threw a fucking frag!"
-            },
-            {
-              "sid": "54973",
-              "en_text": "Till the last fucker's down!"
-            },
-            {
-              "sid": "54944",
-              "en_text": "Keep ‘em pinned, I’m heading straight up their asses!"
-            }
-          ],
+          "samples": [],
           "lines": [
             {
               "sid": "54609",
@@ -28180,20 +28146,7 @@
           "pct": 100.0,
           "status_class": "done",
           "status_label": "Complete",
-          "samples": [
-            {
-              "sid": "51625",
-              "en_text": "Look alive, boys! We got a client here!"
-            },
-            {
-              "sid": "51623",
-              "en_text": "Why don’t you shut your trap and keep your eyes peeled? We’re on patrol here."
-            },
-            {
-              "sid": "50540",
-              "en_text": "The Shah's right, you know. We keep starting shit with Duty, but the pricks never get off their lazy asses."
-            }
-          ],
+          "samples": [],
           "lines": [
             {
               "sid": "50540",
@@ -32039,24 +31992,7 @@
           "pct": 100.0,
           "status_class": "done",
           "status_label": "Complete",
-          "samples": [
-            {
-              "sid": "53554",
-              "en_text": "I’m busy!"
-            },
-            {
-              "sid": "38697",
-              "en_text": "What are you… dammit, I told you to throw your food away!"
-            },
-            {
-              "sid": "43084",
-              "en_text": "You’re back, huh? Lost something, did you? Oh, right! You lost your chance to become a legend, you pansy!"
-            },
-            {
-              "sid": "53482",
-              "en_text": "Hold on there, partner. I’m not giving away his special teachings for free. As the Legend says, there's nothing more valuable than hard-earned experience. You catch my drift?"
-            }
-          ],
+          "samples": [],
           "lines": [
             {
               "sid": "38694",

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T19:09:50Z",
-  "generated_local": "2026-12-14 05:09 Australia/Brisbane",
+  "generated_at": "2026-12-13T19:32:48Z",
+  "generated_local": "2026-12-14 05:32 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2518,
+  "spoken_wav_count": 2541,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1185,
-      "pending": 1834,
+      "ready": 1208,
+      "pending": 1811,
       "keep_uk": 73,
-      "pct": 39.3,
+      "pct": 40.0,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1185,
-          "pending": 1834,
+          "ready": 1208,
+          "pending": 1811,
           "keep_uk": 73,
-          "pct": 39.3,
+          "pct": 40.0,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "67414",
-              "en_text": "Got anything more interesting?"
+              "sid": "80819",
+              "en_text": "Here are all the mutant parts."
             },
             {
-              "sid": "17091",
-              "en_text": "But it has to be me that goes there. Not you."
+              "sid": "45611",
+              "en_text": "All right. I’ll have a look at your workshop."
             },
             {
               "sid": "51566",
@@ -16395,31 +16395,31 @@
             },
             {
               "sid": "80702",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What do you mean?"
             },
             {
               "sid": "80708",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your plan is bullshit, but I won't leave you alone with a chimera."
             },
             {
               "sid": "80712",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you have a death wish with these ideas of yours?"
             },
             {
               "sid": "80715",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I can't believe I'm saying this, but I'm with you."
             },
             {
               "sid": "80716",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I won't be joining you."
             },
@@ -16431,25 +16431,25 @@
             },
             {
               "sid": "80723",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I thought you'd cut the chimera's head off right away and claim your bragging rights. What's the matter?"
             },
             {
               "sid": "80727",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "After a couple of months in the Zone, you'll see more wonders than the Mainland could ever offer. You just have to look. Maybe you'll find something for yourself out there."
             },
             {
               "sid": "80729",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The Zone has enough critters – and I don't just mean mutants. Help others, and you'll be remembered as more than just a hothead or a daredevil."
             },
             {
               "sid": "80731",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm not one to give advice, but one thing's for sure – I'll definitely remember you."
             },
@@ -16527,7 +16527,7 @@
             },
             {
               "sid": "80785",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I ran into another hunter. He goes by Trapper. We took down a hornhead."
             },
@@ -16689,13 +16689,13 @@
             },
             {
               "sid": "80882",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I cleared that spot of snorks."
             },
             {
               "sid": "80886",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remind me how to hunt snorks."
             },
@@ -16707,67 +16707,67 @@
             },
             {
               "sid": "80892",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got it. Heading out."
             },
             {
               "sid": "80895",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Working on it."
             },
             {
               "sid": "80898",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remind me how to hunt a burer."
             },
             {
               "sid": "80901",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Talked to Zhuzha. He wants fame, and the faster the better. He won't listen to me either."
             },
             {
               "sid": "80903",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Talked to Zhuzha. He wants fame, and fast. He's a grown man, if he wants to take the risk, let him."
             },
             {
               "sid": "80906",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Working on it."
             },
             {
               "sid": "80909",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "None of my business, but what's the deal with you and Honta?"
             },
             {
               "sid": "80911",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why did you bring a snork here?"
             },
             {
               "sid": "80913",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Listen, I can't talk right now."
             },
             {
               "sid": "80917",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Honta's keeping you alive, and for free. Just listen to him. You'll get your time to shine."
             },
             {
               "sid": "80919",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It's not like Honta put you on a leash. If you want more, and you're sure you can do it, go do it."
             },

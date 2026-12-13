@@ -1,0 +1,47 @@
+{
+  "project": "stalker2-voice-mod",
+  "strategy": "character_by_character",
+  "skip_policy": {
+    "keep_ukrainian": [
+      "combat_or_vocal_fx",
+      "stage_direction_or_laugh_only",
+      "empty_text",
+      "short_pain_or_reaction",
+      "short_exclamation",
+      "manifest_non_verbal_without_speech"
+    ],
+    "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
+  },
+  "groups": [
+    {
+      "id": "skif",
+      "title": "Skif (player)",
+      "priority": 1,
+      "speakers": ["pc"],
+      "notes": "Protagonist. Highest visibility; finish first."
+    },
+    {
+      "id": "english_bandits",
+      "title": "Heavily English bandits",
+      "priority": 2,
+      "speakers": [
+        "general_bandits",
+        "gen_bandits_84696429",
+        "gen_bandits_84696430",
+        "gen_bandits_84696431",
+        "gen_bandits_84696432",
+        "gen_bandits_84696433",
+        "bandits",
+        "bandit_svory"
+      ],
+      "notes": "Generic bandit VO that plays as English-accented in vanilla. Do after Skif."
+    },
+    {
+      "id": "named_bandits",
+      "title": "Named bandit-adjacent",
+      "priority": 3,
+      "speakers": ["sram", "bespredel", "zombirovannyj_bandit_varana_sq103"],
+      "notes": "Named / quest bandits after the generic English pool."
+    }
+  ]
+}

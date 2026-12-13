@@ -1,0 +1,48 @@
+# Character-by-character plan
+
+We stopped the unbounded “speak everything” pass. Quality feedback is clearer when one voice is finished and reviewable.
+
+## Priority
+
+| Order | Group | Speakers | Why |
+|------:|-------|----------|-----|
+| 1 | **Skif** | `pc` | Player hears this constantly |
+| 2 | **Heavily English bandits** | `general_bandits`, `gen_bandits_84696429`–`33`, `bandits`, `bandit_svory` | Vanilla EN bandit pool; high contact early game |
+| 3 | Named bandit-adjacent | `sram`, `bespredel`, … | After the generic pool |
+| later | Everyone else | — | After Skif + bandits are solid |
+
+Machine list: [`../characters.json`](../characters.json).
+
+## Skip rules (all characters)
+
+**Keep Ukrainian (no TTS)**
+
+- Combat / vocal FX stems (wounded grunt, death, hit react, effort, cough, laugh, …)
+- Stage-direction or laugh-only lines with **no** remaining spoken letters
+- Empty text
+- Short pain / reaction / exclamation lines
+- `manifest_non_verbal` when there is **no** speech content
+
+**Still synthesize**
+
+- Any line with real spoken English, even if the manifest marked `is_non_verbal` or the text has stage directions *plus* dialogue
+
+## How to run one group
+
+```bat
+cd /d D:\Stalker2_VoiceMod_Work\v5_cosyvoice
+..\venv\Scripts\python.exe speak_all.py --priority-file github_listen\characters.json --priority-group skif
+..\venv\Scripts\python.exe speak_all.py --priority-file github_listen\characters.json --priority-group english_bandits
+```
+
+Or: `--speakers pc` / `--speakers general_bandits,gen_bandits_84696429,...`
+
+After new wavs land, refresh + push:
+
+```bat
+..\venv\Scripts\python.exe build_character_progress.py --push
+```
+
+## Live progress
+
+Open [`../progress/index.html`](../progress/index.html) (clone the repo or download the folder). The page reads `progress.json` next to it and lists each priority character: done / pending / keep-UA / samples ready to play. Rebuild after each Spoken batch so “newly available” lines show up with audio.

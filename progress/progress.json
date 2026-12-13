@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T17:44:47Z",
-  "generated_local": "2026-12-14 03:44 Australia/Brisbane",
+  "generated_at": "2026-12-13T18:00:06Z",
+  "generated_local": "2026-12-14 04:00 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2008,
+  "spoken_wav_count": 2035,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 676,
-      "pending": 2343,
+      "ready": 703,
+      "pending": 2316,
       "keep_uk": 73,
-      "pct": 22.4,
+      "pct": 23.3,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 676,
-          "pending": 2343,
+          "ready": 703,
+          "pending": 2316,
           "keep_uk": 73,
-          "pct": 22.4,
+          "pct": 23.3,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Skif."
             },
             {
-              "sid": "40627",
-              "en_text": "Tell me more about the Sphere."
+              "sid": "43910",
+              "en_text": "I wanted to talk about Squint."
             },
             {
-              "sid": "17091",
-              "en_text": "But it has to be me that goes there. Not you."
+              "sid": "32968",
+              "en_text": "I gave it some thought, and I’m not doing it."
             },
             {
               "sid": "51566",
@@ -5181,55 +5181,55 @@
             },
             {
               "sid": "49468",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What exactly are you hinting at?"
             },
             {
               "sid": "49470",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Cut the crap and get to the point."
             },
             {
               "sid": "49472",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What the hell?"
             },
             {
               "sid": "49477",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And how do you suggest I get there?"
             },
             {
               "sid": "49480",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Wild Island?"
             },
             {
               "sid": "49483",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You show up out of nowhere, acting strangely, poking your nose into my business… why should I listen to you?"
             },
             {
               "sid": "49487",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Where’s the cargo that'll get me in?"
             },
             {
               "sid": "49491",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why aren't you ever coming back?"
             },
             {
               "sid": "49495",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So you're with Spark now, huh?"
             },
@@ -5457,7 +5457,7 @@
             },
             {
               "sid": "50165",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need to talk to Strider."
             },
@@ -5469,19 +5469,19 @@
             },
             {
               "sid": "50187",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Did you activate the Scanner on Wild Island?"
             },
             {
               "sid": "50190",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why are you doing all this?"
             },
             {
               "sid": "50192",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm going then."
             },
@@ -6423,31 +6423,31 @@
             },
             {
               "sid": "51944",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You say it’s a Monolithian PDA. What does that even mean?"
             },
             {
               "sid": "51953",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Don't you know where I can find Strider?"
             },
             {
               "sid": "51956",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why is that package so important to you?"
             },
             {
               "sid": "51960",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "If it's so important, why didn't you just bring it back yourself?"
             },
             {
               "sid": "51963",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I've got business to take care of. I have to go."
             },
@@ -6459,37 +6459,37 @@
             },
             {
               "sid": "51973",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "If you activate it with anything other than an artifact, this is what happens."
             },
             {
               "sid": "51975",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The attackers had a PDA like this one. Looks like someone from your group is involved in this."
             },
             {
               "sid": "51977",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I came here because I was attacked and a device like this was taken from me. The attackers had Monolithian PDAs. By all accounts, some of your men are to blame."
             },
             {
               "sid": "51982",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I understand. So what do we do now?"
             },
             {
               "sid": "51986",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright. So what does Noontide want?"
             },
             {
               "sid": "51990",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m not sure I fully understand you. So what do you think Monolith actually was?"
             },
@@ -6525,7 +6525,7 @@
             },
             {
               "sid": "52018",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No matter what, you're done for."
             },
@@ -7713,7 +7713,7 @@
             },
             {
               "sid": "54020",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yes. Unless whoever did this comes back to finish you off. That's what happened to me."
             },
@@ -7929,7 +7929,7 @@
             },
             {
               "sid": "55019",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That's a good weapon. But why give it to a stalker while keeping the matching shell casing around your neck?"
             },

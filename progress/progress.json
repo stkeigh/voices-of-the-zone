@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T15:27:04Z",
-  "generated_local": "2026-12-14 01:27 Australia/Brisbane",
+  "generated_at": "2026-12-13T15:30:01Z",
+  "generated_local": "2026-12-14 01:30 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,15 +12,15 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1332,
+  "spoken_wav_count": 1333,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 5,
-      "pending": 3014,
+      "ready": 6,
+      "pending": 3013,
       "keep_uk": 73,
       "pct": 0.2,
       "status_class": "wip",
@@ -30,8 +30,8 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 5,
-          "pending": 3014,
+          "ready": 6,
+          "pending": 3013,
           "keep_uk": 73,
           "pct": 0.2,
           "status_class": "wip",
@@ -56,6 +56,10 @@
             {
               "sid": "294",
               "en_text": "I need upgrades."
+            },
+            {
+              "sid": "62492",
+              "en_text": "Your men don't seem happy to see me, Captain. Can you put in a good word for me?"
             }
           ],
           "lines": [
@@ -11209,7 +11213,7 @@
             },
             {
               "sid": "62492",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your men don't seem happy to see me, Captain. Can you put in a good word for me?"
             },

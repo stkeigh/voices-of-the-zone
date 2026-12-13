@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T21:15:45Z",
-  "generated_local": "2026-12-14 07:15 Australia/Brisbane",
+  "generated_at": "2026-12-13T21:22:12Z",
+  "generated_local": "2026-12-14 07:22 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2977,
+  "spoken_wav_count": 3009,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1644,
-      "pending": 1375,
+      "ready": 1676,
+      "pending": 1343,
       "keep_uk": 73,
-      "pct": 54.5,
+      "pct": 55.5,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1644,
-          "pending": 1375,
+          "ready": 1676,
+          "pending": 1343,
           "keep_uk": 73,
-          "pct": 54.5,
+          "pct": 55.5,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,8 +42,8 @@
               "en_text": "We?"
             },
             {
-              "sid": "67414",
-              "en_text": "Got anything more interesting?"
+              "sid": "54560",
+              "en_text": "Easy now. I’m already leaving."
             },
             {
               "sid": "64132",
@@ -1419,79 +1419,79 @@
             },
             {
               "sid": "38700",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about this chimera. What is it, anyway?"
             },
             {
               "sid": "38702",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Wait. Where are the artifacts coming from in the nest?"
             },
             {
               "sid": "38704",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "In my hands, but we split the artifacts evenly."
             },
             {
               "sid": "38706",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hmm. Maybe I'll pass."
             },
             {
               "sid": "38716",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "As you say. I'll do it now."
             },
             {
               "sid": "38717",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why would I do that?"
             },
             {
               "sid": "38719",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Backpack empty. No food."
             },
             {
               "sid": "38768",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Follow me."
             },
             {
               "sid": "38770",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Wait right here."
             },
             {
               "sid": "38777",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I think I’ve earned a reward, don’t you?"
             },
             {
               "sid": "38786",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll take the artifact."
             },
             {
               "sid": "38787",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll take some coupons."
             },
             {
               "sid": "38789",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You know what? You keep it."
             },
@@ -3369,37 +3369,37 @@
             },
             {
               "sid": "45845",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What can you tell me about Duty?"
             },
             {
               "sid": "45848",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about Freedom."
             },
             {
               "sid": "45852",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What can you tell me about the Ward?"
             },
             {
               "sid": "45858",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I've seen the Wardens in action. I'd work with them anytime."
             },
             {
               "sid": "45861",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’d rather work alone."
             },
             {
               "sid": "45865",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Thanks, but I’d better go."
             },
@@ -7113,43 +7113,43 @@
             },
             {
               "sid": "53185",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why don’t you just walk out of here on your own?"
             },
             {
               "sid": "53189",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about your teacher."
             },
             {
               "sid": "53193",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I did what I could. Have to go now."
             },
             {
               "sid": "53195",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "There’s no such thing as an “anomaly sense.” And hunting Snorks with your bare hands? That’s a one-way ticket to the grave. Your teacher is full of shit."
             },
             {
               "sid": "53197",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "He sent you into that anomaly empty-handed. He almost got you killed."
             },
             {
               "sid": "53201",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yeah, I know the guy. He’s just a windbag pretending to be a seasoned veteran."
             },
             {
               "sid": "53204",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why didn’t you just walk out of the anomaly on your own?"
             },
@@ -7461,37 +7461,37 @@
             },
             {
               "sid": "53459",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Teacher? More like the ramblings of a madman."
             },
             {
               "sid": "53461",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Need any more help?"
             },
             {
               "sid": "53463",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What are we splitting? There aren’t any artifacts here."
             },
             {
               "sid": "53477",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I know that guy. He's a fraud. Always bullshitting rookies about the Zone and the secrets of stalker success."
             },
             {
               "sid": "53481",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about him. Why does he teach?"
             },
             {
               "sid": "53490",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Bye, stalker."
             },

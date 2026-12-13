@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T16:30:05Z",
-  "generated_local": "2026-12-14 02:30 Australia/Brisbane",
+  "generated_at": "2026-12-13T16:33:34Z",
+  "generated_local": "2026-12-14 02:33 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1557,
+  "spoken_wav_count": 1592,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 228,
-      "pending": 2791,
+      "ready": 262,
+      "pending": 2757,
       "keep_uk": 73,
-      "pct": 7.6,
+      "pct": 8.7,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 228,
-          "pending": 2791,
+          "ready": 262,
+          "pending": 2757,
           "keep_uk": 73,
-          "pct": 7.6,
+          "pct": 8.7,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Nope."
             },
             {
-              "sid": "51686",
-              "en_text": "I’d rather not get involved."
+              "sid": "65655",
+              "en_text": "What the fuck happened here?"
             },
             {
-              "sid": "15523",
-              "en_text": "What kind of artifact? How could it help you?"
+              "sid": "70697",
+              "en_text": "Screw you, then. I’ll figure it out myself."
             },
             {
               "sid": "51297",
@@ -285,25 +285,25 @@
             },
             {
               "sid": "24585",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Need a hand with anything?"
             },
             {
               "sid": "24588",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. Where should I start looking?"
             },
             {
               "sid": "24590",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll consider your offer."
             },
             {
               "sid": "24592",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What could have happened to them?"
             },
@@ -2133,7 +2133,7 @@
             },
             {
               "sid": "41292",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What's up with you?"
             },
@@ -2145,31 +2145,31 @@
             },
             {
               "sid": "41298",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’ll get an icon."
             },
             {
               "sid": "41304",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "This job isn't interesting for me."
             },
             {
               "sid": "41306",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you know the root cellar’s coordinates?"
             },
             {
               "sid": "41309",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And why can’t you go look for the icon yourself?"
             },
             {
               "sid": "41316",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Did you get your icon?"
             },
@@ -2181,25 +2181,25 @@
             },
             {
               "sid": "41443",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Is this the icon you was talking 'bout?"
             },
             {
               "sid": "42114",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I see you made it here after all. What do you think of this place?"
             },
             {
               "sid": "42157",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m glad you’ve reached your goal."
             },
             {
               "sid": "42159",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You don’t look happy. Why?"
             },
@@ -2463,37 +2463,37 @@
             },
             {
               "sid": "44305",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What did you do to Mastiff?"
             },
             {
               "sid": "44309",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why did you kill Mastiff’s men in the tunnel?"
             },
             {
               "sid": "44311",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re going to pay for all the people you’ve killed."
             },
             {
               "sid": "44324",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Where are you going now?"
             },
             {
               "sid": "44326",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The loners say a lot of things about you. Who are you, really?"
             },
             {
               "sid": "44330",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It’s time we went our separate ways."
             },
@@ -2541,13 +2541,13 @@
             },
             {
               "sid": "44418",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How can I help you?"
             },
             {
               "sid": "44420",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t want to get involved in this."
             },
@@ -2583,13 +2583,13 @@
             },
             {
               "sid": "44498",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I heard you saying something like a prayer. What was that?"
             },
             {
               "sid": "44501",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What exactly do you call the Monolith?"
             },
@@ -5973,25 +5973,25 @@
             },
             {
               "sid": "51349",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You said you lived here before the crash. How was it then?"
             },
             {
               "sid": "51351",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about your life before the Chornobyl incident."
             },
             {
               "sid": "51355",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you remember anything about the disaster in '86?"
             },
             {
               "sid": "51358",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And how did you live after the evacuation?"
             },
@@ -6105,31 +6105,31 @@
             },
             {
               "sid": "51527",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kinds of people are these diggers?"
             },
             {
               "sid": "51530",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "About Mastiff’s group…"
             },
             {
               "sid": "51532",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The group got wiped out. Mostly."
             },
             {
               "sid": "51533",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve been there. They're dead."
             },
             {
               "sid": "51536",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What do you need me to do again?"
             },
@@ -6207,7 +6207,7 @@
             },
             {
               "sid": "51682",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That's all I was looking for."
             },

@@ -31,6 +31,19 @@
       }
     }
 
+    // Pause other mini-players when one starts (one voice at a time).
+    roster.addEventListener(
+      "play",
+      function (e) {
+        var t = e.target;
+        if (!t || t.tagName !== "AUDIO") return;
+        roster.querySelectorAll("audio").forEach(function (a) {
+          if (a !== t) a.pause();
+        });
+      },
+      true
+    );
+
     input.addEventListener("input", apply);
     apply();
   }

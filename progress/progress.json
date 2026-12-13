@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T05:24:41Z",
-  "generated_local": "2026-12-13 15:24 Australia/Brisbane",
+  "generated_at": "2026-12-13T05:28:28Z",
+  "generated_local": "2026-12-13 15:28 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,15 +12,15 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1541,
+  "spoken_wav_count": 1542,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 208,
-      "pending": 2811,
+      "ready": 209,
+      "pending": 2810,
       "keep_uk": 73,
       "pct": 6.9,
       "status_class": "wip",
@@ -30,8 +30,8 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 208,
-          "pending": 2811,
+          "ready": 209,
+          "pending": 2810,
           "keep_uk": 73,
           "pct": 6.9,
           "status_class": "wip",
@@ -46,12 +46,12 @@
               "en_text": "What the fuck happened here?"
             },
             {
-              "sid": "15523",
-              "en_text": "What kind of artifact? How could it help you?"
+              "sid": "17091",
+              "en_text": "But it has to be me that goes there. Not you."
             },
             {
-              "sid": "3761",
-              "en_text": "They were attacked from behind. Three men, swift and professional. No insignia, one’s got a weird mask on his face. Next thing I knew, I was knocked out."
+              "sid": "51297",
+              "en_text": "A stalker named Mityay asked me to get a family heirloom of his. A religious icon. It should be somewhere out there in the Poppy Field, in a root cellar."
             }
           ],
           "lines": [
@@ -5877,7 +5877,7 @@
             },
             {
               "sid": "51297",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A stalker named Mityay asked me to get a family heirloom of his. A religious icon. It should be somewhere out there in the Poppy Field, in a root cellar."
             },

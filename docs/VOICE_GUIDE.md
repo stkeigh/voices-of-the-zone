@@ -172,6 +172,10 @@ If several lines share one symptom → fix the **guide/code rule**, then batch-r
    ```bat
    ..\venv\Scripts\python.exe speak_all.py --priority-file github_listen\characters.json --priority-group skif
    ```
+   `speak_all` rebuilds + **pushes** the listen site every `INDEX_EVERY` (~25) new lines. For a live run that started before that, also leave a watcher up:
+   ```bat
+   ..\venv\Scripts\python.exe watch_push_listen.py --speaker pc --every 20 --immediate
+   ```
 6. Note the date at the top of this guide.
 
 ---

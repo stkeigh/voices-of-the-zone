@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T20:29:57Z",
-  "generated_local": "2026-12-14 06:29 Australia/Brisbane",
+  "generated_at": "2026-12-13T20:49:56Z",
+  "generated_local": "2026-12-14 06:49 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2842,
+  "spoken_wav_count": 2866,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1509,
-      "pending": 1510,
+      "ready": 1533,
+      "pending": 1486,
       "keep_uk": 73,
-      "pct": 50.0,
+      "pct": 50.8,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1509,
-          "pending": 1510,
+          "ready": 1533,
+          "pending": 1486,
           "keep_uk": 73,
-          "pct": 50.0,
+          "pct": 50.8,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "54010",
-              "en_text": "Here’s your shipment, take it."
+              "sid": "63432",
+              "en_text": "Your guess is as good as mine."
             },
             {
-              "sid": "67438",
-              "en_text": "No one sent me. Guess today’s your lucky day."
+              "sid": "50484",
+              "en_text": "Radio was happy to help. Good job we did this."
             },
             {
               "sid": "51566",
@@ -315,43 +315,43 @@
             },
             {
               "sid": "25841",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You couldn’t hit the broad side of a barn."
             },
             {
               "sid": "25849",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remember, Colonel, I need information about the Commissary."
             },
             {
               "sid": "25850",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Missed it, sorry. I was too busy saving your ass."
             },
             {
               "sid": "25860",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sure thing. You can’t hit anything anyway, Colonel."
             },
             {
               "sid": "25863",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Are you nuts? I’m not about to get myself killed, Colonel."
             },
             {
               "sid": "25865",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That’s what you promised me last time, but here we are."
             },
             {
               "sid": "25869",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got a better idea: you do the running, I do the shooting."
             },
@@ -3051,19 +3051,19 @@
             },
             {
               "sid": "45326",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How about this, Colonel: you get your hunt, and I get some information. I need to get into the Commissary. Quietly. I hear you know the place like the back of your hand."
             },
             {
               "sid": "45332",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m not interested in hunting."
             },
             {
               "sid": "45339",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I know some Duty members. You don’t look like them."
             },
@@ -3087,13 +3087,13 @@
             },
             {
               "sid": "45369",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Roosevelt? Who's that?"
             },
             {
               "sid": "45373",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you know anything about the Commissary worth knowing?"
             },
@@ -3153,19 +3153,19 @@
             },
             {
               "sid": "45438",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What can you tell me about Duty, Colonel?"
             },
             {
               "sid": "45439",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why do you hate Freedom so much, Colonel?"
             },
             {
               "sid": "45445",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A few more questions."
             },
@@ -4587,19 +4587,19 @@
             },
             {
               "sid": "48508",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need a safe way to get into the Commissary."
             },
             {
               "sid": "48511",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Roosevelt. Anything I need to be concerned about?"
             },
             {
               "sid": "48514",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Anything I should know about the Commissary?"
             },
@@ -10899,7 +10899,7 @@
             },
             {
               "sid": "60898",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Bloodsucker. Sidorovich in the bushes, and the doctor explains, \"The mutant has liver problems. Diet needs changing, in stalkers one bottle of vodka fits instead of blood!"
             },
@@ -10935,7 +10935,7 @@
             },
             {
               "sid": "60934",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And the Flesh says, “Damn, I’m so wasted. I feel like such a pig.”"
             },
@@ -10947,25 +10947,25 @@
             },
             {
               "sid": "60937",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And here comes the blind dog standing up and saying, \"Means you're going to pay.\" Me: \"Well, found the end..."
             },
             {
               "sid": "60942",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And the bartender-controller gazes at the dead man’s empty glass and says…"
             },
             {
               "sid": "60943",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You've had enough, Flesh. You're drunk as a skunk. And the Flesh goes, Stop trying to control me!"
             },
             {
               "sid": "60945",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Flesh, you’ve had enough. This is the last one.” But the Flesh looks at him and says, “Not the last, but the end.”"
             },

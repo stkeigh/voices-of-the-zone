@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T19:03:25Z",
-  "generated_local": "2026-12-14 05:03 Australia/Brisbane",
+  "generated_at": "2026-12-13T19:09:50Z",
+  "generated_local": "2026-12-14 05:09 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2495,
+  "spoken_wav_count": 2518,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1162,
-      "pending": 1857,
+      "ready": 1185,
+      "pending": 1834,
       "keep_uk": 73,
-      "pct": 38.5,
+      "pct": 39.3,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1162,
-          "pending": 1857,
+          "ready": 1185,
+          "pending": 1834,
           "keep_uk": 73,
-          "pct": 38.5,
+          "pct": 39.3,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "65665",
-              "en_text": "I’ve already got the artifact."
+              "sid": "67414",
+              "en_text": "Got anything more interesting?"
             },
             {
-              "sid": "54048",
-              "en_text": "Take the case if it's that important to you."
+              "sid": "17091",
+              "en_text": "But it has to be me that goes there. Not you."
             },
             {
               "sid": "51566",
@@ -16455,19 +16455,19 @@
             },
             {
               "sid": "80741",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Zhuzha had his reasons to take this risk, and it wasn't for nothing. If Yaryk feels like explaining why, he will."
             },
             {
               "sid": "80742",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Zhuzha had been watching it. He knew when it slept and when it hunted. He dragged some barrels to the lair."
             },
             {
               "sid": "80743",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It wasn't the most reliable plan, but it wasn't the stupidest one, either. He pulled it off with my help."
             },
@@ -16515,13 +16515,13 @@
             },
             {
               "sid": "80772",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You just saw he wasn't ready. And you acted right, as his guide."
             },
             {
               "sid": "80774",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "In the end, Zhuzha's wish did come true. We'll definitely remember him."
             },
@@ -16533,67 +16533,67 @@
             },
             {
               "sid": "80788",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got some kind of special order for me?"
             },
             {
               "sid": "80805",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Maybe another time."
             },
             {
               "sid": "80807",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No. I won't be able to do it."
             },
             {
               "sid": "80809",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Haven't got everything yet. I'll be back later."
             },
             {
               "sid": "80811",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Working on it. Need a bit more time."
             },
             {
               "sid": "80813",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not yet. I'm working on it."
             },
             {
               "sid": "80815",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I got everything."
             },
             {
               "sid": "80817",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Mission accomplished."
             },
             {
               "sid": "80819",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here are all the mutant parts."
             },
             {
               "sid": "80824",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I've run into one of those 'teachers' before. Spoke nonsense and took advantage of rookies. You're the same, right?"
             },
             {
               "sid": "80826",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Maybe. Give me the details and I'll consider it."
             },
@@ -16611,7 +16611,7 @@
             },
             {
               "sid": "80843",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Free lessons? That's interesting, but why would you do that?"
             },
@@ -16701,7 +16701,7 @@
             },
             {
               "sid": "80889",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How do I hunt a burer?"
             },
@@ -16797,31 +16797,31 @@
             },
             {
               "sid": "80956",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me how to hunt mutants."
             },
             {
               "sid": "80958",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm curious about the simpler beasts."
             },
             {
               "sid": "80968",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And I plan to go after a more dangerous beast."
             },
             {
               "sid": "80976",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I want to know how to hunt the… humanoid ones."
             },
             {
               "sid": "80984",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need advice on the most dangerous mutants."
             },

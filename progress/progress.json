@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T17:01:10Z",
-  "generated_local": "2026-12-14 03:01 Australia/Brisbane",
+  "generated_at": "2026-12-13T17:04:24Z",
+  "generated_local": "2026-12-14 03:04 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1669,
+  "spoken_wav_count": 1700,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 339,
-      "pending": 2680,
+      "ready": 370,
+      "pending": 2649,
       "keep_uk": 73,
-      "pct": 11.2,
+      "pct": 12.3,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 339,
-          "pending": 2680,
+          "ready": 370,
+          "pending": 2649,
           "keep_uk": 73,
-          "pct": 11.2,
+          "pct": 12.3,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Nope."
             },
             {
-              "sid": "38689",
-              "en_text": "What exactly does a guide do?"
+              "sid": "67411",
+              "en_text": "I’ve already got a detector."
             },
             {
-              "sid": "15523",
-              "en_text": "What kind of artifact? How could it help you?"
+              "sid": "43941",
+              "en_text": "Does Uncle Lyonya work for you or something?"
             },
             {
               "sid": "51566",
@@ -1683,19 +1683,19 @@
             },
             {
               "sid": "39474",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You're guarding, but I'll go in."
             },
             {
               "sid": "39478",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right, all right, I’m already leaving."
             },
             {
               "sid": "39479",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why can’t I head there?"
             },
@@ -3069,19 +3069,19 @@
             },
             {
               "sid": "45340",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm from Star. Where's the rest?"
             },
             {
               "sid": "45344",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you know anything about Nestor?"
             },
             {
               "sid": "45347",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did they get you?"
             },
@@ -3261,7 +3261,7 @@
             },
             {
               "sid": "45592",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I want to speak to the main man."
             },
@@ -3429,121 +3429,121 @@
             },
             {
               "sid": "45990",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got it. Don't get your panties in a bunch, I'll stay out."
             },
             {
               "sid": "45992",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t give a damn about your rules."
             },
             {
               "sid": "45994",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I've got a pass. This is your kingpin's gun. Recognize it?"
             },
             {
               "sid": "46001",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Docent handed your stash over to me."
             },
             {
               "sid": "46003",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found it on my own."
             },
             {
               "sid": "46005",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I got the coordinates from Roosevelt."
             },
             {
               "sid": "46007",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why should I tell you? You’re already dead."
             },
             {
               "sid": "46010",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need your PDA. I can trade it for the gun, or I can just take it."
             },
             {
               "sid": "46012",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I want some coupons in exchange for your gun."
             },
             {
               "sid": "46019",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Well, speak up."
             },
             {
               "sid": "46021",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "We don’t have anything to talk about."
             },
             {
               "sid": "46023",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Some information I couldn’t get anywhere else."
             },
             {
               "sid": "46024",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A lot of coupons."
             },
             {
               "sid": "46025",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That’s none of your business."
             },
             {
               "sid": "46030",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What about you?"
             },
             {
               "sid": "46034",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’m listening."
             },
             {
               "sid": "46035",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need your PDA to convince the client you’re actually dead."
             },
             {
               "sid": "46036",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Guess we can’t make a deal."
             },
             {
               "sid": "46044",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll take your word for it."
             },
             {
               "sid": "46046",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need something more substantial than just your word."
             },
@@ -3891,19 +3891,19 @@
             },
             {
               "sid": "47075",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about your boss."
             },
             {
               "sid": "47079",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Varan said they attacked us and our guys. Tell me more about it."
             },
             {
               "sid": "47082",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you know who they were?"
             },
@@ -4575,7 +4575,7 @@
             },
             {
               "sid": "48459",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I wanted to see your face once you realized I’ve got your gun."
             },

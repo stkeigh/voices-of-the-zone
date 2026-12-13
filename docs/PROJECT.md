@@ -23,7 +23,7 @@
 
 ## Failures / dead ends (kept so we do not repeat them)
 
-- **UA length lock / phrase stretching** leaked Ukrainian pauses into English → robotic mid-clause holes. Abandoned.
+- **UA length lock / phrase stretching** leaked Ukrainian pauses into English → robotic mid-clause holes. Abandoned. (EN cadence guide is different: same language, soft duration only.)
 - **Line-local UA reference** for lock leaked that line’s silence pattern; switched to `canonical_dry_{speaker}.wav` profiles.
 - **Broad “combat” stem matching** wrongly kept spoken banter (“Taken cover!”). Tightened to real grunt/pain stems only.
 - **Copying English vanilla grunts** for non-speech — wrong actor. Always Ukrainian original for keep lines.
@@ -35,11 +35,12 @@
 | Knob | Value / rule |
 |------|----------------|
 | Engine | Chatterbox |
-| Timbre | Canonical dry UA profile per speaker |
-| English length | Free (not matched to UA) |
+| Timbre | Canonical dry **UA** profile per speaker (never EN lock) |
+| Cadence | Soft guide from vanilla **EN** active duration when the `_en.wav` exists |
+| English length | Not matched to UA (that leaked pauses). EN duration only as a soft budget |
 | Internal gaps | Compress > ~0.16s holes |
 | Non-speech | Copy `uk_orig_wav` unchanged |
-| Verify | Whisper content-word check; retry on drops |
+| Verify | Whisper content-word check; retry on drops or far EN cadence |
 
 ## Character plan
 

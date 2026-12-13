@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T17:10:53Z",
-  "generated_local": "2026-12-14 03:10 Australia/Brisbane",
+  "generated_at": "2026-12-13T17:14:08Z",
+  "generated_local": "2026-12-14 03:14 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1760,
+  "spoken_wav_count": 1790,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 430,
-      "pending": 2589,
+      "ready": 460,
+      "pending": 2559,
       "keep_uk": 73,
-      "pct": 14.2,
+      "pct": 15.2,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 430,
-          "pending": 2589,
+          "ready": 460,
+          "pending": 2559,
           "keep_uk": 73,
-          "pct": 14.2,
+          "pct": 15.2,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Skif."
             },
             {
-              "sid": "46025",
-              "en_text": "That’s none of your business."
+              "sid": "41295",
+              "en_text": "What else is that field like?"
             },
             {
-              "sid": "39085",
-              "en_text": "Looks like you owe money to half of the Zone."
+              "sid": "15523",
+              "en_text": "What kind of artifact? How could it help you?"
             },
             {
               "sid": "51566",
@@ -309,7 +309,7 @@
             },
             {
               "sid": "25533",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for work. Can you offer me anything?"
             },
@@ -375,43 +375,43 @@
             },
             {
               "sid": "26477",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Can’t do you any good with this job."
             },
             {
               "sid": "26480",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yeah, I’m sure."
             },
             {
               "sid": "26483",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Oh, forget about it. I’ll take care of it."
             },
             {
               "sid": "26515",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hold onto your package."
             },
             {
               "sid": "26956",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay. I’ll do it."
             },
             {
               "sid": "26958",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What else can you offer?"
             },
             {
               "sid": "27017",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Ready. Now there’ll be less Fleshes."
             },
@@ -423,19 +423,19 @@
             },
             {
               "sid": "27309",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "About that artifact you ordered…"
             },
             {
               "sid": "27311",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "May the artifact live."
             },
             {
               "sid": "27313",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Artifacts isn't here yet."
             },
@@ -609,13 +609,13 @@
             },
             {
               "sid": "27514",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Those thugs won’t bother you anymore."
             },
             {
               "sid": "27666",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I took care of those mutants. They weren’t so scary after all."
             },
@@ -663,7 +663,7 @@
             },
             {
               "sid": "29023",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found your newbie. Here’s his PDA."
             },
@@ -855,7 +855,7 @@
             },
             {
               "sid": "32968",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I gave it some thought, and I’m not doing it."
             },
@@ -885,19 +885,19 @@
             },
             {
               "sid": "33992",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you remember the artifact you asked for?"
             },
             {
               "sid": "33994",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t have it yet."
             },
             {
               "sid": "33996",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here’s your artifact."
             },
@@ -915,7 +915,7 @@
             },
             {
               "sid": "34291",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No one else is trying to take your clients. Or poison them, for that matter."
             },
@@ -11355,19 +11355,19 @@
             },
             {
               "sid": "63549",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Can’t do this for you. Won’t work."
             },
             {
               "sid": "63551",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Thought about it. I’ll do it."
             },
             {
               "sid": "63553",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yeah, I’m sure."
             },
@@ -11385,7 +11385,7 @@
             },
             {
               "sid": "63589",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Mm, no, I don’t want to deal with this now."
             },
@@ -11559,43 +11559,43 @@
             },
             {
               "sid": "63780",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That’s not what interests me."
             },
             {
               "sid": "63782",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I took care of the kingpin."
             },
             {
               "sid": "63785",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "These looters isn't going to bother you anymore."
             },
             {
               "sid": "63787",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your clients’ stashes are safe now. I helped those dumb thieves take a little dirt nap, just like you asked."
             },
             {
               "sid": "63789",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I sorted out that freelancer problem of yours."
             },
             {
               "sid": "63791",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right, that’s what you asked for. I shot some mutants."
             },
             {
               "sid": "63793",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here’s your package."
             },

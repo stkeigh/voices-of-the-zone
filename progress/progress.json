@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T18:06:47Z",
-  "generated_local": "2026-12-14 04:06 Australia/Brisbane",
+  "generated_at": "2026-12-13T18:10:05Z",
+  "generated_local": "2026-12-14 04:10 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2084,
+  "spoken_wav_count": 2110,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 752,
-      "pending": 2267,
+      "ready": 778,
+      "pending": 2241,
       "keep_uk": 73,
-      "pct": 24.9,
+      "pct": 25.8,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 752,
-          "pending": 2267,
+          "ready": 778,
+          "pending": 2241,
           "keep_uk": 73,
-          "pct": 24.9,
+          "pct": 25.8,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Skif."
             },
             {
-              "sid": "51533",
-              "en_text": "I’ve been there. They're dead."
+              "sid": "52963",
+              "en_text": "Okay, if that's what you want."
             },
             {
-              "sid": "15523",
-              "en_text": "What kind of artifact? How could it help you?"
+              "sid": "50062",
+              "en_text": "I’m looking for Shterev. Have you found him?"
             },
             {
               "sid": "51566",
@@ -4311,7 +4311,7 @@
             },
             {
               "sid": "48134",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "They’re all dead. Shterev wasn't joking."
             },
@@ -4731,25 +4731,25 @@
             },
             {
               "sid": "48740",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here. Take them."
             },
             {
               "sid": "48743",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Where's Shterev?"
             },
             {
               "sid": "48745",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I haven't got much time. Where’s Shterev? Did you find him?"
             },
             {
               "sid": "48779",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Did you find Shterev?"
             },
@@ -4767,13 +4767,13 @@
             },
             {
               "sid": "48788",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So what happened here?"
             },
             {
               "sid": "48790",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Have you found Shterev?"
             },
@@ -6561,13 +6561,13 @@
             },
             {
               "sid": "52217",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your brain got fried. You were rambling."
             },
             {
               "sid": "52219",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I was hoping you could tell me."
             },
@@ -6945,7 +6945,7 @@
             },
             {
               "sid": "52938",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re from Alpha Team?"
             },
@@ -6957,67 +6957,67 @@
             },
             {
               "sid": "52943",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hey! Are you deaf or something?"
             },
             {
               "sid": "52944",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hey, soldier, I’m talking to you. I’m looking for Shterev. Where is he?"
             },
             {
               "sid": "52949",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t know, but I’m about to find out."
             },
             {
               "sid": "52950",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I should probably put you out of your misery."
             },
             {
               "sid": "52951",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You've got a few screws loose, don't you?"
             },
             {
               "sid": "52954",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Find who? What are you talking about?"
             },
             {
               "sid": "52955",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm looking for Shterev. Are you talking about him?"
             },
             {
               "sid": "52958",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Take this first. Then we'll see."
             },
             {
               "sid": "52960",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Are you okay now? Where's Shterev?"
             },
             {
               "sid": "52963",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay, if that's what you want."
             },
             {
               "sid": "52965",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No. I'm not going to shoot you."
             },
@@ -8475,7 +8475,7 @@
             },
             {
               "sid": "55983",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for a guide to Clear Sky. Can you help me?"
             },
@@ -8493,19 +8493,19 @@
             },
             {
               "sid": "55999",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yes. I understand."
             },
             {
               "sid": "56001",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No, not really."
             },
             {
               "sid": "56003",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need a guide, not a gig as a therapist. Get to the point."
             },
@@ -8547,7 +8547,7 @@
             },
             {
               "sid": "56187",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for a guide to Clear Sky."
             },

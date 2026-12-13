@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T17:14:08Z",
-  "generated_local": "2026-12-14 03:14 Australia/Brisbane",
+  "generated_at": "2026-12-13T17:17:23Z",
+  "generated_local": "2026-12-14 03:17 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1790,
+  "spoken_wav_count": 1821,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 460,
-      "pending": 2559,
+      "ready": 490,
+      "pending": 2529,
       "keep_uk": 73,
-      "pct": 15.2,
+      "pct": 16.2,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 460,
-          "pending": 2559,
+          "ready": 490,
+          "pending": 2529,
           "keep_uk": 73,
-          "pct": 15.2,
+          "pct": 16.2,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Skif."
             },
             {
-              "sid": "41295",
-              "en_text": "What else is that field like?"
+              "sid": "40623",
+              "en_text": "Just tell me what to do next."
             },
             {
-              "sid": "15523",
-              "en_text": "What kind of artifact? How could it help you?"
+              "sid": "45642",
+              "en_text": "I’m a man of my word. Here are your sensors."
             },
             {
               "sid": "51566",
@@ -273,7 +273,7 @@
             },
             {
               "sid": "20346",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I can deal with that."
             },
@@ -849,7 +849,7 @@
             },
             {
               "sid": "32920",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Is there any work for me?"
             },
@@ -861,25 +861,25 @@
             },
             {
               "sid": "32970",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sure. Not interested."
             },
             {
               "sid": "32972",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay, fine, I’ll do it."
             },
             {
               "sid": "32975",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll do it."
             },
             {
               "sid": "32977",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Are there any other options?"
             },
@@ -921,19 +921,19 @@
             },
             {
               "sid": "34982",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got any work for me?"
             },
             {
               "sid": "34994",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I could try looking for your shipment."
             },
             {
               "sid": "34996",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kind of shipment are we talking about?"
             },
@@ -945,7 +945,7 @@
             },
             {
               "sid": "35000",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t have time for this at the moment."
             },
@@ -1821,7 +1821,7 @@
             },
             {
               "sid": "40114",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remind me what we agreed on, okay?"
             },
@@ -1845,19 +1845,19 @@
             },
             {
               "sid": "40220",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "This is where you talked to me on the radio."
             },
             {
               "sid": "40222",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Gonzo was already dead when I arrived. Just like everyone else in the house."
             },
             {
               "sid": "40228",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right, I have to go."
             },
@@ -1953,7 +1953,7 @@
             },
             {
               "sid": "40498",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A bunch of dead bodies."
             },
@@ -2811,13 +2811,13 @@
             },
             {
               "sid": "44985",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What are you leading up to? Let’s get straight to the point."
             },
             {
               "sid": "44989",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hoshan’s gone, and I’m not going to run after him."
             },
@@ -3135,19 +3135,19 @@
             },
             {
               "sid": "45429",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "He doesn’t want to talk?"
             },
             {
               "sid": "45433",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll talk to him anyway. See what I can do."
             },
             {
               "sid": "45435",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How do I get into the Depot without being seen? I’ve got a couple of questions for Chornozem."
             },
@@ -3171,7 +3171,7 @@
             },
             {
               "sid": "45449",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let’s get down to brass tacks."
             },
@@ -3219,25 +3219,25 @@
             },
             {
               "sid": "45547",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re not getting out of here alive."
             },
             {
               "sid": "45550",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You aren't getting out of here alive."
             },
             {
               "sid": "45556",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright. Give me the goods and the coordinates for Shah’s stash."
             },
             {
               "sid": "45559",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sure, explain away."
             },
@@ -3555,13 +3555,13 @@
             },
             {
               "sid": "46173",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "If you want me to work with you — keep your tone down."
             },
             {
               "sid": "46175",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Whatever. I’ll just find a job somewhere else."
             },
@@ -3915,7 +3915,7 @@
             },
             {
               "sid": "47092",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t usually work for nothing."
             },
@@ -4377,7 +4377,7 @@
             },
             {
               "sid": "48205",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me how to sneak into the Depot without being seen — and we’re even."
             },
@@ -16107,7 +16107,7 @@
             },
             {
               "sid": "70289",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Worse if you keep wasting my time."
             },

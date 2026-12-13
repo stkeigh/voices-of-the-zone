@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T17:04:24Z",
-  "generated_local": "2026-12-14 03:04 Australia/Brisbane",
+  "generated_at": "2026-12-13T17:07:39Z",
+  "generated_local": "2026-12-14 03:07 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1700,
+  "spoken_wav_count": 1731,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 370,
-      "pending": 2649,
+      "ready": 401,
+      "pending": 2618,
       "keep_uk": 73,
-      "pct": 12.3,
+      "pct": 13.3,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 370,
-          "pending": 2649,
+          "ready": 401,
+          "pending": 2618,
           "keep_uk": 73,
-          "pct": 12.3,
+          "pct": 13.3,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Nope."
             },
             {
-              "sid": "67411",
-              "en_text": "I’ve already got a detector."
+              "sid": "38689",
+              "en_text": "What exactly does a guide do?"
             },
             {
-              "sid": "43941",
-              "en_text": "Does Uncle Lyonya work for you or something?"
+              "sid": "15523",
+              "en_text": "What kind of artifact? How could it help you?"
             },
             {
               "sid": "51566",
@@ -2085,7 +2085,7 @@
             },
             {
               "sid": "40814",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright. Here they are."
             },
@@ -3195,13 +3195,13 @@
             },
             {
               "sid": "45482",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Nestor. The Scanner. Ring a bell? The only right answer is an honest one."
             },
             {
               "sid": "45483",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Look familiar?"
             },
@@ -3267,37 +3267,37 @@
             },
             {
               "sid": "45596",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’ve got problems. That’s obvious. I can help you deal with them... in exchange for some information."
             },
             {
               "sid": "45598",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you have a choice? The bandits have got you by the balls, and I don’t think they’re going to let you go."
             },
             {
               "sid": "45600",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Where can I find Nestor?"
             },
             {
               "sid": "45603",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What happened to you? Don’t spare any details."
             },
             {
               "sid": "45607",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You sure know a lot about the Scanners for an ordinary tech. How?"
             },
             {
               "sid": "45611",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’ll have a look at your workshop."
             },
@@ -3309,19 +3309,19 @@
             },
             {
               "sid": "45644",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Any idea who they were working for?"
             },
             {
               "sid": "45648",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you think whoever sent those men after you has Nestor?"
             },
             {
               "sid": "45651",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’ll go have a look."
             },
@@ -3633,91 +3633,91 @@
             },
             {
               "sid": "46499",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here’s the cash. Hope the amount is good."
             },
             {
               "sid": "46503",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "About your competition..."
             },
             {
               "sid": "46506",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Roosevelt no longer is a problem. Here’s the proof."
             },
             {
               "sid": "46508",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I shot the Shah. Here’s the proof."
             },
             {
               "sid": "46510",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The Shah and Roosevelt won’t get in your way again. Here’s the proof."
             },
             {
               "sid": "46522",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That’s all for now."
             },
             {
               "sid": "46527",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "First me. Your people attacked me and took my scanner?"
             },
             {
               "sid": "46530",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "But I’ve got proof you ordered Nestor to be taken."
             },
             {
               "sid": "46537",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You know who went after your guys?"
             },
             {
               "sid": "46540",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I hope that’s enough."
             },
             {
               "sid": "46561",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That's cash for sure. Any other deals?"
             },
             {
               "sid": "46565",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let’s say I’ll go through with it."
             },
             {
               "sid": "46569",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me more about that Shah."
             },
             {
               "sid": "46572",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kind of guy is that Roosevelt?"
             },
             {
               "sid": "46575",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Or I take this myself."
             },
@@ -3819,13 +3819,13 @@
             },
             {
               "sid": "46987",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I figured this out already."
             },
             {
               "sid": "46989",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll think about your proposal."
             },
@@ -4023,7 +4023,7 @@
             },
             {
               "sid": "47538",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you suspect anybody in particular for the attack?"
             },
@@ -4515,7 +4515,7 @@
             },
             {
               "sid": "48327",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s that? ‘Project X’?"
             },

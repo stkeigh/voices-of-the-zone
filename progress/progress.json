@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T17:31:55Z",
-  "generated_local": "2026-12-14 03:31 Australia/Brisbane",
+  "generated_at": "2026-12-13T17:35:12Z",
+  "generated_local": "2026-12-14 03:35 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1936,
+  "spoken_wav_count": 1960,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 605,
-      "pending": 2414,
+      "ready": 628,
+      "pending": 2391,
       "keep_uk": 73,
-      "pct": 20.0,
+      "pct": 20.8,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 605,
-          "pending": 2414,
+          "ready": 628,
+          "pending": 2391,
           "keep_uk": 73,
-          "pct": 20.0,
+          "pct": 20.8,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Skif."
             },
             {
-              "sid": "63780",
-              "en_text": "That’s not what interests me."
+              "sid": "39123",
+              "en_text": "No need to shoot. I’m leaving."
             },
             {
-              "sid": "49458",
-              "en_text": "What’s going to happen to the Slag Heap now?"
+              "sid": "17091",
+              "en_text": "But it has to be me that goes there. Not you."
             },
             {
               "sid": "51566",
@@ -153,13 +153,13 @@
             },
             {
               "sid": "12317",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, take it. Hold on to it next time."
             },
             {
               "sid": "12319",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It's a good gun. It'd be a waste to give it to a dumbass who can't hold onto his gear."
             },
@@ -753,25 +753,25 @@
             },
             {
               "sid": "30834",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What made you leave Noontide?"
             },
             {
               "sid": "30838",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "There's plenty to do in the Zone. Why did you choose trading?"
             },
             {
               "sid": "30842",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about Wild Island."
             },
             {
               "sid": "30847",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I want to ask about something else."
             },
@@ -4893,7 +4893,7 @@
             },
             {
               "sid": "48923",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No way. I’m not helping you. Go deal with Huron on your own."
             },
@@ -7215,19 +7215,19 @@
             },
             {
               "sid": "53279",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here you go. And next time, think twice who you’re borrowing from."
             },
             {
               "sid": "53283",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm keeping it and putting it to good use. Say hi to Huron for me."
             },
             {
               "sid": "53285",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Take care. And next time, think twice who you're boring from."
             },
@@ -7533,13 +7533,13 @@
             },
             {
               "sid": "53726",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t have time for this. Go find it yourself."
             },
             {
               "sid": "53730",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found Eight-ball’s body. You left him there to die."
             },
@@ -8607,19 +8607,19 @@
             },
             {
               "sid": "56568",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kinds of mutants attacked you?"
             },
             {
               "sid": "56570",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay, fuck it, I’ll get you your precious gun."
             },
             {
               "sid": "56579",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It wasn’t just rodents there. Why didn’t you warn me about the Burer?"
             },
@@ -8661,13 +8661,13 @@
             },
             {
               "sid": "56715",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "We got off on the wrong foot. I’d like to make things right."
             },
             {
               "sid": "56717",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about Wild Island."
             },
@@ -10161,13 +10161,13 @@
             },
             {
               "sid": "59539",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here. I hope this helps."
             },
             {
               "sid": "59541",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need to think it over."
             },
@@ -11193,13 +11193,13 @@
             },
             {
               "sid": "62307",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "My life is definitely worth more."
             },
             {
               "sid": "62309",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No amends, then. You’re asking too much."
             },
@@ -11337,13 +11337,13 @@
             },
             {
               "sid": "63517",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about Icarus."
             },
             {
               "sid": "63521",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about the Rookie Village."
             },

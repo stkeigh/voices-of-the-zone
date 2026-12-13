@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T20:01:02Z",
-  "generated_local": "2026-12-14 06:01 Australia/Brisbane",
+  "generated_at": "2026-12-13T20:04:27Z",
+  "generated_local": "2026-12-14 06:04 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2614,
+  "spoken_wav_count": 2644,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1281,
-      "pending": 1738,
+      "ready": 1311,
+      "pending": 1708,
       "keep_uk": 73,
-      "pct": 42.4,
+      "pct": 43.4,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1281,
-          "pending": 1738,
+          "ready": 1311,
+          "pending": 1708,
           "keep_uk": 73,
-          "pct": 42.4,
+          "pct": 43.4,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "54555",
-              "en_text": "Easy now. I’m already leaving."
+              "sid": "53391",
+              "en_text": "He didn't pay me for the deal."
             },
             {
-              "sid": "47066",
-              "en_text": "You say you got the finest bread in the Zone?"
+              "sid": "39085",
+              "en_text": "Looks like you owe money to half of the Zone."
             },
             {
               "sid": "51566",
@@ -453,49 +453,49 @@
             },
             {
               "sid": "27329",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Money. The Zone pays well."
             },
             {
               "sid": "27332",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Oh, I’m not worried."
             },
             {
               "sid": "27333",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m doing okay."
             },
             {
               "sid": "27335",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Things are rough, but I manage."
             },
             {
               "sid": "27337",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Freedom. Here I can be myself."
             },
             {
               "sid": "27340",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not even if I put a bullet in your head?"
             },
             {
               "sid": "27343",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Even the anomalies?"
             },
             {
               "sid": "27345",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not even the mutants?"
             },
@@ -513,7 +513,7 @@
             },
             {
               "sid": "27352",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "But can she survive an anomaly?"
             },
@@ -525,7 +525,7 @@
             },
             {
               "sid": "27356",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How much do you want?"
             },
@@ -537,37 +537,37 @@
             },
             {
               "sid": "27360",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Mind if I take a closer look?"
             },
             {
               "sid": "27362",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t have that kind of money on me."
             },
             {
               "sid": "27364",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right, I’m in."
             },
             {
               "sid": "27366",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I want to take a closer look at the car."
             },
             {
               "sid": "27368",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "This thing belongs in a dump. It isn’t worth a single coupon."
             },
             {
               "sid": "27370",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not interested, thanks."
             },
@@ -4257,55 +4257,55 @@
             },
             {
               "sid": "48100",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What are you checking out around her?"
             },
             {
               "sid": "48101",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Isn’t it a bit scary to work under these conditions?"
             },
             {
               "sid": "48102",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I think you can find a bit of time for me."
             },
             {
               "sid": "48103",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let the luck be with your reports."
             },
             {
               "sid": "48116",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What went down here?"
             },
             {
               "sid": "48118",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Where are your guards?"
             },
             {
               "sid": "48120",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Is everything all right?"
             },
             {
               "sid": "48124",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m going to go look for your men first. When I find them, I’ll come back."
             },
             {
               "sid": "48125",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Stop pitching a fit. Your men are probably just doing some recon. When they’re done, they’ll come back."
             },
@@ -6633,13 +6633,13 @@
             },
             {
               "sid": "52317",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you know a merc named Moth? He was planning to off your men."
             },
             {
               "sid": "52324",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Don't want to warn my boys to keep away from him? To stick around?"
             },
@@ -8295,19 +8295,19 @@
             },
             {
               "sid": "55729",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hey, clear as day, well then. I'm off."
             },
             {
               "sid": "55733",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What's up here?"
             },
             {
               "sid": "55736",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I saw him, but he’s already dead."
             },

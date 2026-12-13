@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T18:55:07Z",
-  "generated_local": "2026-12-14 04:55 Australia/Brisbane",
+  "generated_at": "2026-12-13T18:58:31Z",
+  "generated_local": "2026-12-14 04:58 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2441,
+  "spoken_wav_count": 2466,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1108,
-      "pending": 1911,
+      "ready": 1133,
+      "pending": 1886,
       "keep_uk": 73,
-      "pct": 36.7,
+      "pct": 37.5,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1108,
-          "pending": 1911,
+          "ready": 1133,
+          "pending": 1886,
           "keep_uk": 73,
-          "pct": 36.7,
+          "pct": 37.5,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,8 +42,8 @@
               "en_text": "We?"
             },
             {
-              "sid": "53895",
-              "en_text": "All right. I’ll do what I can."
+              "sid": "55091",
+              "en_text": "And what do you want me to do?"
             },
             {
               "sid": "50617",
@@ -5523,7 +5523,7 @@
             },
             {
               "sid": "50283",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "When Kalina hired me to kill you."
             },
@@ -8115,31 +8115,31 @@
             },
             {
               "sid": "55380",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did you end up getting captured?"
             },
             {
               "sid": "55384",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What gang was holding you here?"
             },
             {
               "sid": "55388",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You're lucky I was passing by. How about a reward for my help?"
             },
             {
               "sid": "55560",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here, drink. You'll feel better soon."
             },
             {
               "sid": "55563",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry, but I've got nothing to give you."
             },
@@ -8313,13 +8313,13 @@
             },
             {
               "sid": "55763",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "In process."
             },
             {
               "sid": "55766",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I searched him. He didn't have it."
             },
@@ -9003,13 +9003,13 @@
             },
             {
               "sid": "57155",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Everything’s under control. No worries."
             },
             {
               "sid": "57159",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "This is Skif. Kalyna put a hit out on you and Beard. Time’s running out — her mercs are already on the way. I suggest you get ready to fight."
             },
@@ -9213,25 +9213,25 @@
             },
             {
               "sid": "57725",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Fine, I'll help you."
             },
             {
               "sid": "57728",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I've got enough problems of my own. Bye."
             },
             {
               "sid": "57732",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay, I'll help you."
             },
             {
               "sid": "57734",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I've got enough problems of my own. Not now."
             },
@@ -14115,37 +14115,37 @@
             },
             {
               "sid": "66575",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you have any special jobs for me? With the appropriate remuneration, of course."
             },
             {
               "sid": "66578",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm in. Where do I find this Wisp?"
             },
             {
               "sid": "66580",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So you're just going to off the guy? Have you tried talking some sense into him?"
             },
             {
               "sid": "66583",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got enough on my plate right now."
             },
             {
               "sid": "66586",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Is the job to eliminate Wisp still on the table?"
             },
             {
               "sid": "66593",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It seems you've got some competition. Wisp is dead — mutants got him. I looked through his PDA, and there’s a chat on it about a new trading post in the tunnel camp."
             },
@@ -14157,7 +14157,7 @@
             },
             {
               "sid": "66598",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got it. I’ll come back later. Intrigued."
             },
@@ -14175,7 +14175,7 @@
             },
             {
               "sid": "66604",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It doesn't matter, I have to go."
             },
@@ -14187,7 +14187,7 @@
             },
             {
               "sid": "66609",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sidorovich sends his regards. Your little joint is closed."
             },
@@ -15657,13 +15657,13 @@
             },
             {
               "sid": "68566",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Fine, I’ll help Sidorovich."
             },
             {
               "sid": "68568",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Just try it. I’ll bury you right here."
             },

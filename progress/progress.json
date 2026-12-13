@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T05:07:26Z",
-  "generated_local": "2026-12-13 15:07 Australia/Brisbane",
+  "generated_at": "2026-12-13T05:12:44Z",
+  "generated_local": "2026-12-13 15:12 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1430,
+  "spoken_wav_count": 1454,
   "groups": [
     {
       "id": "skif",
       "title": "Skif (player)",
       "priority": 1,
       "notes": "Protagonist. Highest visibility; finish first.",
-      "ready": 97,
-      "pending": 2922,
+      "ready": 121,
+      "pending": 2898,
       "keep_uk": 73,
-      "pct": 3.2,
+      "pct": 4.0,
       "status_class": "wip",
       "status_label": "In the Zone",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif",
           "total": 3092,
-          "ready": 97,
-          "pending": 2922,
+          "ready": 121,
+          "pending": 2898,
           "keep_uk": 73,
-          "pct": 3.2,
+          "pct": 4.0,
           "status_class": "wip",
           "status_label": "In the Zone",
           "samples": [
@@ -46,12 +46,12 @@
               "en_text": "Just tell me what to do next."
             },
             {
-              "sid": "45777",
-              "en_text": "Don’t you want to know what happened to Squint?"
+              "sid": "45489",
+              "en_text": "I thought you were leaving the Zone immediately."
             },
             {
-              "sid": "37158",
-              "en_text": "I was attacked while on a job. Got hit in the head. When I woke up, I was in almost nothing but my birthday suit."
+              "sid": "3761",
+              "en_text": "They were attacked from behind. Three men, swift and professional. No insignia, one’s got a weird mask on his face. Next thing I knew, I was knocked out."
             }
           ],
           "lines": [
@@ -111,7 +111,7 @@
             },
             {
               "sid": "3761",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "They were attacked from behind. Three men, swift and professional. No insignia, one’s got a weird mask on his face. Next thing I knew, I was knocked out."
             },
@@ -267,7 +267,7 @@
             },
             {
               "sid": "19600",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm Skif. Zotov sent me."
             },
@@ -1227,31 +1227,31 @@
             },
             {
               "sid": "37100",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for Solder. You know that name?"
             },
             {
               "sid": "37101",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need Solder. Do you know him?"
             },
             {
               "sid": "37102",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for Solder. Do you know him?"
             },
             {
               "sid": "37107",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Have you heard of Solder?"
             },
             {
               "sid": "37108",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Know anything about Solder?"
             },
@@ -1707,13 +1707,13 @@
             },
             {
               "sid": "39557",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So no one in the Zone has ever survived an Emission?"
             },
             {
               "sid": "39559",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve seen the Emission on my way towards the Zone. Looked more like an explosion to me."
             },
@@ -2223,13 +2223,13 @@
             },
             {
               "sid": "42935",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Thanks, I guess…"
             },
             {
               "sid": "42937",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Thanks for nothing, man."
             },
@@ -2253,31 +2253,31 @@
             },
             {
               "sid": "43069",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for someone. His name’s Solder."
             },
             {
               "sid": "43088",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Just looking around."
             },
             {
               "sid": "43094",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "There’s no need to climb anything. I’ve already got a lead."
             },
             {
               "sid": "43108",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay. I’ll help you with Squint."
             },
             {
               "sid": "43143",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No, go climb that tower yourself. I’ll find some other way to get to Solder."
             },
@@ -2331,13 +2331,13 @@
             },
             {
               "sid": "43903",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Squint can be found through other means besides the warehouse."
             },
             {
               "sid": "43906",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found Squint. He’s at the mill over by Deaf Meadow."
             },
@@ -2349,19 +2349,19 @@
             },
             {
               "sid": "43910",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I wanted to talk about Squint."
             },
             {
               "sid": "43913",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I got the sensors now it’s your turn. What did you learn about Solder?"
             },
             {
               "sid": "43914",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m still looking for him."
             },
@@ -2397,7 +2397,7 @@
             },
             {
               "sid": "43938",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why are you looking for the sensors? Isn’t finding the murderer more important?"
             },
@@ -3303,7 +3303,7 @@
             },
             {
               "sid": "45642",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m a man of my word. Here are your sensors."
             },
@@ -6201,7 +6201,7 @@
             },
             {
               "sid": "51663",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yeah."
             },

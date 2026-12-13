@@ -228,18 +228,23 @@ a:hover {
 .brand {
   font-family: var(--display);
   font-weight: 700;
-  font-size: clamp(2.8rem, 9vw, 5.4rem);
-  line-height: 0.92;
-  letter-spacing: 0.04em;
+  font-size: clamp(2.6rem, 8.5vw, 5.1rem);
+  line-height: 0.9;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   margin: 0 0 0.85rem;
   color: var(--fog);
-  text-shadow: 0 0 40px rgba(183, 200, 74, 0.15);
+  text-shadow:
+    0 0 48px rgba(183, 200, 74, 0.12),
+    0 2px 0 rgba(0, 0, 0, 0.55);
 }
 .brand em {
   font-style: normal;
   color: var(--acid);
   display: block;
+  letter-spacing: 0.08em;
+  margin-top: 0.08em;
+  text-shadow: 0 0 60px rgba(183, 200, 74, 0.28);
 }
 
 .lede {

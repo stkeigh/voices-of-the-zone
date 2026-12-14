@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:10:06Z",
-  "generated_local": "2026-12-15 03:10 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:13:43Z",
+  "generated_local": "2026-12-15 03:13 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2077,
+  "spoken_wav_count": 2102,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 745,
-      "pending": 2274,
+      "ready": 770,
+      "pending": 2249,
       "keep_uk": 73,
-      "pct": 24.7,
+      "pct": 25.5,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 745,
-          "pending": 2274,
+          "ready": 770,
+          "pending": 2249,
           "keep_uk": 73,
-          "pct": 24.7,
+          "pct": 25.5,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Skif."
             },
             {
-              "sid": "54555",
+              "sid": "54560",
               "en_text": "Easy now. I’m already leaving."
             },
             {
-              "sid": "17091",
-              "en_text": "But it has to be me that goes there. Not you."
+              "sid": "53439",
+              "en_text": "He asked to show you this. You recognize it?"
             },
             {
               "sid": "51566",
@@ -5020,7 +5020,7 @@
             },
             {
               "sid": "48134",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "They’re all dead. Shterev wasn't joking.",
               "uk_text": "Усі мертві. Штерєв не панькався."
@@ -5510,56 +5510,56 @@
             },
             {
               "sid": "48740",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here. Take them.",
               "uk_text": "На, випий."
             },
             {
               "sid": "48743",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Where's Shterev?",
               "uk_text": "Де Штерєв?"
             },
             {
               "sid": "48745",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I haven't got much time. Where’s Shterev? Did you find him?",
               "uk_text": "У мене обмаль часу. Доповідай. Де Штерєв? Ви знайшли його?"
             },
             {
               "sid": "48779",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Did you find Shterev?",
               "uk_text": "Штерєва знайшли?"
             },
             {
               "sid": "48781",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I heard gunshots. What happened?",
               "uk_text": "Я чув стрілянину. У чому справа?"
             },
             {
               "sid": "48783",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Shh-shh-shh. Calm down. Captain Senkevych sent me. I’m here to help.",
               "uk_text": "Ш-ш-ш. Заспокойся. Мене капітан Сенкевич прислав. Вам на допомогу."
             },
             {
               "sid": "48788",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So what happened here?",
               "uk_text": "Так що тут сталося?"
             },
             {
               "sid": "48790",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Have you found Shterev?",
               "uk_text": "Так, а Штерєва вдалося знайти?"
@@ -7645,14 +7645,14 @@
             },
             {
               "sid": "52217",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your brain got fried. You were rambling.",
               "uk_text": "Гадаю, тобі мізки поплавило. Городив маячню якусь."
             },
             {
               "sid": "52219",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I was hoping you could tell me.",
               "uk_text": "Я сподівався, що це ти мені розкажеш."
@@ -8093,7 +8093,7 @@
             },
             {
               "sid": "52938",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re from Alpha Team?",
               "uk_text": "Ти із загону «Альфа»?"
@@ -8107,77 +8107,77 @@
             },
             {
               "sid": "52943",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hey! Are you deaf or something?",
               "uk_text": "Агов, ти що, оглух?"
             },
             {
               "sid": "52944",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hey, soldier, I’m talking to you. I’m looking for Shterev. Where is he?",
               "uk_text": "Агов, боєць, я з тобою говорю. Мені потрібен Штерєв, де він?"
             },
             {
               "sid": "52949",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t know, but I’m about to find out.",
               "uk_text": "Не знаю. Але скоро дізнаюся."
             },
             {
               "sid": "52950",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I should probably put you out of your misery.",
               "uk_text": "Простіше тебе пристрелити, хоча б із жалю."
             },
             {
               "sid": "52951",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You've got a few screws loose, don't you?",
               "uk_text": "Дах у тебе зовсім потік."
             },
             {
               "sid": "52954",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Find who? What are you talking about?",
               "uk_text": "Кого не знайду? Про що ти говориш?"
             },
             {
               "sid": "52955",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm looking for Shterev. Are you talking about him?",
               "uk_text": "Я шукаю Штерєва. Ти про нього?"
             },
             {
               "sid": "52958",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Take this first. Then we'll see.",
               "uk_text": "Ти спершу випий оце, а там побачимо."
             },
             {
               "sid": "52960",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Are you okay now? Where's Shterev?",
               "uk_text": "До тями прийшов? Де Штерєв?"
             },
             {
               "sid": "52963",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay, if that's what you want.",
               "uk_text": "Якщо ти просиш — без проблем."
             },
             {
               "sid": "52965",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No. I'm not going to shoot you.",
               "uk_text": "Та не буду я в тебе стріляти."
@@ -9878,7 +9878,7 @@
             },
             {
               "sid": "55983",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for a guide to Clear Sky. Can you help me?",
               "uk_text": "Мені потрібен провідник на «Чисте небо». Допоможеш?"
@@ -9962,7 +9962,7 @@
             },
             {
               "sid": "56187",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for a guide to Clear Sky.",
               "uk_text": "Мені потрібен провідник на «Чисте небо»."

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:52:10Z",
-  "generated_local": "2026-12-15 03:52 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:55:28Z",
+  "generated_local": "2026-12-15 03:55 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2352,
+  "spoken_wav_count": 2377,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1019,
-      "pending": 2000,
+      "ready": 1044,
+      "pending": 1975,
       "keep_uk": 73,
-      "pct": 33.8,
+      "pct": 34.6,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1019,
-          "pending": 2000,
+          "ready": 1044,
+          "pending": 1975,
           "keep_uk": 73,
-          "pct": 33.8,
+          "pct": 34.6,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "86758",
-              "en_text": "Alright. What do I need to do?"
+              "sid": "86639",
+              "en_text": "Emitter or bullet to the head?"
             },
             {
-              "sid": "46012",
-              "en_text": "I want some coupons in exchange for your gun."
+              "sid": "44309",
+              "en_text": "Why did you kill Mastiff’s men in the tunnel?"
             },
             {
               "sid": "51566",
@@ -4376,14 +4376,14 @@
             },
             {
               "sid": "46745",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Don't you regret leaving Noontide? How do you like it here with Quiet?",
               "uk_text": "Не шкодуєш, що пішов з «Полудня»? Як тобі у Тихого?"
             },
             {
               "sid": "46748",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How are you doing after all of this? Got any headaches?",
               "uk_text": "Як ти після всього цього? Голова вже не болить?"
@@ -4397,7 +4397,7 @@
             },
             {
               "sid": "46759",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Can you tell me anything about Noontide?",
               "uk_text": "Розкажеш мені про «Полудень»?"
@@ -4411,7 +4411,7 @@
             },
             {
               "sid": "46764",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What does Noontide do?",
               "uk_text": "Чим займається «Полудень»?"
@@ -4705,7 +4705,7 @@
             },
             {
               "sid": "47648",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay, let’s assume I’m in. What kind of show is this?",
               "uk_text": "Добре, припустимо, я згоден. У чому суть вистави?"
@@ -4733,21 +4733,21 @@
             },
             {
               "sid": "47662",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What do I need to do?",
               "uk_text": "Що треба зробити?"
             },
             {
               "sid": "47666",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I changed my mind. I’m not getting involved in this.",
               "uk_text": "Я передумав. Не хочу в цьому брати участь."
             },
             {
               "sid": "47679",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Go to hell.",
               "uk_text": "Пішов ти."
@@ -4838,7 +4838,7 @@
             },
             {
               "sid": "47858",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I just said I want no part of this bullshit.",
               "uk_text": "Я ж сказав: ця хрінь не для мене."
@@ -4852,7 +4852,7 @@
             },
             {
               "sid": "47862",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s actually happening here?",
               "uk_text": "Що тут взагалі відбувається?"
@@ -4866,70 +4866,70 @@
             },
             {
               "sid": "47873",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Need any help with something?",
               "uk_text": "Потрібна допомога з чимось?"
             },
             {
               "sid": "47875",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I think. But I do it really quick.",
               "uk_text": "Думаю. Але недовго."
             },
             {
               "sid": "47876",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay. I’ll do my best.",
               "uk_text": "Добре, зроблю все можливе."
             },
             {
               "sid": "47880",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You mentioned the Sultan. Who’s that?",
               "uk_text": "Ти згадував Султана. Хто це?"
             },
             {
               "sid": "47883",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did Croaker manage to get away?",
               "uk_text": "Як Гундосу вдалося втекти?"
             },
             {
               "sid": "47888",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll think about it. Talk to you later.",
               "uk_text": "Я пізніше зайду."
             },
             {
               "sid": "47915",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hey Beard, about that job of yours…",
               "uk_text": "Борода, я стосовно завдання."
             },
             {
               "sid": "47926",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What did you need me to do again?",
               "uk_text": "Нагадай деталі завдання."
             },
             {
               "sid": "47928",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got all the information I needed. It will be done.",
               "uk_text": "Я з приводу завдання. Ще потрібна допомога?"
             },
             {
               "sid": "48046",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What the fuck?",
               "uk_text": "Бляха, якого біса?"
@@ -4943,7 +4943,7 @@
             },
             {
               "sid": "48074",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did you get caught?",
               "uk_text": "Як ви опинилися в полоні?"
@@ -6791,21 +6791,21 @@
             },
             {
               "sid": "51150",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got it. Consider it done.",
               "uk_text": "Я дізнався все, що хотів. Буде виконано."
             },
             {
               "sid": "51155",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm afraid not. But at least the Ringmaster won’t give you any more trouble.",
               "uk_text": "На жаль, так. Але Худрук більше не турбуватиме."
             },
             {
               "sid": "51159",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry.",
               "uk_text": "На жаль, так."
@@ -8849,7 +8849,7 @@
             },
             {
               "sid": "53835",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s the point of all this?",
               "uk_text": "Нащо ти все це влаштував?"

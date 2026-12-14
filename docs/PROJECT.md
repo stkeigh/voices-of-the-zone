@@ -32,18 +32,22 @@
 
 ## Current method (Spoken)
 
+Promoted 2026-12-15 from Experimental Skif probe (`en_delivery_bias_v1`) — full Skif re-run.
+
 | Knob | Value / rule |
 |------|----------------|
 | Engine | Chatterbox |
 | Timbre | Canonical dry **UA** profile per speaker (never EN lock) |
-| Cadence | Soft guide from vanilla **EN** active duration when `_en.wav` exists, with a word-count floor so short EN refs don't truncate endings |
-| English length | Not matched to UA (that leaked pauses). EN duration only as a soft budget |
+| Cadence | Trust vanilla **EN** active duration tightly (discard only &lt;0.25s refs) |
+| Exag / CFG | `EXAG≈0.46`, short-line `≈0.28`, `CFG≈0.37` |
+| Seed | `sid + 7777` (fresh bank vs prior Spoken) |
+| English length | Not matched to UA (that leaked pauses). EN duration as delivery guide |
 | Sentence pauses | After `.` ~0.7s; after `?` ~0.6s; after `!` ~0.55s. Avoid 2–4s (sounds hesitant). Pitch drop/rise is not controllable in Chatterbox — we use gap length only |
 | Edge protect | Lead/tail silence + softer trim so first/last consonants aren't clipped |
 | Internal gaps | Only crush holes longer than ~1.2s; keep ~0.55s breath when crushing |
 | Pronunciation | `SIRCAA` spoken as **SIRCA** (display text unchanged) |
 | Non-speech | Copy `uk_orig_wav` unchanged |
-| Verify | Whisper content-word check; retry on drops or far EN cadence |
+| Verify | Whisper content-word check; retry on drops or far EN cadence (tighter 0.70–1.45×) |
 | Quality bible | **[VOICE_GUIDE.md](VOICE_GUIDE.md)** — pass/fail, pauses, pronunciations, symptom→check. Pipeline constants must match. |
 
 ## Character plan

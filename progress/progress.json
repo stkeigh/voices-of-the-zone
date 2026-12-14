@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T19:03:24Z",
-  "generated_local": "2026-12-15 05:03 Australia/Brisbane",
+  "generated_at": "2026-12-14T19:06:18Z",
+  "generated_local": "2026-12-15 05:06 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2677,
+  "spoken_wav_count": 2702,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1344,
-      "pending": 1675,
+      "ready": 1369,
+      "pending": 1650,
       "keep_uk": 73,
-      "pct": 44.5,
+      "pct": 45.3,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1344,
-          "pending": 1675,
+          "ready": 1369,
+          "pending": 1650,
           "keep_uk": 73,
-          "pct": 44.5,
+          "pct": 45.3,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "54010",
-              "en_text": "Here’s your shipment, take it."
+              "sid": "53809",
+              "en_text": "I’ll find them on my own then."
             },
             {
-              "sid": "44309",
-              "en_text": "Why did you kill Mastiff’s men in the tunnel?"
+              "sid": "47066",
+              "en_text": "You say you got the finest bread in the Zone?"
             },
             {
               "sid": "51566",
@@ -2976,21 +2976,21 @@
             },
             {
               "sid": "44457",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What are you doing?",
               "uk_text": "Ти чого тут?"
             },
             {
               "sid": "44464",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Agreed. Anomalies are fascinating.",
               "uk_text": "Згоден. Аномалії зачаровують."
             },
             {
               "sid": "44468",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Better admire it from afar. It's safer that way.",
               "uk_text": "Краще милуйся здалеку. Цілішим будеш."
@@ -3018,7 +3018,7 @@
             },
             {
               "sid": "44508",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I haven’t really thought about it. I'm kind of busy.",
               "uk_text": "Якось я не задумувався. Не до цього було."
@@ -9521,14 +9521,14 @@
             },
             {
               "sid": "55611",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Where’s your squad? Did they leave you behind?",
               "uk_text": "Де твій загін? Тебе кинули?"
             },
             {
               "sid": "55615",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got plenty of bullets.",
               "uk_text": "Зате я не проти."
@@ -10074,21 +10074,21 @@
             },
             {
               "sid": "56646",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why didn’t they kill you?",
               "uk_text": "А чому тебе не вбили?"
             },
             {
               "sid": "56650",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Next time, you better run like hell. I have to go.",
               "uk_text": "Наступного разу звалюй одразу. Мені час йти."
             },
             {
               "sid": "56652",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The Monolithians are back. They’re all over the Zone now.",
               "uk_text": "Монолітівці повернулися. Вони усюди."
@@ -10578,35 +10578,35 @@
             },
             {
               "sid": "57413",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why did you come here? This place is a deathtrap.",
               "uk_text": "Нащо ти сюди поліз? Видно ж, місце гибле."
             },
             {
               "sid": "57430",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What, are you feeling sorry for this monster?",
               "uk_text": "Кого тобі шкода, мутанта?"
             },
             {
               "sid": "57433",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re alive — that’s good enough for me. Take care.",
               "uk_text": "Ти живий і добре. Бувай."
             },
             {
               "sid": "57443",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found a suitcase. Seems like it was meant for you. There are some bones inside.",
               "uk_text": "Знайшов цю валізку. Схоже, це призначалося тобі. Там всередині кістки."
             },
             {
               "sid": "57445",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "In a way. Blizzard is dead. He had the suitcase with him.",
               "uk_text": "Ну... Можна й так сказати. Мороз загинув. Валізка була при ньому."
@@ -11390,35 +11390,35 @@
             },
             {
               "sid": "58683",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What do they smell?",
               "uk_text": "А що вони тут можуть відчути?"
             },
             {
               "sid": "58691",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What brought you here?",
               "uk_text": "Що ти забув тут?"
             },
             {
               "sid": "58694",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you know whose grave this is?",
               "uk_text": "Чия це могила, знаєш?"
             },
             {
               "sid": "58698",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why did you bury him?",
               "uk_text": "А чому ти його ховав?"
             },
             {
               "sid": "58702",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did he die?",
               "uk_text": "Як він загинув?"
@@ -13658,21 +13658,21 @@
             },
             {
               "sid": "63988",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay. Where’s he looking?",
               "uk_text": "Ну, добре. А куди він дівся?"
             },
             {
               "sid": "63990",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kind of mutant was it?",
               "uk_text": "А що за мутант?"
             },
             {
               "sid": "63992",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I've got no time for this.",
               "uk_text": "Нема коли цим займатися."
@@ -15723,14 +15723,14 @@
             },
             {
               "sid": "65709",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kind of data were you gathering?",
               "uk_text": "Що за дані ти збирав тут?"
             },
             {
               "sid": "65712",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay. Doesn’t sound too hard. You wait here, I’ll bring you your flash drive.",
               "uk_text": "Добре, чекай мене з флешкою. Думаю, проблем не буде."
@@ -17403,7 +17403,7 @@
             },
             {
               "sid": "67404",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Another time, okay? I don’t think your flash drive is going anywhere.",
               "uk_text": "Зараз не до цього. Дані нікуди не втечуть."

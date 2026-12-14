@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T14:46:07Z",
-  "generated_local": "2026-12-15 00:46 Australia/Brisbane",
+  "generated_at": "2026-12-14T14:48:35Z",
+  "generated_local": "2026-12-15 00:48 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1383,
+  "spoken_wav_count": 1402,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 56,
-      "pending": 2963,
+      "ready": 75,
+      "pending": 2944,
       "keep_uk": 73,
-      "pct": 1.9,
+      "pct": 2.5,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 56,
-          "pending": 2963,
+          "ready": 75,
+          "pending": 2944,
           "keep_uk": 73,
-          "pct": 1.9,
+          "pct": 2.5,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Nope."
             },
             {
-              "sid": "37161",
-              "en_text": "It’s none of your business."
+              "sid": "38689",
+              "en_text": "What exactly does a guide do?"
             },
             {
-              "sid": "65659",
-              "en_text": "Time to plant the Scanner and get out of here."
+              "sid": "45489",
+              "en_text": "I thought you were leaving the Zone immediately."
             },
             {
               "sid": "37158",
@@ -183,42 +183,42 @@
             },
             {
               "sid": "12687",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Take care. And get out of here.",
               "uk_text": "Тримай. І вали звідси."
             },
             {
               "sid": "12689",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m keeping it. Try sending them to the cave when the Ward gets you too.",
               "uk_text": "Артефакт я собі залишу. Можеш «Варту», як вони тебе знайдуть, теж у печеру відправити."
             },
             {
               "sid": "12707",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, I’ll get you the artifact.",
               "uk_text": "Гаразд, я дістану артефакт."
             },
             {
               "sid": "12709",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why do you ask?",
               "uk_text": "А ти як гадаєш? Звичайно, є."
             },
             {
               "sid": "12711",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No. Do I need one?",
               "uk_text": "Немає. А треба?"
             },
             {
               "sid": "13032",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re not a stalker. You’re a murderer and a looter.",
               "uk_text": "Ти — не сталкер, ти вбивця і мародер."
@@ -253,14 +253,14 @@
             },
             {
               "sid": "17084",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you have any ideas on how to escape the Lesser Zone?",
               "uk_text": "Є ідеї, як з Малої звалити?"
             },
             {
               "sid": "17086",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Be calm. I’ve put down my gun. It’s yours.",
               "uk_text": "Спокійно. Я ствола прибрав, бачиш. Свої."
@@ -1331,7 +1331,7 @@
             },
             {
               "sid": "36487",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you know anything about Squint?",
               "uk_text": "Про Косого що-небудь знаєш?"
@@ -1380,7 +1380,7 @@
             },
             {
               "sid": "36737",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What the fuck didn't warn me about that scary stuff in the cave?",
               "uk_text": "Якого хріна не попередив, що в печері така мудота водиться?"
@@ -1562,14 +1562,14 @@
             },
             {
               "sid": "38575",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The antenna is on fire.",
               "uk_text": "Антена горить."
             },
             {
               "sid": "38585",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Don’t raise your gun. I can do the same.",
               "uk_text": "Стволом не розмахуй. Я теж так вмію."
@@ -1618,14 +1618,14 @@
             },
             {
               "sid": "38631",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m done running around. I’d rather just shoot you.",
               "uk_text": "Дістав ти мене. Бігай, шукай. Простіше застрелити."
             },
             {
               "sid": "38632",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And why can’t you escape on your own?",
               "uk_text": "А сам чому не звалиш?"
@@ -2773,7 +2773,7 @@
             },
             {
               "sid": "43922",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Was it you who attacked them near the Old Bridge at night? Why?",
               "uk_text": "Це ви вночі напали біля Старого мосту? Навіщо?"
@@ -3704,14 +3704,14 @@
             },
             {
               "sid": "45467",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why do you hate the Ward so much? To kill unarmed people?",
               "uk_text": "Чому ти так «Варту» ненавидиш? Настільки, щоб добивати беззбройних?"
             },
             {
               "sid": "45471",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What?",
               "uk_text": "І що?"
@@ -3732,14 +3732,14 @@
             },
             {
               "sid": "45489",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I thought you were leaving the Zone immediately.",
               "uk_text": "Я думав, ти одразу двигнеш із Зони."
             },
             {
               "sid": "45493",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, I’ll leave you to it.",
               "uk_text": "Гаразд, не заважатиму."

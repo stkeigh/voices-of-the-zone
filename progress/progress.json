@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:07:00Z",
-  "generated_local": "2026-12-15 03:07 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:10:06Z",
+  "generated_local": "2026-12-15 03:10 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2052,
+  "spoken_wav_count": 2077,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 720,
-      "pending": 2299,
+      "ready": 745,
+      "pending": 2274,
       "keep_uk": 73,
-      "pct": 23.8,
+      "pct": 24.7,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 720,
-          "pending": 2299,
+          "ready": 745,
+          "pending": 2274,
           "keep_uk": 73,
-          "pct": 23.8,
+          "pct": 24.7,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Skif."
             },
             {
-              "sid": "51533",
-              "en_text": "I’ve been there. They're dead."
+              "sid": "54555",
+              "en_text": "Easy now. I’m already leaving."
             },
             {
-              "sid": "39085",
-              "en_text": "Looks like you owe money to half of the Zone."
+              "sid": "17091",
+              "en_text": "But it has to be me that goes there. Not you."
             },
             {
               "sid": "51566",
@@ -134,7 +134,7 @@
             },
             {
               "sid": "6050",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need some SIRCAA pills. Captain’s orders.",
               "uk_text": "Мені потрібні НДІшні пігулки. Наказ капітана."
@@ -5657,21 +5657,21 @@
             },
             {
               "sid": "48866",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Lieutenant, wake up! I’ve got something that’ll help you come to your senses.",
               "uk_text": "Лейтенанте, отямся! У мене є дещо, що допоможе тобі прийти до тями."
             },
             {
               "sid": "48869",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What are you talking about? Who is ‘he’?",
               "uk_text": "Про кого ти? Хто цей «він»?"
             },
             {
               "sid": "48873",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why did you turn against your own? What did they offer you?",
               "uk_text": "Навіщо ти пішов проти своїх? Що тобі запропонували?"
@@ -8184,7 +8184,7 @@
             },
             {
               "sid": "52971",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m not letting you out of here alive.",
               "uk_text": "Я не дам тобі піти живим."
@@ -9094,77 +9094,77 @@
             },
             {
               "sid": "54302",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You said you could help me.",
               "uk_text": "Ти казав, що можеш допомогти."
             },
             {
               "sid": "54313",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So where do I find these sensors?",
               "uk_text": "І де взяти ці сенсори?"
             },
             {
               "sid": "54320",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How do you know who I’m looking for?",
               "uk_text": "Звідки ти знаєш, кого я шукаю?"
             },
             {
               "sid": "54323",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "\"People you just can’t say no to\"? Who are they?",
               "uk_text": "«Люди, яким не відмовляють»? Це хто?"
             },
             {
               "sid": "54325",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That sounds threatening.",
               "uk_text": "Звучить загрозливо."
             },
             {
               "sid": "54328",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I think you had different people with you the last time we met.",
               "uk_text": "Здається, з тобою були інші люди, коли ми бачилися востаннє."
             },
             {
               "sid": "54330",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And you agree with that?",
               "uk_text": "І ти з цим згоден?"
             },
             {
               "sid": "54355",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Thanks. I’ll go.",
               "uk_text": "Дякую. Я піду."
             },
             {
               "sid": "54359",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And what’s in it for you?",
               "uk_text": "А яка вам із цього користь?"
             },
             {
               "sid": "54373",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What about you? What are you going to do?",
               "uk_text": "А ви що збираєтеся робити?"
             },
             {
               "sid": "54376",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You were right. I found some sensors on the Warden’s body.",
               "uk_text": "На тілі вартівця дійсно були сенсори."
@@ -9178,56 +9178,56 @@
             },
             {
               "sid": "54455",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got a permit from Colonel Korshunov.",
               "uk_text": "У мене є дозвіл від полковника Коршунова."
             },
             {
               "sid": "54458",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Easy now. Why are you so nervous?",
               "uk_text": "Спокійно. Чого ти такий напружений?"
             },
             {
               "sid": "54460",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for someone. And he's in there.",
               "uk_text": "Я декого шукаю. І ця людина зараз у вас."
             },
             {
               "sid": "54463",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got a permit from Colonel Korshunov.",
               "uk_text": "У мене є дозвіл від полковника Коршунова."
             },
             {
               "sid": "54466",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Easy now. Why are you so nervous?",
               "uk_text": "Спокійно. Ти чого такий напружений?"
             },
             {
               "sid": "54553",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for someone, and he's in there.",
               "uk_text": "Я декого шукаю. І ця людина зараз у вас."
             },
             {
               "sid": "54555",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Easy now. I’m already leaving.",
               "uk_text": "Спокійно. Я вже йду."
             },
             {
               "sid": "54560",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Easy now. I’m already leaving.",
               "uk_text": "Спокійно. Я вже йду."
@@ -9367,7 +9367,7 @@
             },
             {
               "sid": "55226",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Lieutenant, wake up. You must have been under psi-influence.",
               "uk_text": "Лейтенанте, прийди до тями. Схоже, ти під псі-впливом."

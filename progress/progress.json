@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T19:09:25Z",
-  "generated_local": "2026-12-15 05:09 Australia/Brisbane",
+  "generated_at": "2026-12-14T19:12:28Z",
+  "generated_local": "2026-12-15 05:12 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2727,
+  "spoken_wav_count": 2742,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1394,
-      "pending": 1625,
+      "ready": 1409,
+      "pending": 1610,
       "keep_uk": 73,
-      "pct": 46.2,
+      "pct": 46.7,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1394,
-          "pending": 1625,
+          "ready": 1409,
+          "pending": 1610,
           "keep_uk": 73,
-          "pct": 46.2,
+          "pct": 46.7,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "54010",
-              "en_text": "Here’s your shipment, take it."
+              "sid": "54560",
+              "en_text": "Easy now. I’m already leaving."
             },
             {
-              "sid": "57430",
-              "en_text": "What, are you feeling sorry for this monster?"
+              "sid": "67438",
+              "en_text": "No one sent me. Guess today’s your lucky day."
             },
             {
               "sid": "51566",
@@ -8058,14 +8058,14 @@
             },
             {
               "sid": "52918",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Legend? Or Snag, as the case may be? We had a deal, but your stash was a joke.",
               "uk_text": "Легенда? Чи, точніше, Коряга, як тебе там? У нас же ж угода була. А схрон твій фуфлом виявився."
             },
             {
               "sid": "52919",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, I did mess up. I’m off now.",
               "uk_text": "Та певно, що помилився. Вже йду."
@@ -10767,56 +10767,56 @@
             },
             {
               "sid": "57783",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Atten-hut!",
               "uk_text": "Рівняйсь! Струнко!"
             },
             {
               "sid": "57785",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Get to that tree!",
               "uk_text": "Пробіжи он до того дерева!"
             },
             {
               "sid": "57787",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Five squats! Let’s go!",
               "uk_text": "П'ять присідань! Вперед!"
             },
             {
               "sid": "57793",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Lytvyn is a seasoned stalker. He can show you the ropes... if you stop fucking around.",
               "uk_text": "Литвин — прошарений сталкер, він тебе навчити зможе. Якщо перестанеш хернею страждати."
             },
             {
               "sid": "57797",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Take care of yourselves, I’m going.",
               "uk_text": "Розбирайтеся самі, я погнав."
             },
             {
               "sid": "57802",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let him show you around the Zone or teach you about artifact hunting.",
               "uk_text": "Нехай краще тобі Зону покаже, а на решту навчить артефакти добувати."
             },
             {
               "sid": "57808",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Don’t piss off Lytvyn. If you want to leave in one piece, cool it. Or better yet, just let him go.",
               "uk_text": "Не зли Литвина, сталкере. Якщо хочеш піти цілим — збав градус, а краще взагалі відпусти."
             },
             {
               "sid": "57816",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do what you want, I’ve got to go.",
               "uk_text": "Та роби що хочеш. Мені час."
@@ -11173,14 +11173,14 @@
             },
             {
               "sid": "58297",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Something’s off. You say he cleaned you out, but here you are, playing guitar for him.",
               "uk_text": "Якось не сходиться. Кажеш, що він обібрав тебе, а сам йому на гітарі граєш?"
             },
             {
               "sid": "58301",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right, I’ll leave you to it. Have fun.",
               "uk_text": "Ну гаразд, не заважатиму, розважайся!"
@@ -19069,14 +19069,14 @@
             },
             {
               "sid": "73414",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Are you now doing hunting tours too?",
               "uk_text": "На полювання тепер теж людей водиш?"
             },
             {
               "sid": "73417",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why did you start buying pieces of mutants?",
               "uk_text": "Чому ви почали купувати частини мутантів?"
@@ -19097,7 +19097,7 @@
             },
             {
               "sid": "73427",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What does Malachite do with the mutant pieces?",
               "uk_text": "Що в «Малахіті» роблять зі шматками мутантів?"

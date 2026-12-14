@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:32:28Z",
-  "generated_local": "2026-12-15 03:32 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:34:40Z",
+  "generated_local": "2026-12-15 03:34 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2227,
+  "spoken_wav_count": 2243,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 894,
-      "pending": 2125,
+      "ready": 910,
+      "pending": 2109,
       "keep_uk": 73,
-      "pct": 29.6,
+      "pct": 30.1,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 894,
-          "pending": 2125,
+          "ready": 910,
+          "pending": 2109,
           "keep_uk": 73,
-          "pct": 29.6,
+          "pct": 30.1,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,8 +42,8 @@
               "en_text": "We?"
             },
             {
-              "sid": "54560",
-              "en_text": "Easy now. I’m already leaving."
+              "sid": "55091",
+              "en_text": "And what do you want me to do?"
             },
             {
               "sid": "44309",
@@ -6231,14 +6231,14 @@
             },
             {
               "sid": "49959",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "For everyone… how come?",
               "uk_text": "Навіть для всіх. Чому?"
             },
             {
               "sid": "49961",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What happened there?",
               "uk_text": "Там щось сталося?"
@@ -8856,7 +8856,7 @@
             },
             {
               "sid": "53846",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I wanted to talk to you about that zombie on the roof.",
               "uk_text": "Хотів поговорити про зомбованого на даху."
@@ -9255,42 +9255,42 @@
             },
             {
               "sid": "55083",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You seem a bit jumpy. Need some help?",
               "uk_text": "Ти якийсь нервовий. Допомога потрібна?"
             },
             {
               "sid": "55084",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remind me, what exactly did you need my help with?",
               "uk_text": "Нагадай, з чим була потрібна допомога?"
             },
             {
               "sid": "55086",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I got my own stuff to deal with.",
               "uk_text": "У мене своїх справ купа."
             },
             {
               "sid": "55088",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What about your own people? Why don’t you ask them?",
               "uk_text": "А свої? Чому їх не попросиш?"
             },
             {
               "sid": "55091",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And what do you want me to do?",
               "uk_text": "І що пропонуєш зробити?"
             },
             {
               "sid": "55094",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did your patients manage to escape?",
               "uk_text": "Як твої пацієнти змогли втекти?"
@@ -9304,35 +9304,35 @@
             },
             {
               "sid": "55100",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Any idea where I should look for your runaways?",
               "uk_text": "Де шукати втікачів, є думки?"
             },
             {
               "sid": "55106",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re right on time. You can send your guys home. Here are the coordinates.",
               "uk_text": "Ти вчасно. Можеш забирати своїх хлопців. Зараз скину координати."
             },
             {
               "sid": "55108",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your guys were completely out of their minds. Not all of them made it. Here are the coordinates.",
               "uk_text": "Твої хлопці були зовсім без клепок. Вижили не всі. Зараз скину координати."
             },
             {
               "sid": "55111",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got bad news: none of them made it.",
               "uk_text": "Погані новини. Усі загинули."
             },
             {
               "sid": "55114",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You promised to reward me.",
               "uk_text": "Ти обіцяв віддячити."
@@ -9976,14 +9976,14 @@
             },
             {
               "sid": "56194",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What did you need my help with again?",
               "uk_text": "З чим тобі потрібна допомога? Нагадай."
             },
             {
               "sid": "56202",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got it.",
               "uk_text": "Зрозумів."

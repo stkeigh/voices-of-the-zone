@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:16:58Z",
-  "generated_local": "2026-12-15 04:16 Australia/Brisbane",
+  "generated_at": "2026-12-14T18:18:10Z",
+  "generated_local": "2026-12-15 04:18 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2502,
+  "spoken_wav_count": 2509,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1169,
-      "pending": 1850,
+      "ready": 1176,
+      "pending": 1843,
       "keep_uk": 73,
-      "pct": 38.7,
+      "pct": 39.0,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1169,
-          "pending": 1850,
+          "ready": 1176,
+          "pending": 1843,
           "keep_uk": 73,
-          "pct": 38.7,
+          "pct": 39.0,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "37101",
-              "en_text": "I need Solder. Do you know him?"
+              "sid": "12687",
+              "en_text": "Take care. And get out of here."
             },
             {
-              "sid": "39085",
-              "en_text": "Looks like you owe money to half of the Zone."
+              "sid": "35162",
+              "en_text": "Alright, I’ll do it. But no vodka as payment."
             },
             {
               "sid": "51566",
@@ -19202,7 +19202,7 @@
             },
             {
               "sid": "80743",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It wasn't the most reliable plan, but it wasn't the stupidest one, either. He pulled it off with my help.",
               "uk_text": "План не те щоб надійний, але не найтупіший. Я допоміг, все вийшло."
@@ -19279,21 +19279,21 @@
             },
             {
               "sid": "80788",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got some kind of special order for me?",
               "uk_text": "Чи є якесь особливе замовлення для мене?"
             },
             {
               "sid": "80805",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Maybe another time.",
               "uk_text": "Може, іншим разом."
             },
             {
               "sid": "80807",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No. I won't be able to do it.",
               "uk_text": "Ні. Цю роботу виконати не зможу."
@@ -19321,21 +19321,21 @@
             },
             {
               "sid": "80815",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I got everything.",
               "uk_text": "Приніс усе, що треба."
             },
             {
               "sid": "80817",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Mission accomplished.",
               "uk_text": "Завдання виконав."
             },
             {
               "sid": "80819",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here are all the mutant parts.",
               "uk_text": "Ось усі частини мутантів."

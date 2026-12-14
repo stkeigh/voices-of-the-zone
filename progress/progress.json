@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:29:50Z",
-  "generated_local": "2026-12-15 03:29 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:32:28Z",
+  "generated_local": "2026-12-15 03:32 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2205,
+  "spoken_wav_count": 2227,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 872,
-      "pending": 2147,
+      "ready": 894,
+      "pending": 2125,
       "keep_uk": 73,
-      "pct": 28.9,
+      "pct": 29.6,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 872,
-          "pending": 2147,
+          "ready": 894,
+          "pending": 2125,
           "keep_uk": 73,
-          "pct": 28.9,
+          "pct": 29.6,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "53370",
-              "en_text": "Where are you thinking to run?"
+              "sid": "54560",
+              "en_text": "Easy now. I’m already leaving."
             },
             {
-              "sid": "17091",
-              "en_text": "But it has to be me that goes there. Not you."
+              "sid": "44309",
+              "en_text": "Why did you kill Mastiff’s men in the tunnel?"
             },
             {
               "sid": "51566",
@@ -5769,35 +5769,35 @@
             },
             {
               "sid": "49083",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I brought some cargo. I believe it's yours.",
               "uk_text": "Я приніс вантаж. Це наче ваше."
             },
             {
               "sid": "49085",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It looks like you've got a problem. Maybe I can help.",
               "uk_text": "У вас проблеми, здається. Я можу допомогти?"
             },
             {
               "sid": "49090",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm working for the Ward. Here's my pass.",
               "uk_text": "Я з «Вартою». Це моя перепустка."
             },
             {
               "sid": "49092",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why don't you allow loners on the island?",
               "uk_text": "Чому ви не пускаєте вільних?"
             },
             {
               "sid": "49095",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What is this place, anyway?",
               "uk_text": "Що це взагалі за місце?"
@@ -5811,21 +5811,21 @@
             },
             {
               "sid": "49109",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I just stumbled across it. I came to the island looking for Strider.",
               "uk_text": "Вантаж трапився принагідно. Я прийшов на острів, тому що мені потрібен Бродяга."
             },
             {
               "sid": "49113",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s so important about the cargo I brought?",
               "uk_text": "Що там такого важливого я вам приніс?"
             },
             {
               "sid": "49116",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I have some business on Wild Island. Your cargo just happened to turn up at the right time.",
               "uk_text": "Я на Дикому острові з іншого питання. Ваш вантаж трапився принагідно."
@@ -6189,7 +6189,7 @@
             },
             {
               "sid": "49657",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’ll get going.",
               "uk_text": "Тоді я піду."
@@ -6245,7 +6245,7 @@
             },
             {
               "sid": "49963",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need to get on the roof. I want to help.",
               "uk_text": "Мені треба на дах. Хочу допомогти."
@@ -7393,70 +7393,70 @@
             },
             {
               "sid": "51843",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What were you and Khors arguing about? Need a hand?",
               "uk_text": "Про що ви так із Хорсом сперечалися? Треба допомога?"
             },
             {
               "sid": "51847",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The Noontiders don’t seem too upset about the zombie.",
               "uk_text": "Здається, зомбі «Полудню» не заважає."
             },
             {
               "sid": "51849",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "One zombie and a switch? And Noontide still hasn’t dealt with it?",
               "uk_text": "Один зомбі та рубильник? І «Полудень» із ним усе ще не розібрався?"
             },
             {
               "sid": "51851",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll see what I can do about it.",
               "uk_text": "Подивлюся, що там можна зробити."
             },
             {
               "sid": "51854",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’d rather not get involved right now.",
               "uk_text": "Поки що за це братися не хочу."
             },
             {
               "sid": "51858",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The job is done.",
               "uk_text": "Справу зроблено."
             },
             {
               "sid": "51861",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I turned off the antenna, but I left Kvashka alone.",
               "uk_text": "Антену вимкнув, але Квашку я не чіпав."
             },
             {
               "sid": "51870",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I turned off the antenna. You can take Kvashka’s body down.",
               "uk_text": "Антену я вимкнув. Тіло Квашки можна забирати."
             },
             {
               "sid": "51875",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Have you dealt with the psi-antenna and the zombie on the roof yet?",
               "uk_text": "З псі-антеною та зомбованим на даху вже вирішили питання?"
             },
             {
               "sid": "51889",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "About the job you asked me to do…",
               "uk_text": "Я щодо справи, яку ви мені доручили."
@@ -8926,14 +8926,14 @@
             },
             {
               "sid": "53895",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’ll do what I can.",
               "uk_text": "Зроблю, що зможу."
             },
             {
               "sid": "53992",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Mute sent me. He said he’s not coming back. The rest of the group got ambushed.",
               "uk_text": "Мене відправив Німий. Сказав, що не повернеться. Решта групи потрапила в засідку."

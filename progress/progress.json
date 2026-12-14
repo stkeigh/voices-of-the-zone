@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:28:59Z",
-  "generated_local": "2026-12-15 03:28 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:29:50Z",
+  "generated_local": "2026-12-15 03:29 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2202,
+  "spoken_wav_count": 2205,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 869,
-      "pending": 2150,
+      "ready": 872,
+      "pending": 2147,
       "keep_uk": 73,
-      "pct": 28.8,
+      "pct": 28.9,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 869,
-          "pending": 2150,
+          "ready": 872,
+          "pending": 2147,
           "keep_uk": 73,
-          "pct": 28.8,
+          "pct": 28.9,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -46,8 +46,8 @@
               "en_text": "Where are you thinking to run?"
             },
             {
-              "sid": "15523",
-              "en_text": "What kind of artifact? How could it help you?"
+              "sid": "17091",
+              "en_text": "But it has to be me that goes there. Not you."
             },
             {
               "sid": "51566",
@@ -5804,7 +5804,7 @@
             },
             {
               "sid": "49105",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got a package for you.",
               "uk_text": "У мене для вас посилка."
@@ -8940,7 +8940,7 @@
             },
             {
               "sid": "53994",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The group you sent after the cargo got ambushed. I had to get to the island, so I volunteered to help.",
               "uk_text": "Група, яку відправили за вантажем, потрапила у засідку. Мені потрібно було потрапити на острів — я зголосився допомогти."
@@ -13385,7 +13385,7 @@
             },
             {
               "sid": "63683",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "None of what you’re offering is interesting to me.",
               "uk_text": "Все, що ти пропонуєш, мені не цікаво."

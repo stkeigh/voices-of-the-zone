@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:44:23Z",
-  "generated_local": "2026-12-15 03:44 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:46:18Z",
+  "generated_local": "2026-12-15 03:46 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2313,
+  "spoken_wav_count": 2327,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 980,
-      "pending": 2039,
+      "ready": 994,
+      "pending": 2025,
       "keep_uk": 73,
-      "pct": 32.5,
+      "pct": 32.9,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 980,
-          "pending": 2039,
+          "ready": 994,
+          "pending": 2025,
           "keep_uk": 73,
-          "pct": 32.5,
+          "pct": 32.9,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "55091",
-              "en_text": "And what do you want me to do?"
+              "sid": "67414",
+              "en_text": "Got anything more interesting?"
             },
             {
-              "sid": "35162",
-              "en_text": "Alright, I’ll do it. But no vodka as payment."
+              "sid": "45611",
+              "en_text": "All right. I’ll have a look at your workshop."
             },
             {
               "sid": "51566",
@@ -3242,7 +3242,7 @@
             },
             {
               "sid": "44897",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Is this the thing you were looking for?",
               "uk_text": "Ось така штука потрібна?"
@@ -6651,21 +6651,21 @@
             },
             {
               "sid": "50667",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I have your psi-installation. Good as new.",
               "uk_text": "Тримай свою псі-установку. Як новенька."
             },
             {
               "sid": "50669",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here’s your psi-installation, as ordered. There's something broken in there, though.",
               "uk_text": "Тримай псі-установку. Все як замовляв. Проте... там щось зламалося."
             },
             {
               "sid": "50673",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And that’s it?",
               "uk_text": "А не малувато?"
@@ -7281,14 +7281,14 @@
             },
             {
               "sid": "51779",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’ll get you a psi-installation. Do you know where I can find one?",
               "uk_text": "Гаразд. Знайду для тебе псі-установку. Де конкретно вона може бути, знаєш?"
             },
             {
               "sid": "51781",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t want to get involved with that.",
               "uk_text": "Ні, не хочу із цим зв'язуватися."
@@ -7302,28 +7302,28 @@
             },
             {
               "sid": "51795",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Has someone else already been sent to find that psi-installation of yours?",
               "uk_text": "Псі-установку для тебе вже хтось шукає?"
             },
             {
               "sid": "51797",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "There’s no such thing as too many coupons. I’ll find the thing.",
               "uk_text": "Купони зайвими не бувають. Дістану для тебе цю штуку."
             },
             {
               "sid": "51803",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did a psi-installation end up at the Cordon?",
               "uk_text": "Звідки на Кордоні взялася псі-установка?"
             },
             {
               "sid": "51806",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That sounds tempting. But not now.",
               "uk_text": "Привабливо. Але зараз точно ні."
@@ -7337,7 +7337,7 @@
             },
             {
               "sid": "51811",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need to find the stalker who went looking for the installation before me. Did he ever come here? Looking for help, maybe?",
               "uk_text": "Мені потрібен сталкер, який шукав псі-установку. Він сюди не приходив?"
@@ -8863,14 +8863,14 @@
             },
             {
               "sid": "53864",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re getting a bonus too. That’s what he said.",
               "uk_text": "Це тобі ще з преміальними. З його слів."
             },
             {
               "sid": "53866",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your friend Sidorovich is a crook. You shouldn’t be dealing with people like him.",
               "uk_text": "Кидало твій Сидорович. Краще з такими, як він, справ не мати."
@@ -18789,7 +18789,7 @@
             },
             {
               "sid": "70321",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You had a job for me, right?",
               "uk_text": "Ти казав, є робота для мене?"

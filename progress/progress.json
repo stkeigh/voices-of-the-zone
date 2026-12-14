@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T19:20:47Z",
-  "generated_local": "2026-12-15 05:20 Australia/Brisbane",
+  "generated_at": "2026-12-14T19:23:00Z",
+  "generated_local": "2026-12-15 05:23 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2807,
+  "spoken_wav_count": 2827,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1474,
-      "pending": 1545,
+      "ready": 1494,
+      "pending": 1525,
       "keep_uk": 73,
-      "pct": 48.8,
+      "pct": 49.5,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1474,
-          "pending": 1545,
+          "ready": 1494,
+          "pending": 1525,
           "keep_uk": 73,
-          "pct": 48.8,
+          "pct": 49.5,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "54555",
+              "sid": "54560",
               "en_text": "Easy now. I’m already leaving."
             },
             {
-              "sid": "51516",
-              "en_text": "Why did the zombies just walk right past you?"
+              "sid": "86653",
+              "en_text": "Why do you need the emitter? Want to sell it?"
             },
             {
               "sid": "51566",
@@ -12608,28 +12608,28 @@
             },
             {
               "sid": "60854",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay, tell me.",
               "uk_text": "Давай, розказуй."
             },
             {
               "sid": "60857",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You know, that’s the last thing I expected to hear. You really think a joke’s going to make a difference?",
               "uk_text": "М, не чекав такого. Справді віриш, що анекдот тобі допоможе?"
             },
             {
               "sid": "60859",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No, thanks. I’ll handle this myself.",
               "uk_text": "Ні, я пас. Сам із цим розбирайся."
             },
             {
               "sid": "60864",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A stalker walks into a bar, and the bartender asks him…",
               "uk_text": "Заходить сталкер до бару, а бармен його питає…"
@@ -12657,14 +12657,14 @@
             },
             {
               "sid": "60874",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "‘Why do bandits from Garbage always reek of stale booze?’",
               "uk_text": "«Чому від бандитів зі Смітника так смердить перегаром?»."
             },
             {
               "sid": "60875",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "‘So the other bandits can tell them apart from the zombies.’",
               "uk_text": "«А чим вони тоді від зомбі будуть відрізнятися?»."
@@ -13287,42 +13287,42 @@
             },
             {
               "sid": "63614",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay. It'd be rude to refuse.",
               "uk_text": "Давай. Відмовлятись буде неввічливо."
             },
             {
               "sid": "63619",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay, nice chat. Time for me to get going.",
               "uk_text": "Полялякали — і досить. Бувайте."
             },
             {
               "sid": "63622",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re from Freedom, right? You’re quite the curious bunch.",
               "uk_text": "А ти з «Волі», як я розумію. Своєрідна у вас компанія."
             },
             {
               "sid": "63628",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got my reasons, and I don’t want to discuss them, okay?",
               "uk_text": "Є причини, але я б не хотів про них розповідати. Можливо, розумієш."
             },
             {
               "sid": "63629",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I just took a scenic route to admire the area's natural beauty.",
               "uk_text": "Та таке, гуляю собі."
             },
             {
               "sid": "63634",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What did Sidor hit me with?",
               "uk_text": "Чим вас так Сидор образив?"
@@ -13357,14 +13357,14 @@
             },
             {
               "sid": "63657",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s the situation at Garbage right now?",
               "uk_text": "Яка ситуація на Смітнику?"
             },
             {
               "sid": "63664",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right, bye.",
               "uk_text": "Гаразд, бувай."
@@ -13693,28 +13693,28 @@
             },
             {
               "sid": "64045",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And the experienced one yells, ‘They’re bullshit about the anomaly!’ An old joke even I know.",
               "uk_text": "А досвідчений кричить: «Брешуть, значить, про аномалію!». Бородатий анекдот, навіть я його знаю."
             },
             {
               "sid": "64049",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here's a tip: a joke is funnier if you don’t forget the ending.",
               "uk_text": "Дам пораду: анекдот буде смішніше, якщо не забувати закінчення."
             },
             {
               "sid": "64051",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remember it, then call me. I don’t have time for this.",
               "uk_text": "Згадаєш — покличеш: у мене на це немає часу."
             },
             {
               "sid": "64054",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve heard a few jokes. Trying to help.",
               "uk_text": "Та кілька анекдотів чув. Спробую допомогти."
@@ -13728,7 +13728,7 @@
             },
             {
               "sid": "64096",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry, no time. I’m leaving.",
               "uk_text": "Вибач, нема часу. Я пішов."
@@ -14295,7 +14295,7 @@
             },
             {
               "sid": "64846",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need to get going.",
               "uk_text": "Мені треба йти."

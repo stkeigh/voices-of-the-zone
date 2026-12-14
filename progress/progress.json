@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:34:40Z",
-  "generated_local": "2026-12-15 03:34 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:35:40Z",
+  "generated_local": "2026-12-15 03:35 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2243,
+  "spoken_wav_count": 2252,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 910,
-      "pending": 2109,
+      "ready": 919,
+      "pending": 2100,
       "keep_uk": 73,
-      "pct": 30.1,
+      "pct": 30.4,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 910,
-          "pending": 2109,
+          "ready": 919,
+          "pending": 2100,
           "keep_uk": 73,
-          "pct": 30.1,
+          "pct": 30.4,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -46,8 +46,8 @@
               "en_text": "And what do you want me to do?"
             },
             {
-              "sid": "44309",
-              "en_text": "Why did you kill Mastiff’s men in the tunnel?"
+              "sid": "46012",
+              "en_text": "I want some coupons in exchange for your gun."
             },
             {
               "sid": "51566",
@@ -5188,7 +5188,7 @@
             },
             {
               "sid": "48271",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got the psi-suit parts.",
               "uk_text": "Я дістав деталі для псі-костюма."
@@ -6182,7 +6182,7 @@
             },
             {
               "sid": "49631",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Batalov’s patients ran away. He didn’t want you to know.",
               "uk_text": "У Баталова пацієнти втекли. Він не хотів тобі казати."
@@ -6819,7 +6819,7 @@
             },
             {
               "sid": "51281",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Seems like it.",
               "uk_text": "Схоже на те."
@@ -8821,28 +8821,28 @@
             },
             {
               "sid": "53804",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Have any Wardens stopped by your place lately? They might have been acting strange.",
               "uk_text": "До тебе останнім часом вартівці не заглядали? Могли дивно себе поводити."
             },
             {
               "sid": "53806",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, here you go. Now spill it.",
               "uk_text": "Добре, ось. Розповідай."
             },
             {
               "sid": "53809",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll find them on my own then.",
               "uk_text": "Я краще пошукаю сам."
             },
             {
               "sid": "53811",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m still looking for those Wardens. Got any info?",
               "uk_text": "Усе ще шукаю тих вартівців. Може, розповіси щось?"
@@ -9073,7 +9073,7 @@
             },
             {
               "sid": "54219",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I had to take down a mutant in the hangar to get these parts.",
               "uk_text": "Довелося розібратися з мутантом в ангарі, щоб забрати деталі."
@@ -9297,7 +9297,7 @@
             },
             {
               "sid": "55097",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That could get them killed. You’re sure about this?",
               "uk_text": "Ти впевнений? Так і вбити можна."

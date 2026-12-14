@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:59:57Z",
-  "generated_local": "2026-12-15 04:59 Australia/Brisbane",
+  "generated_at": "2026-12-14T19:02:37Z",
+  "generated_local": "2026-12-15 05:02 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2652,
+  "spoken_wav_count": 2672,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1319,
-      "pending": 1700,
+      "ready": 1339,
+      "pending": 1680,
       "keep_uk": 73,
-      "pct": 43.7,
+      "pct": 44.4,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1319,
-          "pending": 1700,
+          "ready": 1339,
+          "pending": 1680,
           "keep_uk": 73,
-          "pct": 43.7,
+          "pct": 44.4,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -4628,7 +4628,7 @@
             },
             {
               "sid": "47443",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Is this one okay?",
               "uk_text": "Є такий. Підійде?"
@@ -4642,28 +4642,28 @@
             },
             {
               "sid": "47448",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What do you know about the school?",
               "uk_text": "Розкажи про школу."
             },
             {
               "sid": "47451",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What can you tell me about the cemetery?",
               "uk_text": "Що ти чув про кладовище?"
             },
             {
               "sid": "47454",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What do you know about the Krug Antenna Complex?",
               "uk_text": "Що знаєш про ЗНЗ «Круг»?"
             },
             {
               "sid": "47464",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about Perun’s Hill.",
               "uk_text": "Перунів пагорб. Що знаєш про цю точку?"
@@ -8877,49 +8877,49 @@
             },
             {
               "sid": "53874",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m a loner. Name’s Skif.",
               "uk_text": "Я з вільних. Скіф."
             },
             {
               "sid": "53878",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No problem, but you go first.",
               "uk_text": "Без проблем, але ти перший."
             },
             {
               "sid": "53880",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I just got lost. I’m leaving.",
               "uk_text": "Та не туди звернув. Вже забираюсь."
             },
             {
               "sid": "53883",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What are you looking at?",
               "uk_text": "Що тут видивляєшся?"
             },
             {
               "sid": "53885",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll leave you to it then. Bye.",
               "uk_text": "Ну, тоді не заважатиму. Бувай."
             },
             {
               "sid": "53887",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And are they any good, their defenses?",
               "uk_text": "Ну і як, є дірки в обороні?"
             },
             {
               "sid": "53891",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s so special about the Duga? Why is Spark keeping an eye on it?",
               "uk_text": "Що в «Дузі» такого особливого, що «Іскра» за нею слідкує?"
@@ -9535,28 +9535,28 @@
             },
             {
               "sid": "55618",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here you go.",
               "uk_text": "Ось, тримай."
             },
             {
               "sid": "55620",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Nah, I’m all out. You’re not going to shoot me over it, are you?",
               "uk_text": "З собою немає. Сподіваюсь, не пристрелиш за це."
             },
             {
               "sid": "55622",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let’s start at the beginning: what went down here?",
               "uk_text": "Давай по черзі: що тут сталося?"
             },
             {
               "sid": "55626",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need to get going. Take care.",
               "uk_text": "Мені треба йти. Бувай здоровий."
@@ -9570,21 +9570,21 @@
             },
             {
               "sid": "55631",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You were just following orders, Sarge. I have to go.",
               "uk_text": "Ну, вважай, наказ ти виконав. Мені час йти, сержанте."
             },
             {
               "sid": "55633",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Monolith is back. They’re the ones who attacked you and finished off those stalkers.",
               "uk_text": "«Моноліт» повернувся. Це вони напали на тебе та добили сталкерів."
             },
             {
               "sid": "55637",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Ask your CO. I need to get moving.",
               "uk_text": "Запитай у свого командування, а мені час йти."
@@ -11894,7 +11894,7 @@
             },
             {
               "sid": "59678",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here’s another one. Good device, won’t let you down.",
               "uk_text": "Ось такий є. Гарний апарат, не підведе."

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:46:18Z",
-  "generated_local": "2026-12-15 03:46 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:49:17Z",
+  "generated_local": "2026-12-15 03:49 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2327,
+  "spoken_wav_count": 2348,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 994,
-      "pending": 2025,
+      "ready": 1015,
+      "pending": 2004,
       "keep_uk": 73,
-      "pct": 32.9,
+      "pct": 33.6,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 994,
-          "pending": 2025,
+          "ready": 1015,
+          "pending": 2004,
           "keep_uk": 73,
-          "pct": 32.9,
+          "pct": 33.6,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,8 +42,8 @@
               "en_text": "We?"
             },
             {
-              "sid": "67414",
-              "en_text": "Got anything more interesting?"
+              "sid": "12687",
+              "en_text": "Take care. And get out of here."
             },
             {
               "sid": "45611",
@@ -4159,63 +4159,63 @@
             },
             {
               "sid": "46312",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right, I’ll deal with it. I’ll kill this creature... whatever it is.",
               "uk_text": "Я розберуся з твоєю проблемою. Вб'ю цю істоту, чим би вона не була."
             },
             {
               "sid": "46315",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Explain what exactly happened here.",
               "uk_text": "Поясни, що саме сталося."
             },
             {
               "sid": "46317",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for an inductor.",
               "uk_text": "Я прийшов сюди за індуктором."
             },
             {
               "sid": "46319",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’d rather stay out of this.",
               "uk_text": "За таку справу не візьмуся."
             },
             {
               "sid": "46321",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remind me what you wanted me to do again.",
               "uk_text": "Нагадай деталі завдання."
             },
             {
               "sid": "46323",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you still need my help?",
               "uk_text": "Тобі ще потрібна допомога?"
             },
             {
               "sid": "46333",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A Noontider hired me to kill a dangerous mutant.",
               "uk_text": "Полуденець найняв мене вбити небезпечного мутанта."
             },
             {
               "sid": "46334",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Put your gun down. Who are you and what’s going on here?",
               "uk_text": "Пушку прибери. І поясни сам, хто ти та що відбувається."
             },
             {
               "sid": "46343",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "We’ll see who’s out of luck here.",
               "uk_text": "Ще подивимося, кому тут не пощастило."
@@ -4369,7 +4369,7 @@
             },
             {
               "sid": "46743",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your merc isn’t coming back. He failed. I was the one who killed the Controller. Now you owe me.",
               "uk_text": "Твій найманець не повернеться. Не впорався з задачею. Контролера вбив я. Тож ти мені винен."
@@ -4425,7 +4425,7 @@
             },
             {
               "sid": "46768",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Maybe we'll see each other again.",
               "uk_text": "Може, ще побачимося."
@@ -4670,7 +4670,7 @@
             },
             {
               "sid": "47476",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What is this place? What are you doing here?",
               "uk_text": "Що це за місце? Чим ви тут займаєтесь?"
@@ -6602,7 +6602,7 @@
             },
             {
               "sid": "50601",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who are you?",
               "uk_text": "Ти хто?"
@@ -6616,7 +6616,7 @@
             },
             {
               "sid": "50624",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for a wounded stalker. Have you seen one?",
               "uk_text": "Я шукаю пораненого сталкера. Приходив до вас такий?"
@@ -6630,21 +6630,21 @@
             },
             {
               "sid": "50656",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Have any wounded strangers come through here lately?",
               "uk_text": "До тебе нові поранені останнім часом не потрапляли?"
             },
             {
               "sid": "50660",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Would it be okay if I talked to him?",
               "uk_text": "Пустиш до нього?"
             },
             {
               "sid": "50662",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Did he say anything at all? Is he conscious?",
               "uk_text": "Він що-небудь казав? Чи непритомний?"
@@ -6700,7 +6700,7 @@
             },
             {
               "sid": "51024",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Jumper and Bluish aren’t coming back to Noontide.",
               "uk_text": "Джампер з Синюхом не повернуться в «Полудень»."
@@ -7267,14 +7267,14 @@
             },
             {
               "sid": "51767",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kind of device are you looking for?",
               "uk_text": "Що це взагалі за прилад?"
             },
             {
               "sid": "51776",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You say the device is banned here. Why?",
               "uk_text": "Кажеш, тут таке заборонено. А чому?"
@@ -7295,7 +7295,7 @@
             },
             {
               "sid": "51792",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remind me what our deal was about.",
               "uk_text": "А нагадай, яка в нас була угода з тобою."

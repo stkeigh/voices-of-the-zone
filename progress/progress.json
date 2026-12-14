@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:46:53Z",
-  "generated_local": "2026-12-15 04:46 Australia/Brisbane",
+  "generated_at": "2026-12-14T18:56:52Z",
+  "generated_local": "2026-12-15 04:56 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2604,
+  "spoken_wav_count": 2627,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1271,
-      "pending": 1748,
+      "ready": 1294,
+      "pending": 1725,
       "keep_uk": 73,
-      "pct": 42.1,
+      "pct": 42.9,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1271,
-          "pending": 1748,
+          "ready": 1294,
+          "pending": 1725,
           "keep_uk": 73,
-          "pct": 42.1,
+          "pct": 42.9,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "63432",
-              "en_text": "Your guess is as good as mine."
+              "sid": "58745",
+              "en_text": "What are you going to do next?"
             },
             {
-              "sid": "51516",
-              "en_text": "Why did the zombies just walk right past you?"
+              "sid": "47066",
+              "en_text": "You say you got the finest bread in the Zone?"
             },
             {
               "sid": "51566",
@@ -533,14 +533,14 @@
             },
             {
               "sid": "27333",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m doing okay.",
               "uk_text": "Справи йдуть добре."
             },
             {
               "sid": "27335",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Things are rough, but I manage.",
               "uk_text": "Складнощі є. Але я не скаржусь."
@@ -561,7 +561,7 @@
             },
             {
               "sid": "27343",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Even the anomalies?",
               "uk_text": "Навіть аномалії?"
@@ -589,7 +589,7 @@
             },
             {
               "sid": "27352",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "But can she survive an anomaly?",
               "uk_text": "А аномалію вона переживе?"
@@ -4957,63 +4957,63 @@
             },
             {
               "sid": "48100",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What are you checking out around her?",
               "uk_text": "Що ви тут досліджуєте?"
             },
             {
               "sid": "48101",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Isn’t it a bit scary to work under these conditions?",
               "uk_text": "Не страшно працювати в польових умовах?"
             },
             {
               "sid": "48102",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I think you can find a bit of time for me.",
               "uk_text": "Думаю, для мене у вас час знайдеться."
             },
             {
               "sid": "48103",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let the luck be with your reports.",
               "uk_text": "Нехай щастить зі звітністю."
             },
             {
               "sid": "48116",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What went down here?",
               "uk_text": "Що тут сталося?"
             },
             {
               "sid": "48118",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Where are your guards?",
               "uk_text": "Де ваша охорона?"
             },
             {
               "sid": "48120",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Is everything all right?",
               "uk_text": "З вами все гаразд?"
             },
             {
               "sid": "48124",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m going to go look for your men first. When I find them, I’ll come back.",
               "uk_text": "Спочатку я піду пошукаю ваших людей. Як знайду— повернуся."
             },
             {
               "sid": "48125",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Stop pitching a fit. Your men are probably just doing some recon. When they’re done, they’ll come back.",
               "uk_text": "Припиніть істерику. Ваші люди швидше за все в розвідці. Закінчать — прийдуть назад."
@@ -5685,14 +5685,14 @@
             },
             {
               "sid": "48917",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "None left for freebies.",
               "uk_text": "Зайвої немає."
             },
             {
               "sid": "48920",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What's up here?",
               "uk_text": "Що тут сталось?"
@@ -5706,7 +5706,7 @@
             },
             {
               "sid": "48927",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kind of job was it?",
               "uk_text": "А яке завдання пропонували?"
@@ -5734,7 +5734,7 @@
             },
             {
               "sid": "48935",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What for? If it wasn’t you, they’d just find another gun for hire. There’s always someone else.",
               "uk_text": "Нащо? Не тебе, так іншого найняли. Виконавець завжди знайдеться."
@@ -5748,7 +5748,7 @@
             },
             {
               "sid": "48939",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got another plan. You pay me, and I don’t tell Sidorovich that you wanted to kill his boys.",
               "uk_text": "Є інша ідея. Ти мені платиш, а я не розповідаю Сидоровичу, що ти хотів прикінчити його пацанів."
@@ -7729,14 +7729,14 @@
             },
             {
               "sid": "52317",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you know a merc named Moth? He was planning to off your men.",
               "uk_text": "Знаєш найманця на прізвисько Міль? Він збирався твоїх хлопців прикінчити."
             },
             {
               "sid": "52324",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Don't want to warn my boys to keep away from him? To stick around?",
               "uk_text": "Ти не хочеш своїх попередити? Щоб тримались подалі."
@@ -9668,21 +9668,21 @@
             },
             {
               "sid": "55729",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hey, clear as day, well then. I'm off.",
               "uk_text": "М, ясно, ну щасти. Я пішов."
             },
             {
               "sid": "55733",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What's up here?",
               "uk_text": "Що тут сталось?"
             },
             {
               "sid": "55736",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I saw him, but he’s already dead.",
               "uk_text": "Я бачився з ним. Але він уже мертвий."

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T15:03:32Z",
-  "generated_local": "2026-12-15 01:03 Australia/Brisbane",
+  "generated_at": "2026-12-14T15:06:22Z",
+  "generated_local": "2026-12-15 01:06 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1477,
+  "spoken_wav_count": 1502,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 149,
-      "pending": 2870,
+      "ready": 173,
+      "pending": 2846,
       "keep_uk": 73,
-      "pct": 4.9,
+      "pct": 5.7,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 149,
-          "pending": 2870,
+          "ready": 173,
+          "pending": 2846,
           "keep_uk": 73,
-          "pct": 4.9,
+          "pct": 5.7,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Nope."
             },
             {
-              "sid": "67411",
+              "sid": "65669",
               "en_text": "I’ve already got a detector."
             },
             {
-              "sid": "65659",
-              "en_text": "Time to plant the Scanner and get out of here."
+              "sid": "15523",
+              "en_text": "What kind of artifact? How could it help you?"
             },
             {
               "sid": "3761",
@@ -17200,21 +17200,21 @@
             },
             {
               "sid": "67296",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I am, to be honest.",
               "uk_text": "Ага, схоже на те."
             },
             {
               "sid": "67297",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not that it’s any of your concern.",
               "uk_text": "А тебе це не стосується."
             },
             {
               "sid": "67298",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What did those guys want from you?",
               "uk_text": "Що вони від тебе хотіли?"
@@ -17242,49 +17242,49 @@
             },
             {
               "sid": "67316",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. Let’s hear it.",
               "uk_text": "Ну, кажи, що там?"
             },
             {
               "sid": "67317",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Richter sent me here. Do you know him?",
               "uk_text": "Мене до тебе Ріхтер прислав. Знаєш такого?"
             },
             {
               "sid": "67324",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What are you doing here, anyway?",
               "uk_text": "Що ти взагалі тут робиш?"
             },
             {
               "sid": "67326",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Nah, I’ve got my own stuff to worry about.",
               "uk_text": "Ні, своїх справ купа."
             },
             {
               "sid": "67328",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’ll do it.",
               "uk_text": "Добре, візьмусь."
             },
             {
               "sid": "67331",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A lot of them there?",
               "uk_text": "І багато їх там?"
             },
             {
               "sid": "67333",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Nah, I’ve got my own stuff to worry about.",
               "uk_text": "Ні, у мене й своїх справ повно."
@@ -17312,7 +17312,7 @@
             },
             {
               "sid": "67342",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You asked for my help.",
               "uk_text": "Ти допомогти просив."
@@ -17326,14 +17326,14 @@
             },
             {
               "sid": "67349",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did those bandits catch you off guard?",
               "uk_text": "Як ви бандитів пропустили?"
             },
             {
               "sid": "67352",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about yourself. Been in the Zone long?",
               "uk_text": "Розкажи про себе. Давно в Зоні?"
@@ -17347,7 +17347,7 @@
             },
             {
               "sid": "67366",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "They tried.",
               "uk_text": "Та намагалися."
@@ -17375,7 +17375,7 @@
             },
             {
               "sid": "67393",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you know Richter too?",
               "uk_text": "Кажеш, Ріхтера знаєш?"
@@ -17389,7 +17389,7 @@
             },
             {
               "sid": "67395",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Zhorik asked me to get you out of here.",
               "uk_text": "Жорик попросив тебе врятувати."
@@ -17410,7 +17410,7 @@
             },
             {
               "sid": "67408",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You mean Zhorik set you up?",
               "uk_text": "Тож, виходить, Жорик тебе підставив?"
@@ -17445,7 +17445,7 @@
             },
             {
               "sid": "67438",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No one sent me. Guess today’s your lucky day.",
               "uk_text": "Ніхто мене не присилав. Вважай, тобі пощастило."
@@ -17984,42 +17984,42 @@
             },
             {
               "sid": "68110",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who could turn down such a generous offer? I’m all ears.",
               "uk_text": "Хто ж від такої щедрої пропозиції відмовиться. Слухаю."
             },
             {
               "sid": "68111",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Maybe. But first I want to know what the catch is.",
               "uk_text": "Можливо. А в чому підступ?"
             },
             {
               "sid": "68113",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And what did I win?",
               "uk_text": "І що ж я виграв?"
             },
             {
               "sid": "68114",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not really. I can figure it out on my own.",
               "uk_text": "Та не дуже. Сам розберусь."
             },
             {
               "sid": "68118",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hmm... I was hoping for something more practical.",
               "uk_text": "Хм... Я очікував чогось більш корисного."
             },
             {
               "sid": "68120",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What does the tech do? The trader... trades, if I understand correctly.",
               "uk_text": "А чим технік займається? Бо торговець... торгує, якщо я все правильно зрозумів."

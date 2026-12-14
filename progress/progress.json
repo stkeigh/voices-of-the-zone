@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T15:59:21Z",
-  "generated_local": "2026-12-15 01:59 Australia/Brisbane",
+  "generated_at": "2026-12-14T16:00:38Z",
+  "generated_local": "2026-12-15 02:00 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1661,
+  "spoken_wav_count": 1677,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 331,
-      "pending": 2688,
+      "ready": 347,
+      "pending": 2672,
       "keep_uk": 73,
-      "pct": 11.0,
+      "pct": 11.5,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 331,
-          "pending": 2688,
+          "ready": 347,
+          "pending": 2672,
           "keep_uk": 73,
-          "pct": 11.0,
+          "pct": 11.5,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Nope."
             },
             {
-              "sid": "49846",
-              "en_text": "What sensors did you mention?"
+              "sid": "41295",
+              "en_text": "What else is that field like?"
             },
             {
-              "sid": "39085",
-              "en_text": "Looks like you owe money to half of the Zone."
+              "sid": "45642",
+              "en_text": "I’m a man of my word. Here are your sensors."
             },
             {
               "sid": "51566",
@@ -1926,7 +1926,7 @@
             },
             {
               "sid": "39338",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kind of game are you playing?",
               "uk_text": "Що це, бляха, за ігри?"
@@ -1947,28 +1947,28 @@
             },
             {
               "sid": "39473",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, got it.",
               "uk_text": "Гаразд, спокійно."
             },
             {
               "sid": "39474",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You're guarding, but I'll go in.",
               "uk_text": "Ви охороняйте, а я увійду."
             },
             {
               "sid": "39478",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right, all right, I’m already leaving.",
               "uk_text": "Гаразд, гаразд, я вже йду."
             },
             {
               "sid": "39479",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why can’t I head there?",
               "uk_text": "І чому ж мені туди не можна?"
@@ -2416,7 +2416,7 @@
             },
             {
               "sid": "40800",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s with all this security?",
               "uk_text": "Навіщо все це оточення?"
@@ -3571,21 +3571,21 @@
             },
             {
               "sid": "45340",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm from Star. Where's the rest?",
               "uk_text": "Я від Стара. Де решта?"
             },
             {
               "sid": "45344",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you know anything about Nestor?",
               "uk_text": "Ти щось знаєш про Нестора?"
             },
             {
               "sid": "45347",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did they get you?",
               "uk_text": "Як ти опинився в полоні?"
@@ -3795,7 +3795,7 @@
             },
             {
               "sid": "45592",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I want to speak to the main man.",
               "uk_text": "Я хочу поговорити з головним."
@@ -4061,21 +4061,21 @@
             },
             {
               "sid": "46021",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "We don’t have anything to talk about.",
               "uk_text": "Нам немає про що говорити."
             },
             {
               "sid": "46023",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Some information I couldn’t get anywhere else.",
               "uk_text": "Інформацію, яку більше ніде не отримаєш."
             },
             {
               "sid": "46024",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A lot of coupons.",
               "uk_text": "Купони. Багато."
@@ -4103,21 +4103,21 @@
             },
             {
               "sid": "46035",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need your PDA to convince the client you’re actually dead.",
               "uk_text": "Мені потрібен твій КПК, щоб замовник повірив у твою смерть."
             },
             {
               "sid": "46036",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Guess we can’t make a deal.",
               "uk_text": "Не домовимося ми з тобою."
             },
             {
               "sid": "46044",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll take your word for it.",
               "uk_text": "Повірю твоєму слову."

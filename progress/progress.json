@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:20:39Z",
-  "generated_local": "2026-12-15 02:20 Australia/Brisbane",
+  "generated_at": "2026-12-14T16:27:13Z",
+  "generated_local": "2026-12-15 02:27 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1829,
+  "spoken_wav_count": 1852,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 498,
-      "pending": 2521,
+      "ready": 521,
+      "pending": 2498,
       "keep_uk": 73,
-      "pct": 16.5,
+      "pct": 17.3,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 498,
-          "pending": 2521,
+          "ready": 521,
+          "pending": 2498,
           "keep_uk": 73,
-          "pct": 16.5,
+          "pct": 17.3,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Skif."
             },
             {
-              "sid": "51682",
-              "en_text": "That's all I was looking for."
+              "sid": "40567",
+              "en_text": "Enough chitchat. I need to go."
             },
             {
-              "sid": "15523",
-              "en_text": "What kind of artifact? How could it help you?"
+              "sid": "17091",
+              "en_text": "But it has to be me that goes there. Not you."
             },
             {
               "sid": "51566",
@@ -2563,7 +2563,7 @@
             },
             {
               "sid": "42277",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You tied with Nestor?",
               "uk_text": "Ти пов'язаний з Нестором?"
@@ -19643,7 +19643,7 @@
             },
             {
               "sid": "86459",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That one down south? I've been there.",
               "uk_text": "У тій, що поруч, на південь звідси? Бував."
@@ -19657,28 +19657,28 @@
             },
             {
               "sid": "86467",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Fine. Where should we start?",
               "uk_text": "Гаразд. З чого почнемо?"
             },
             {
               "sid": "86471",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You talked about a job. Still need that Emitter?",
               "uk_text": "Ти казав про роботу. Тобі ще потрібен випромінювач?"
             },
             {
               "sid": "86474",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I was in your lab. And you know, I didn't like it one bit.",
               "uk_text": "Був я в твоїй лабі. І знаєш, мені не сподобалося."
             },
             {
               "sid": "86480",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your diggers didn't get drunk or scared. They all died on the lower level.",
               "uk_text": "Твої дигери не забухали й не засцяли. Вони всі загинули на нижньому рівні."
@@ -19692,28 +19692,28 @@
             },
             {
               "sid": "86621",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry, but I don't have the emitter.",
               "uk_text": "Вибач, та випромінювача в мене немає."
             },
             {
               "sid": "86623",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I forgot the emitter. It's yours.",
               "uk_text": "Я забрав випромінювач. Він твій."
             },
             {
               "sid": "86638",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Coming up. Let’s get the coupons.",
               "uk_text": "Підходить. Давай купони."
             },
             {
               "sid": "86639",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Emitter or bullet to the head?",
               "uk_text": "Випромінювач чи куля в лоба?"
@@ -19734,7 +19734,7 @@
             },
             {
               "sid": "86648",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How do you know about that place?",
               "uk_text": "Звідки ти знаєш про це місце?"
@@ -19769,49 +19769,49 @@
             },
             {
               "sid": "86678",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here’s your Emitter. Good luck.",
               "uk_text": "Випромінювач твій. Щасти."
             },
             {
               "sid": "86680",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not so fast. Give me the Emitter.",
               "uk_text": "Не так швидко. Давай випромінювач сюди."
             },
             {
               "sid": "86686",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found out something... Turns out you yourself offered Nestor to use the Aggression Suppressor for questioning.",
               "uk_text": "Я тут дізнався дещо... Виявляється ти сам запропонував Нестору використовувати «Пригнічувач агресії» для допитів."
             },
             {
               "sid": "86689",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "If you’re really working for serious people, share your profits, and the Emitter is yours.",
               "uk_text": "Раз працюєш на серйозних людей, то ділися заробітком — і випромінювач твій."
             },
             {
               "sid": "86690",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Ugh, very interesting. Now, give me the Emitter.",
               "uk_text": "Угу, дуже цікаво. Давай сюди випромінювач."
             },
             {
               "sid": "86693",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You were the one melting people's minds.",
               "uk_text": "Ти власними руками людям мізки плавив."
             },
             {
               "sid": "86699",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Think it's broke. Had some issues on my way here.",
               "uk_text": "Вважай, розбив. Дорогою проблеми виникли."
@@ -19825,14 +19825,14 @@
             },
             {
               "sid": "86711",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And what makes you so sure the suppressor is on the lower level of the lab?",
               "uk_text": "А звідки така впевненість, що пригнічувач на нижньому рівні лабораторії?"
             },
             {
               "sid": "86721",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yeah, you mean the Aggression Suppressor? Why would I want to take that down?",
               "uk_text": "Ти про «Пригнічувач агресії»? А чому його потрібно знищити?"
@@ -19853,21 +19853,21 @@
             },
             {
               "sid": "86744",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Don't you feel bad for those you tortured?",
               "uk_text": "Тобі не шкода тих, кого ти замучив?"
             },
             {
               "sid": "86747",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Gave it to Mikheyev, its creator.",
               "uk_text": "Міхєєву залишив, його творцю."
             },
             {
               "sid": "86758",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright. What do I need to do?",
               "uk_text": "Гаразд. Що треба зробити?"

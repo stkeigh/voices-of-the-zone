@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T15:57:31Z",
-  "generated_local": "2026-12-15 01:57 Australia/Brisbane",
+  "generated_at": "2026-12-14T15:59:21Z",
+  "generated_local": "2026-12-15 01:59 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1652,
+  "spoken_wav_count": 1661,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 322,
-      "pending": 2697,
+      "ready": 331,
+      "pending": 2688,
       "keep_uk": 73,
-      "pct": 10.7,
+      "pct": 11.0,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 322,
-          "pending": 2697,
+          "ready": 331,
+          "pending": 2688,
           "keep_uk": 73,
-          "pct": 10.7,
+          "pct": 11.0,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Nope."
             },
             {
-              "sid": "40623",
-              "en_text": "Just tell me what to do next."
+              "sid": "49846",
+              "en_text": "What sensors did you mention?"
             },
             {
-              "sid": "17091",
-              "en_text": "But it has to be me that goes there. Not you."
+              "sid": "39085",
+              "en_text": "Looks like you owe money to half of the Zone."
             },
             {
               "sid": "51566",
@@ -1912,14 +1912,14 @@
             },
             {
               "sid": "39336",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "With whom exactly am I talking?",
               "uk_text": "З ким я взагалі розмовляю?"
             },
             {
               "sid": "39337",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "For now? Are you threatening me?",
               "uk_text": "Поки? Ти мені погрожуєш?"
@@ -3480,7 +3480,7 @@
             },
             {
               "sid": "45274",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yeah, I trust Richter. He’s the one who gave us your coordinates. Said you could help find Nestor.",
               "uk_text": "А Ріхтеру ти довіряєш? Це він дав ваші координати. Сказав, допоможете знайти Нестора."
@@ -3494,21 +3494,21 @@
             },
             {
               "sid": "45277",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Nestor.",
               "uk_text": "Нестор."
             },
             {
               "sid": "45281",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'll see what I can do to help your people.",
               "uk_text": "Я подивлюся, чим можна допомогти твоїм людям."
             },
             {
               "sid": "45285",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why don’t you rescue your men on your own? Am I really that special?",
               "uk_text": "А своїми силами витягти людей? Чи я якийсь особливий?"
@@ -3529,21 +3529,21 @@
             },
             {
               "sid": "45313",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "When I was there, someone called and helped me get out. One of yours?",
               "uk_text": "Коли я там був, зі мною хтось зв'язався і допоміг вийти. Це був хтось із твоїх людей?"
             },
             {
               "sid": "45315",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your people are gone. Seems like you already know that, don’t you?",
               "uk_text": "Твої люди загинули. Здається, ти вже знаєш?"
             },
             {
               "sid": "45317",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found something while I was in there.",
               "uk_text": "Я дещо знайшов, коли був всередині."

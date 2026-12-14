@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T15:09:32Z",
-  "generated_local": "2026-12-15 01:09 Australia/Brisbane",
+  "generated_at": "2026-12-14T15:26:37Z",
+  "generated_local": "2026-12-15 01:26 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1527,
+  "spoken_wav_count": 1542,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 198,
-      "pending": 2821,
+      "ready": 213,
+      "pending": 2806,
       "keep_uk": 73,
-      "pct": 6.6,
+      "pct": 7.1,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 198,
-          "pending": 2821,
+          "ready": 213,
+          "pending": 2806,
           "keep_uk": 73,
-          "pct": 6.6,
+          "pct": 7.1,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,16 +42,16 @@
               "en_text": "Nope."
             },
             {
-              "sid": "65669",
-              "en_text": "I’ve already got a detector."
+              "sid": "65655",
+              "en_text": "What the fuck happened here?"
             },
             {
-              "sid": "15523",
-              "en_text": "What kind of artifact? How could it help you?"
+              "sid": "17091",
+              "en_text": "But it has to be me that goes there. Not you."
             },
             {
-              "sid": "3761",
-              "en_text": "They were attacked from behind. Three men, swift and professional. No insignia, one’s got a weird mask on his face. Next thing I knew, I was knocked out."
+              "sid": "51297",
+              "en_text": "A stalker named Mityay asked me to get a family heirloom of his. A religious icon. It should be somewhere out there in the Poppy Field, in a root cellar."
             }
           ],
           "lines": [
@@ -1905,7 +1905,7 @@
             },
             {
               "sid": "39130",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You owe money to Warlock.",
               "uk_text": "Ти завинив Мольфару."
@@ -6847,14 +6847,14 @@
             },
             {
               "sid": "51297",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A stalker named Mityay asked me to get a family heirloom of his. A religious icon. It should be somewhere out there in the Poppy Field, in a root cellar.",
               "uk_text": "Один сталкер, Мітяй, попросив йому принести родинну ікону. Вона має бути десь на Маковому полі, в погребі."
             },
             {
               "sid": "51300",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I see you know your way around this place. What’s so dangerous about the Poppy Field?",
               "uk_text": "Бачу, ти це місце добре знаєш. Чим саме Макове поле таке небезпечне?"
@@ -6868,14 +6868,14 @@
             },
             {
               "sid": "51304",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Whatever. I have to go.",
               "uk_text": "Неважливо. Вже йду."
             },
             {
               "sid": "51306",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A stalker named Mityay asked me to get a religious icon from a root cellar in the Poppy Field, so I went there and picked it up.",
               "uk_text": "Один сталкер, Мітяй, попросив йому ікону з погреба на Маковому дістати. От я й забрав її."
@@ -6889,14 +6889,14 @@
             },
             {
               "sid": "51312",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I had a deal with Mityay, and I’m going to follow through with it.",
               "uk_text": "У мене угода з Мітяєм. Йому ікону і віддам."
             },
             {
               "sid": "51316",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll just give you the coupons.",
               "uk_text": "Я заплачу."
@@ -6910,7 +6910,7 @@
             },
             {
               "sid": "51322",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I can find it on my own.",
               "uk_text": "Та я й сам впораюся."
@@ -6924,21 +6924,21 @@
             },
             {
               "sid": "51327",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Fine, I’ll do it.",
               "uk_text": "Я це зроблю."
             },
             {
               "sid": "51329",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That’s a lot of dead bodies. How did they die?",
               "uk_text": "Тут чимало трупів. Як всі ці люди загинули?"
             },
             {
               "sid": "51333",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remind me, what do I need to get for you?",
               "uk_text": "Нагадай, скільки та чого треба зібрати?"
@@ -6952,7 +6952,7 @@
             },
             {
               "sid": "51337",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll figure it out.",
               "uk_text": "Розберуся."
@@ -7043,7 +7043,7 @@
             },
             {
               "sid": "51473",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What were you two talking about?",
               "uk_text": "Про що ви розмовляли?"
@@ -7239,7 +7239,7 @@
             },
             {
               "sid": "51686",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’d rather not get involved.",
               "uk_text": "Не хочу цим займатися."
@@ -7253,7 +7253,7 @@
             },
             {
               "sid": "51726",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I brought what you asked for, but I don’t need the coordinates anymore.",
               "uk_text": "Я зібрав те, що ти просив, але координати мені вже не потрібні."

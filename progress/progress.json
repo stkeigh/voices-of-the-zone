@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:41:57Z",
-  "generated_local": "2026-12-15 03:41 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:44:23Z",
+  "generated_local": "2026-12-15 03:44 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2302,
+  "spoken_wav_count": 2313,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 969,
-      "pending": 2050,
+      "ready": 980,
+      "pending": 2039,
       "keep_uk": 73,
-      "pct": 32.1,
+      "pct": 32.5,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 969,
-          "pending": 2050,
+          "ready": 980,
+          "pending": 2039,
           "keep_uk": 73,
-          "pct": 32.1,
+          "pct": 32.5,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "54560",
-              "en_text": "Easy now. I’m already leaving."
+              "sid": "55091",
+              "en_text": "And what do you want me to do?"
             },
             {
-              "sid": "32968",
-              "en_text": "I gave it some thought, and I’m not doing it."
+              "sid": "35162",
+              "en_text": "Alright, I’ll do it. But no vodka as payment."
             },
             {
               "sid": "51566",
@@ -2185,14 +2185,14 @@
             },
             {
               "sid": "40330",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Where do I find these collars?",
               "uk_text": "Де шукати ці нашийники?"
             },
             {
               "sid": "40332",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Can I help with something?",
               "uk_text": "Може, тобі допомогти чимось?"
@@ -6609,7 +6609,7 @@
             },
             {
               "sid": "50617",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Have you seen a wounded stalker around here?",
               "uk_text": "До вас поранений сталкер не заповзав?"
@@ -7330,7 +7330,7 @@
             },
             {
               "sid": "51809",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Quiet sent me. I’m looking for a psi-installation. I’ve got a couple of questions, since you’re the one who wants it.",
               "uk_text": "Я від Тихого. Псі-установку шукаю. Дещо уточнити  хотів, це твоє замовлення."
@@ -7344,49 +7344,49 @@
             },
             {
               "sid": "51813",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why are you looking for a psi-installation?",
               "uk_text": "Навіщо тобі потрібна псі-установка?"
             },
             {
               "sid": "51815",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why are you working with Quiet? What’s in it for you?",
               "uk_text": "Чому ти з Тихим вирішив працювати? У чому твоя вигода?"
             },
             {
               "sid": "51818",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your price is high, of course… Alright, so where do I find him?",
               "uk_text": "Ціни в тебе, звичайно... Добре, де його шукати?"
             },
             {
               "sid": "51822",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re asking too much. I’ll find Peat without your help.",
               "uk_text": "Багато хочеш. Без тебе Торфа знайду."
             },
             {
               "sid": "51825",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remind me how much you wanted for the info on the wounded stalker?",
               "uk_text": "Нагадай, скільки ти хотів за інформацію про пораненого сталкера?"
             },
             {
               "sid": "51827",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’ll pay. Where’s Peat?",
               "uk_text": "Гаразд, я заплачу. Викладай, де Торф?"
             },
             {
               "sid": "51829",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re charging too much for nothing.",
               "uk_text": "Багато хочеш за таку дрібницю."

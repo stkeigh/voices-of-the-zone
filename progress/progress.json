@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:07:43Z",
-  "generated_local": "2026-12-15 02:07 Australia/Brisbane",
+  "generated_at": "2026-12-14T16:10:16Z",
+  "generated_local": "2026-12-15 02:10 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1731,
+  "spoken_wav_count": 1752,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 401,
-      "pending": 2618,
+      "ready": 422,
+      "pending": 2597,
       "keep_uk": 73,
-      "pct": 13.3,
+      "pct": 14.0,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,24 +30,24 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 401,
-          "pending": 2618,
+          "ready": 422,
+          "pending": 2597,
           "keep_uk": 73,
-          "pct": 13.3,
+          "pct": 14.0,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
             {
-              "sid": "44253",
-              "en_text": "Nope."
+              "sid": "15551",
+              "en_text": "Skif."
             },
             {
-              "sid": "49846",
-              "en_text": "What sensors did you mention?"
+              "sid": "51682",
+              "en_text": "That's all I was looking for."
             },
             {
-              "sid": "39085",
-              "en_text": "Looks like you owe money to half of the Zone."
+              "sid": "45611",
+              "en_text": "All right. I’ll have a look at your workshop."
             },
             {
               "sid": "51566",
@@ -232,14 +232,14 @@
             },
             {
               "sid": "15542",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for Diode. Is he here?",
               "uk_text": "Паяльника шукаю. Він тут?"
             },
             {
               "sid": "15551",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Skif.",
               "uk_text": "Мені потрібен Паяльник. У майстерні сказали, що він тут."
@@ -3781,14 +3781,14 @@
             },
             {
               "sid": "45588",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here, take this.",
               "uk_text": "Ось, тримай."
             },
             {
               "sid": "45589",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry, I can’t help you.",
               "uk_text": "Вибач, не можу."
@@ -4152,7 +4152,7 @@
             },
             {
               "sid": "46304",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s going on in here?",
               "uk_text": "Що тут взагалі відбувається?"
@@ -4691,14 +4691,14 @@
             },
             {
               "sid": "47547",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need more information about Noontide.",
               "uk_text": "Мені потрібно більше інформації про «Полудень»."
             },
             {
               "sid": "47551",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You call the Scanner your greatest invention. Why?",
               "uk_text": "Ви називаєте сканер найкращим винаходом. Чому?"
@@ -4803,14 +4803,14 @@
             },
             {
               "sid": "47760",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You mentioned the Shining Zone. Really believe it exists?",
               "uk_text": "Ти про Світлу Зону говорив. Ти справді віриш, що вона існує?"
             },
             {
               "sid": "47764",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What can you tell me about Noontide?",
               "uk_text": "Що можеш про «Полудень» розказати?"
@@ -5083,7 +5083,7 @@
             },
             {
               "sid": "48195",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A plant, you say? Alright, I should check it out.",
               "uk_text": "Завод, кажеш? Добре, варто перевірити."
@@ -6007,28 +6007,28 @@
             },
             {
               "sid": "49455",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did the Scanners end up in the Zone, Colonel?",
               "uk_text": "Як сканери могли опинитися в Зоні, полковнику?"
             },
             {
               "sid": "49458",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s going to happen to the Slag Heap now?",
               "uk_text": "Що тепер буде з Териконом?"
             },
             {
               "sid": "49460",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "This isn’t just about the Scanner. Why is the artifact inside it so important?",
               "uk_text": "Справа ж не лише у сканері. Чому артефакт всередині такий важливий?"
             },
             {
               "sid": "49463",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I want to hear more about SIRCAA from the man in charge.",
               "uk_text": "Хочу послухати про НДІЧАЗ від того, хто його очолює."
@@ -6210,7 +6210,7 @@
             },
             {
               "sid": "49772",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Nestor is dead. I found messages on his PDA. It looks like he worked for you.",
               "uk_text": "Нестор мертвий. Я знайшов у його КПК переписку. З неї видно, що ви співпрацювали."
@@ -7064,42 +7064,42 @@
             },
             {
               "sid": "51502",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Colonel, what do you know about Monolith?",
               "uk_text": "Полковнику, що вам відомо про «Моноліт»?"
             },
             {
               "sid": "51508",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did the Scanners end up in the Zone, Professor?",
               "uk_text": "Як сканери могли опинитися в Зоні, професоре?"
             },
             {
               "sid": "51512",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll lie if I say I understand everything.",
               "uk_text": "Я збрешу, якщо скажу, що щось зрозумів."
             },
             {
               "sid": "51516",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why did the zombies just walk right past you?",
               "uk_text": "Чому зомбі просто пройшли повз?"
             },
             {
               "sid": "51520",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Strelok?",
               "uk_text": "Того самого?"
             },
             {
               "sid": "51522",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who’s that?",
               "uk_text": "Хто це?"

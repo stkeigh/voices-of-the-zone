@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T19:19:46Z",
-  "generated_local": "2026-12-15 05:19 Australia/Brisbane",
+  "generated_at": "2026-12-14T19:20:47Z",
+  "generated_local": "2026-12-15 05:20 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2802,
+  "spoken_wav_count": 2807,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1469,
-      "pending": 1550,
+      "ready": 1474,
+      "pending": 1545,
       "keep_uk": 73,
-      "pct": 48.7,
+      "pct": 48.8,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1469,
-          "pending": 1550,
+          "ready": 1474,
+          "pending": 1545,
           "keep_uk": 73,
-          "pct": 48.7,
+          "pct": 48.8,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,8 +42,8 @@
               "en_text": "We?"
             },
             {
-              "sid": "54010",
-              "en_text": "Here’s your shipment, take it."
+              "sid": "54555",
+              "en_text": "Easy now. I’m already leaving."
             },
             {
               "sid": "51516",
@@ -13280,7 +13280,7 @@
             },
             {
               "sid": "63612",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'll pass on that call. So, why did you bring me here?",
               "uk_text": "Я, мабуть, пас. Навіщо кликав?"
@@ -13329,28 +13329,28 @@
             },
             {
               "sid": "63640",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Really? So Freedom treats you well?",
               "uk_text": "Невже у «Волі» все так добре?"
             },
             {
               "sid": "63643",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Good for you, but I have to go.",
               "uk_text": "Я за тебе радий, але мені час іти."
             },
             {
               "sid": "63647",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "More often you should eat something before drinking.",
               "uk_text": "Частіше закусуй, солдате."
             },
             {
               "sid": "63651",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Rest up, soldier. I’m moving.",
               "uk_text": "Відпочивай, солдате. А я піду."

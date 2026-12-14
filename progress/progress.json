@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:06:56Z",
-  "generated_local": "2026-12-15 02:06 Australia/Brisbane",
+  "generated_at": "2026-12-14T16:07:43Z",
+  "generated_local": "2026-12-15 02:07 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1727,
+  "spoken_wav_count": 1731,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 397,
-      "pending": 2622,
+      "ready": 401,
+      "pending": 2618,
       "keep_uk": 73,
-      "pct": 13.2,
+      "pct": 13.3,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 397,
-          "pending": 2622,
+          "ready": 401,
+          "pending": 2618,
           "keep_uk": 73,
-          "pct": 13.2,
+          "pct": 13.3,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Nope."
             },
             {
-              "sid": "46569",
-              "en_text": "Tell me more about that Shah."
+              "sid": "49846",
+              "en_text": "What sensors did you mention?"
             },
             {
-              "sid": "17091",
-              "en_text": "But it has to be me that goes there. Not you."
+              "sid": "39085",
+              "en_text": "Looks like you owe money to half of the Zone."
             },
             {
               "sid": "51566",
@@ -2136,7 +2136,7 @@
             },
             {
               "sid": "40209",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Underneath the Factory, there was some weird guy. He did something to the Wardens.",
               "uk_text": "Там в підземці на фабриці був якийсь дивний тип. Він щось зробив із вартівцями."
@@ -3872,14 +3872,14 @@
             },
             {
               "sid": "45660",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What are you doing here, anyway?",
               "uk_text": "Що ти взагалі тут робиш?"
             },
             {
               "sid": "45661",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you know what kind of thugs they were?",
               "uk_text": "Ти знаєш, що то були за бандити?"
@@ -3900,7 +3900,7 @@
             },
             {
               "sid": "45666",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And what about the guys from the detention center? Are they legends too?",
               "uk_text": "А що з хлопцями з ізолятора? Вони теж легенди?"

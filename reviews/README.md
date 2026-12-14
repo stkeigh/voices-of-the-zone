@@ -27,3 +27,8 @@ Without the passphrase, the page stays **read-only** (badges only — no dropdow
 ```
 
 `verdict` is `good` or `redo`. Pipeline can list redo sids from these files later.
+
+## Experimental (separate from Good)
+
+`{speaker}.experimental.json` holds **parallel** upgraded takes (e.g. vanilla Skif delivery × VotZ timbre).  
+Marking a line **Good** does **not** move it here and does **not** replace the approved VotZ take. Experimental stays empty until mesh probes exist; then those sids appear under the **Experimental** tab only.

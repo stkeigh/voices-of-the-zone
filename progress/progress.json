@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:15:03Z",
-  "generated_local": "2026-12-15 03:15 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:17:29Z",
+  "generated_local": "2026-12-15 03:17 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2107,
+  "spoken_wav_count": 2127,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 775,
-      "pending": 2244,
+      "ready": 794,
+      "pending": 2225,
       "keep_uk": 73,
-      "pct": 25.7,
+      "pct": 26.3,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,24 +30,24 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 775,
-          "pending": 2244,
+          "ready": 794,
+          "pending": 2225,
           "keep_uk": 73,
-          "pct": 25.7,
+          "pct": 26.3,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
             {
-              "sid": "15551",
-              "en_text": "Skif."
+              "sid": "55282",
+              "en_text": "We?"
             },
             {
-              "sid": "54560",
-              "en_text": "Easy now. I’m already leaving."
+              "sid": "53391",
+              "en_text": "He didn't pay me for the deal."
             },
             {
-              "sid": "53439",
-              "en_text": "He asked to show you this. You recognize it?"
+              "sid": "15523",
+              "en_text": "What kind of artifact? How could it help you?"
             },
             {
               "sid": "51566",
@@ -5398,35 +5398,35 @@
             },
             {
               "sid": "48567",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "They say you worked with Nimble. I’m looking for him.",
               "uk_text": "Кажуть, ти працював зі Шустрим. Я його шукаю."
             },
             {
               "sid": "48569",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What are you hunting here?",
               "uk_text": "Кого тут вистежуєш?"
             },
             {
               "sid": "48574",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Can you give me the coordinates to the cave? I’ll try looking for him.",
               "uk_text": "Ти даси координати печери? Спробую знайти його."
             },
             {
               "sid": "48577",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What?",
               "uk_text": "Що?"
             },
             {
               "sid": "48579",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So what kind of job were you working on with Nimble?",
               "uk_text": "Так, а що ви мали робити з Шустрим?"
@@ -6203,7 +6203,7 @@
             },
             {
               "sid": "49769",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "He’s dead. He lost his shit and shot everybody at Echo Station.",
               "uk_text": "Мертвий. Йому мізки геть поплавило — перестріляв усіх на станції «Ехо»."
@@ -9388,7 +9388,7 @@
             },
             {
               "sid": "55282",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "We?",
               "uk_text": "Ми?"
@@ -9409,7 +9409,7 @@
             },
             {
               "sid": "55297",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remind me again, what is the Wish Granter?",
               "uk_text": "Нагадай, що таке цей Виконавець бажань?"
@@ -9815,56 +9815,56 @@
             },
             {
               "sid": "55945",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How do I get to Clear Sky?",
               "uk_text": "Як мені потрапити на базу «Чистого неба»?"
             },
             {
               "sid": "55947",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Maybe I should have just shot you after all...",
               "uk_text": "Мабуть, треба було тебе застрелити…"
             },
             {
               "sid": "55953",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why did you start working with Faust?",
               "uk_text": "Чому ти став працювати з Фаустом?"
             },
             {
               "sid": "55956",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What is Clear Sky, anyway?",
               "uk_text": "Що це взагалі таке? Те «Чисте небо»."
             },
             {
               "sid": "55961",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. You’re free to go.",
               "uk_text": "Усе. Можеш іти."
             },
             {
               "sid": "55965",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How do those beacons work?",
               "uk_text": "Як працюють ці маячки?"
             },
             {
               "sid": "55969",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And who is this Kalancha?",
               "uk_text": "А хто такий той Каланча?"
             },
             {
               "sid": "55973",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So what happened at the Clear Sky base?",
               "uk_text": "А що сталося на «Чистому небі»?"
@@ -9892,7 +9892,7 @@
             },
             {
               "sid": "55996",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I see, every bastard in the Zone knows who you are.",
               "uk_text": "Я бачу, тебе кожен собака в Зоні знає."
@@ -9955,7 +9955,7 @@
             },
             {
               "sid": "56184",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for a guide to Clear Sky.",
               "uk_text": "Мені потрібен провідник на «Чисте небо»."
@@ -9990,7 +9990,7 @@
             },
             {
               "sid": "56212",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why do you have a Snork gas mask on your shoulder?",
               "uk_text": "Нащо тобі ця прикраса на плечі?"

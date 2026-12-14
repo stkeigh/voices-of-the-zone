@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T19:07:34Z",
-  "generated_local": "2026-12-15 05:07 Australia/Brisbane",
+  "generated_at": "2026-12-14T19:09:25Z",
+  "generated_local": "2026-12-15 05:09 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2710,
+  "spoken_wav_count": 2727,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1377,
-      "pending": 1642,
+      "ready": 1394,
+      "pending": 1625,
       "keep_uk": 73,
-      "pct": 45.6,
+      "pct": 46.2,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1377,
-          "pending": 1642,
+          "ready": 1394,
+          "pending": 1625,
           "keep_uk": 73,
-          "pct": 45.6,
+          "pct": 46.2,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "54555",
-              "en_text": "Easy now. I’m already leaving."
+              "sid": "54010",
+              "en_text": "Here’s your shipment, take it."
             },
             {
-              "sid": "67438",
-              "en_text": "No one sent me. Guess today’s your lucky day."
+              "sid": "57430",
+              "en_text": "What, are you feeling sorry for this monster?"
             },
             {
               "sid": "51566",
@@ -14050,21 +14050,21 @@
             },
             {
               "sid": "64574",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Then what brings you here, man?",
               "uk_text": "А що ти взагалі тут робиш?"
             },
             {
               "sid": "64581",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What happened after the Second Emission?",
               "uk_text": "Хто такий цей Йога?"
             },
             {
               "sid": "64589",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who is this Yoga guy?",
               "uk_text": "А що сталося після Надвикиду?"
@@ -18999,70 +18999,70 @@
             },
             {
               "sid": "73037",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What special missions do you have?",
               "uk_text": "Які у вас спецзамовлення?"
             },
             {
               "sid": "73054",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hello, stalker.",
               "uk_text": "Може, іншим разом."
             },
             {
               "sid": "73056",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Didn't gather everything we needed. Will come back later.",
               "uk_text": "Не встиг зібрати все, що треба. Повернуся пізніше."
             },
             {
               "sid": "73058",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I can't do this special order.",
               "uk_text": "Я не зможу це виконати."
             },
             {
               "sid": "73060",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got everything you need.",
               "uk_text": "Приніс усе, що треба."
             },
             {
               "sid": "73096",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Researchers don't happen to need any mutant parts, do they?",
               "uk_text": "Вченим випадково не потрібні частини мутантів?"
             },
             {
               "sid": "73166",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Order's ready.",
               "uk_text": "Замовлення виконане."
             },
             {
               "sid": "73168",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here are your mutant bits.",
               "uk_text": "Ось частини мутантів."
             },
             {
               "sid": "73408",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "In the Zone now everybody hunting mutant parts? Even newbies?",
               "uk_text": "У Зоні тепер усі за частинами мутантів полюють? Навіть новачки?"
             },
             {
               "sid": "73411",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Don't you get grossed out by all those mutant parts?",
               "uk_text": "Шматки мутантів, брати не гидуєте?"
@@ -19083,14 +19083,14 @@
             },
             {
               "sid": "73420",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s the point of needing mutant parts?",
               "uk_text": "Навіщо вам знадобилися частини мутантів?"
             },
             {
               "sid": "73423",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You're trading gear, so what do you need those mutant bits for?",
               "uk_text": "Ти ж захистом торгуєш, нащо тобі шматки мутантів?"
@@ -19104,14 +19104,14 @@
             },
             {
               "sid": "73475",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "In progress. Need a bit more time.",
               "uk_text": "У процесі. Скоро закінчу."
             },
             {
               "sid": "73477",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm working on it.",
               "uk_text": "Працюю над цим."

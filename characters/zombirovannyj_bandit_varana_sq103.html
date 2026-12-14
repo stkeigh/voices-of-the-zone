@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="../assets/zone.css">
 <script defer src="../assets/site.js"></script>
 </head>
-<body class="zone">
+<body class="zone" data-speaker="zombirovannyj_bandit_varana_sq103">
 <div class="fog" aria-hidden="true"></div>
 <div class="shell">
 
@@ -20,6 +20,7 @@
   <nav aria-label="Primary"><a href="../index.html">Briefing</a><a href="../characters.html" class="active" aria-current="page">Characters</a><a href="../progress/index.html">Samples</a><a href="../voice-guide.html">Voice guide</a><a href="../field-notes.html">Field notes</a></nav>
 </header>
 <main id="main">
+<script type="application/json" id="line-reviews-seed">{"speaker_id": "zombirovannyj_bandit_varana_sq103", "updated": null, "lines": {}}</script>
 <section class="page-hero">
   <div class="hero-bg" role="img" aria-label="Zone landscape"></div>
   <div class="hero-inner">
@@ -57,7 +58,7 @@
 </section>
 <section class="section section-wide" aria-labelledby="lines-h" id="line-inventory">
   <h2 id="lines-h">Line inventory</h2>
-  <p class="sub">Defaults to <b>ready for review</b>. Each row compares <b>Ukrainian</b> original, <b>English (vanilla)</b>, and <b>Voices of the Zone</b> (text + audio). Open this page from a local clone of the listen repo so the MP3s load.</p>
+  <p class="sub">Defaults to <b>ready for review</b>. Each row compares <b>Ukrainian</b> original, <b>English (vanilla)</b>, and <b>Voices of the Zone</b> (text + audio). Open this page from a local clone of the listen repo so the MP3s load. Ear-review marks (Good / Needs redo) unlock with your passphrase — everyone else sees read-only badges only.</p>
   <div class="list-chrome" id="list-chrome">
     <div class="list-chrome-inner">
       <div class="tabs" id="line-tabs" role="tablist" aria-label="Filter lines by status">
@@ -75,10 +76,25 @@
         <input class="list-vol-range" id="list-volume" type="range" min="0" max="1" step="0.05" value="1" aria-label="Master volume">
       </div>
     </div>
+    <div class="review-chrome" id="review-chrome">
+      <div class="tabs review-tabs" id="review-tabs" role="tablist" aria-label="Filter by ear-review verdict">
+        <button type="button" role="tab" data-review-filter="any" aria-selected="true">Any mark</button>
+        <button type="button" role="tab" data-review-filter="none" aria-selected="false">Unmarked</button>
+        <button type="button" role="tab" data-review-filter="good" aria-selected="false">Good</button>
+        <button type="button" role="tab" data-review-filter="redo" aria-selected="false">Needs redo</button>
+      </div>
+      <div class="review-actions">
+        <span class="review-lock-state" id="review-lock-state">Review locked</span>
+        <button type="button" class="btn ghost" id="review-unlock">Unlock review</button>
+        <button type="button" class="btn ghost" id="review-lock" hidden>Lock</button>
+        <button type="button" class="btn" id="review-download" hidden>Download reviews.json</button>
+        <span class="review-save-meta" id="review-save-meta" aria-live="polite"></span>
+      </div>
+    </div>
   </div>
   <p class="filter-meta" id="line-count" aria-live="polite"></p>
-  <table class="lines lines-compare" id="line-table"><thead><tr><th scope="col">sid</th><th scope="col">status</th><th scope="col">compare</th></tr></thead>
-  <tbody><tr class="pending"><td>86750</td><td>pending</td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Я все... Я розповів...</div><span class="line-player-empty" aria-hidden="true">—</span></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">I told… told you everything.</div><span class="line-player-empty" aria-hidden="true">—</span></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">I told… told you everything.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending"><td>86751</td><td>pending</td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Відпустіть... Будь ласка. Мене... Більше не знаю...</div><span class="line-player-empty" aria-hidden="true">—</span></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Let me go… Please. I… Don&#x27;t know any more…</div><span class="line-player-empty" aria-hidden="true">—</span></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Let me go… Please. I… Don&#x27;t know any more…</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr></tbody></table>
+  <table class="lines lines-compare" id="line-table"><thead><tr><th scope="col">sid</th><th scope="col">status</th><th scope="col">ear review</th><th scope="col">compare</th></tr></thead>
+  <tbody><tr class="pending" data-sid="86750" data-verdict="none"><td>86750</td><td>pending</td><td class="line-review" data-sid="86750"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 86750"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 86750"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Я все... Я розповів...</div><span class="line-player-empty" aria-hidden="true">—</span></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">I told… told you everything.</div><span class="line-player-empty" aria-hidden="true">—</span></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">I told… told you everything.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="86751" data-verdict="none"><td>86751</td><td>pending</td><td class="line-review" data-sid="86751"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 86751"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 86751"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Відпустіть... Будь ласка. Мене... Більше не знаю...</div><span class="line-player-empty" aria-hidden="true">—</span></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Let me go… Please. I… Don&#x27;t know any more…</div><span class="line-player-empty" aria-hidden="true">—</span></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Let me go… Please. I… Don&#x27;t know any more…</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr></tbody></table>
 </section>
 <section class="section">
   <h2>Continue</h2>
@@ -90,7 +106,7 @@
 
 <footer class="site-foot" role="contentinfo">
   Private archive · Spoken wavs on disk: 3061 ·
-  Updated <span id="gen">2026-12-14 17:53 Australia/Brisbane</span>
+  Updated <span id="gen">2026-12-14 22:58 Australia/Brisbane</span>
   · Samples play from embedded audio · Vanilla paks untouched
 </footer>
 </div>

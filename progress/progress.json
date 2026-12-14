@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T14:45:08Z",
-  "generated_local": "2026-12-15 00:45 Australia/Brisbane",
+  "generated_at": "2026-12-14T14:46:07Z",
+  "generated_local": "2026-12-15 00:46 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1377,
+  "spoken_wav_count": 1383,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 50,
-      "pending": 2969,
+      "ready": 56,
+      "pending": 2963,
       "keep_uk": 73,
-      "pct": 1.7,
+      "pct": 1.9,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 50,
-          "pending": 2969,
+          "ready": 56,
+          "pending": 2963,
           "keep_uk": 73,
-          "pct": 1.7,
+          "pct": 1.9,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Nope."
             },
             {
-              "sid": "65655",
-              "en_text": "What the fuck happened here?"
+              "sid": "37161",
+              "en_text": "It’s none of your business."
             },
             {
-              "sid": "37169",
-              "en_text": "Do you help everybody? Or am I somehow special?"
+              "sid": "65659",
+              "en_text": "Time to plant the Scanner and get out of here."
             },
             {
               "sid": "37158",
@@ -225,7 +225,7 @@
             },
             {
               "sid": "15523",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kind of artifact? How could it help you?",
               "uk_text": "Що за артефакт? Як він допоможе?"
@@ -267,21 +267,21 @@
             },
             {
               "sid": "17089",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kind of cave?",
               "uk_text": "У печері? А що там?"
             },
             {
               "sid": "17091",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "But it has to be me that goes there. Not you.",
               "uk_text": "Але йду туди я, а не ти?"
             },
             {
               "sid": "17111",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay. No more questions.",
               "uk_text": "Ясно. Більше питань нема."
@@ -1345,7 +1345,7 @@
             },
             {
               "sid": "36507",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Squint. You know that name?",
               "uk_text": "Косий. Тобі знайоме це ім'я?"
@@ -2661,7 +2661,7 @@
             },
             {
               "sid": "43175",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So, do you know where I might be able to find him?",
               "uk_text": "То де його шукати, знаєш?"

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:34:30Z",
-  "generated_local": "2026-12-15 02:34 Australia/Brisbane",
+  "generated_at": "2026-12-14T16:41:04Z",
+  "generated_local": "2026-12-15 02:41 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1902,
+  "spoken_wav_count": 1927,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 571,
-      "pending": 2448,
+      "ready": 596,
+      "pending": 2423,
       "keep_uk": 73,
-      "pct": 18.9,
+      "pct": 19.7,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 571,
-          "pending": 2448,
+          "ready": 596,
+          "pending": 2423,
           "keep_uk": 73,
-          "pct": 18.9,
+          "pct": 19.7,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Skif."
             },
             {
-              "sid": "86724",
-              "en_text": "I'm hearing. What have to do?"
+              "sid": "40567",
+              "en_text": "Enough chitchat. I need to go."
             },
             {
-              "sid": "15523",
-              "en_text": "What kind of artifact? How could it help you?"
+              "sid": "49458",
+              "en_text": "What’s going to happen to the Slag Heap now?"
             },
             {
               "sid": "51566",
@@ -8429,98 +8429,98 @@
             },
             {
               "sid": "53301",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sounds easy enough. I’m in.",
               "uk_text": "Звучить просто. Я в ділі."
             },
             {
               "sid": "53304",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How often do you get jobs like this?",
               "uk_text": "І як часто такими справами займаєшся?"
             },
             {
               "sid": "53307",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who's the meet organized for?",
               "uk_text": "Кому організовуєте зустріч?"
             },
             {
               "sid": "53310",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm still busy right now.",
               "uk_text": "Поки не до цього."
             },
             {
               "sid": "53312",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What did you need my help with again?",
               "uk_text": "Нагадай, з чим потрібна допомога?"
             },
             {
               "sid": "53314",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay. Consider it done.",
               "uk_text": "Так, буде зроблено."
             },
             {
               "sid": "53315",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Still need help?",
               "uk_text": "Ще потрібна допомога?"
             },
             {
               "sid": "53338",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Maybe we can work something out?",
               "uk_text": "Може, якось домовимося?"
             },
             {
               "sid": "53339",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What if I don’t want to do what you say?",
               "uk_text": "А якщо я не хочу по-вашому?"
             },
             {
               "sid": "53345",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don't need problems. Take everything.",
               "uk_text": "Мені проблеми не потрібні. Забирайте все."
             },
             {
               "sid": "53351",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tired, are you? I'll help you lay low!",
               "uk_text": "Набридло стояти? Значить, будете лежати!"
             },
             {
               "sid": "53370",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Where are you thinking to run?",
               "uk_text": "Куди думаєш бігти?"
             },
             {
               "sid": "53373",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You can't keep running forever. Sooner or later, you'll have to answer for your actions.",
               "uk_text": "Ти не зможеш бігати вічно. Рано чи пізно доведеться відповідати."
             },
             {
               "sid": "53375",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Aren't you afraid Akopyan will find you?",
               "uk_text": "А що Акопян тебе знайде, не боїся?"
@@ -8541,28 +8541,28 @@
             },
             {
               "sid": "53385",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "As a bartender, you might be privy to the local stalkers' secrets. Do you happen to know about Zakhar Babay’s weaknesses?",
               "uk_text": "Як бармен, ти міг чути секрети місцевих сталкерів. Знаєш слабке місце Захара Бабая?"
             },
             {
               "sid": "53387",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Maybe some coupons can refresh your memory?",
               "uk_text": "Може, купони освіжать пам'ять?"
             },
             {
               "sid": "53389",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "He tricks stalkers with work under cover. He should get punished.",
               "uk_text": "Він під виглядом роботи заманює сталкерів у пастку. Незавадило б його покарати."
             },
             {
               "sid": "53391",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "He didn't pay me for the deal.",
               "uk_text": "Він не заплатив мені за угоду."
@@ -8646,49 +8646,49 @@
             },
             {
               "sid": "53437",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sending greetings from David Akopyan.",
               "uk_text": "Передаю привіт від Давида Акопяна."
             },
             {
               "sid": "53439",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "He asked to show you this. You recognize it?",
               "uk_text": "А ще він просив показати тобі це. Знайома річ?"
             },
             {
               "sid": "53443",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let's go.",
               "uk_text": "Можемо вирушати."
             },
             {
               "sid": "53445",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "First you have to be prepared before we go.",
               "uk_text": "Перш ніж іти, треба підготуватися."
             },
             {
               "sid": "53447",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Didn't expect me to escape your trap alive, did you?",
               "uk_text": "Не чекав, що я виберуся живим із засідки?"
             },
             {
               "sid": "53452",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You promised to pay for the job, but I'm not seeing no coupons.",
               "uk_text": "Ти обіцяв оплатити роботу. Щось не бачу купонів."
             },
             {
               "sid": "53454",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Now I know about your game. Take your cut, or I spill the beans to everyone about your 'jobs'.",
               "uk_text": "Тепер я знаю про твою схему. Або бери в долю, або я розповім всім про твої вигадки."

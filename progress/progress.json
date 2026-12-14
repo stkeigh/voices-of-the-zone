@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T19:17:25Z",
-  "generated_local": "2026-12-15 05:17 Australia/Brisbane",
+  "generated_at": "2026-12-14T19:19:46Z",
+  "generated_local": "2026-12-15 05:19 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2778,
+  "spoken_wav_count": 2802,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1445,
-      "pending": 1574,
+      "ready": 1469,
+      "pending": 1550,
       "keep_uk": 73,
-      "pct": 47.9,
+      "pct": 48.7,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1445,
-          "pending": 1574,
+          "ready": 1469,
+          "pending": 1550,
           "keep_uk": 73,
-          "pct": 47.9,
+          "pct": 48.7,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,8 +42,8 @@
               "en_text": "We?"
             },
             {
-              "sid": "54560",
-              "en_text": "Easy now. I’m already leaving."
+              "sid": "54010",
+              "en_text": "Here’s your shipment, take it."
             },
             {
               "sid": "51516",
@@ -771,49 +771,49 @@
             },
             {
               "sid": "29086",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right, I’ll help.",
               "uk_text": "Добре, допоможу."
             },
             {
               "sid": "29088",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why don’t you get him out on your own? He’s your friend, right?",
               "uk_text": "Сам-то чого не витягнеш? Він же твій друг."
             },
             {
               "sid": "29090",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sounds like a trap.",
               "uk_text": "Якось... пасткою тхне."
             },
             {
               "sid": "29092",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No, go ask someone else.",
               "uk_text": "Давай краще хтось інший."
             },
             {
               "sid": "29099",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here you go. May he rest in peace.",
               "uk_text": "Тримай. Земля йому пухом."
             },
             {
               "sid": "29101",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What about my payment?",
               "uk_text": "А що стосовно оплати?"
             },
             {
               "sid": "29104",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let’s do it, but you’re buying.",
               "uk_text": "Давай пом'янемо, але стопарик ти виставляєш."
@@ -5027,14 +5027,14 @@
             },
             {
               "sid": "48139",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What happened to you?",
               "uk_text": "Що з тобою сталось?"
             },
             {
               "sid": "48140",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Need a little hair of the dog? You reek of booze.",
               "uk_text": "Допомогти похмелитися? Від тебе й так перегаром несе."
@@ -5055,14 +5055,14 @@
             },
             {
               "sid": "48148",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here, have some vodka.",
               "uk_text": "Ось, бери горілку."
             },
             {
               "sid": "48149",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got a scientific medkit. It’ll flush those radionuclides out in no time.",
               "uk_text": "Бери наукову аптечку: вона виведе радіонукліди."
@@ -6532,21 +6532,21 @@
             },
             {
               "sid": "50461",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got it, I’m in.",
               "uk_text": "Гаразд, я в ділі."
             },
             {
               "sid": "50465",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What are the bandits looking for here?",
               "uk_text": "Що тут роблять бандити?"
             },
             {
               "sid": "50468",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I think I’ll pass. Got enough on my plate right now.",
               "uk_text": "Та, мабуть, пропущу веселощі. Своїх справ по горло."
@@ -6567,28 +6567,28 @@
             },
             {
               "sid": "50484",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Radio was happy to help. Good job we did this.",
               "uk_text": "Радий був допомогти. Добре діло зробили."
             },
             {
               "sid": "50487",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I took a risk here. Give me some extra pay.",
               "uk_text": "Мені довелось ризикувати. Накидуй зверху."
             },
             {
               "sid": "50527",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, that was them. They got what they deserved.",
               "uk_text": "Так, це був я. Вони самі напросились."
             },
             {
               "sid": "50530",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You won’t be seeing them again. They're all dead.",
               "uk_text": "І не почуєш. Тепер там самі трупи."
@@ -6623,7 +6623,7 @@
             },
             {
               "sid": "50632",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who’s that Pashko?",
               "uk_text": "Що за Пашка?"
@@ -7001,35 +7001,35 @@
             },
             {
               "sid": "51427",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What mission are you talking about?",
               "uk_text": "Про яке завдання ти говориш?"
             },
             {
               "sid": "51431",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about Zulu.",
               "uk_text": "Розкажи про Зулуса."
             },
             {
               "sid": "51435",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Look… I found your friend. He’s dead. I’m sorry.",
               "uk_text": "Я знайшов твого друга. Мені шкода, але його вже немає серед живих."
             },
             {
               "sid": "51440",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A little reward goes a long way…",
               "uk_text": "Взагалі-то, за порятунок купонами дякують."
             },
             {
               "sid": "51442",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So long, soldier. Take care.",
               "uk_text": "Бувай, боєць. Бережи себе."

@@ -58,11 +58,13 @@
 </section>
 <section class="section section-wide" aria-labelledby="lines-h" id="line-inventory">
   <h2 id="lines-h">Line inventory</h2>
-  <p class="sub">Defaults to <b>ready for review</b>. Each row compares <b>Ukrainian</b> original, <b>English (vanilla)</b>, and <b>Voices of the Zone</b> (text + audio). Open this page from a local clone of the listen repo so the MP3s load. Ear-review marks (Good / Needs redo) unlock with your passphrase — everyone else sees read-only badges only.</p>
+  <p class="sub">Defaults to the <b>ready</b> queue (synthesized, not yet marked Good). Marking <b>Good</b> moves a line into <b>Experimental</b> — approved takes held as the probe set for a future vanilla-Skif delivery × VotZ-timbre mesh (not built yet). <b>Needs redo</b> has its own list. Compare: Ukrainian / English (vanilla) / Voices of the Zone. Unlock ear-review with your passphrase — everyone else sees read-only badges.</p>
   <div class="list-chrome" id="list-chrome">
     <div class="list-chrome-inner">
       <div class="tabs" id="line-tabs" role="tablist" aria-label="Filter lines by status">
-        <button type="button" role="tab" data-filter="ready" aria-selected="true">Ready for review (0)</button>
+        <button type="button" role="tab" data-filter="ready" aria-selected="true">Ready (0)</button>
+        <button type="button" role="tab" data-filter="good" aria-selected="false">Experimental (0)</button>
+        <button type="button" role="tab" data-filter="redo" aria-selected="false">Needs redo (0)</button>
         <button type="button" role="tab" data-filter="pending" aria-selected="false">Pending (1)</button>
         <button type="button" role="tab" data-filter="keep_uk" aria-selected="false">Keep UA (0)</button>
         <button type="button" role="tab" data-filter="all" aria-selected="false">All (1)</button>
@@ -77,12 +79,6 @@
       </div>
     </div>
     <div class="review-chrome" id="review-chrome">
-      <div class="tabs review-tabs" id="review-tabs" role="tablist" aria-label="Filter by ear-review verdict">
-        <button type="button" role="tab" data-review-filter="any" aria-selected="true">Any mark</button>
-        <button type="button" role="tab" data-review-filter="none" aria-selected="false">Unmarked</button>
-        <button type="button" role="tab" data-review-filter="good" aria-selected="false">Good</button>
-        <button type="button" role="tab" data-review-filter="redo" aria-selected="false">Needs redo</button>
-      </div>
       <div class="review-actions">
         <span class="review-lock-state" id="review-lock-state">Review locked</span>
         <button type="button" class="btn ghost" id="review-unlock">Unlock review</button>
@@ -106,7 +102,7 @@
 
 <footer class="site-foot" role="contentinfo">
   Private archive · Spoken wavs on disk: 3061 ·
-  Updated <span id="gen">2026-12-14 22:58 Australia/Brisbane</span>
+  Updated <span id="gen">2026-12-14 23:33 Australia/Brisbane</span>
   · Samples play from embedded audio · Vanilla paks untouched
 </footer>
 </div>

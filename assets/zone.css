@@ -728,11 +728,11 @@ a:hover {
   font-size: 0.72rem;
   color: var(--fog-dim);
 }
-.review-tabs button[data-review-filter="good"][aria-selected="true"] {
+.tabs button[data-filter="good"][aria-selected="true"] {
   background: #8faf6a;
   border-color: #8faf6a;
 }
-.review-tabs button[data-review-filter="redo"][aria-selected="true"] {
+.tabs button[data-filter="redo"][aria-selected="true"] {
   background: #c47a4a;
   border-color: #c47a4a;
   color: #12160f;

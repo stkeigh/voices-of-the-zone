@@ -97,6 +97,7 @@ Captured 2026-12-14 (Australia/Brisbane). Intent only; current ship is still ful
 - Marks save in the browser; **Download reviews.json** → drop into `reviews/{speaker}.json` (e.g. `pc.json`) then rebuild/push.
 - Line tabs: **Ready** · **Good** (approved VotZ — kept) · **Experimental** (parallel upgrades only; empty until mesh exists) · **Needs redo** · Pending · Keep UA · All.
 - Marking Good does **not** replace the take and does **not** move it into Experimental.
+- After regenerating audio: unlock → **Clear Needs redo** drops redo marks + comments (Good stays) so you can re-listen and mark Good / redo again.
 - **Experimental mesh (idea, not built):** try vanilla Skif *delivery/timing* × VotZ *timbre* on Good sids; store results in `reviews/{speaker}.experimental.json` + audio beside Good for A/B — never overwrite Good/Spoken.
 
 ## Playing audio from GitHub

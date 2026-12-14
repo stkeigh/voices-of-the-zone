@@ -181,6 +181,7 @@
     var unlockBtn = document.getElementById("review-unlock");
     var lockBtn = document.getElementById("review-lock");
     var downloadBtn = document.getElementById("review-download");
+    var clearRedoBtn = document.getElementById("review-clear-redo");
     var lockState = document.getElementById("review-lock-state");
     var saveMeta = document.getElementById("review-save-meta");
     var storageKey = "votz-reviews:" + speaker;
@@ -316,6 +317,7 @@
       if (unlockBtn) unlockBtn.hidden = unlocked;
       if (lockBtn) lockBtn.hidden = !unlocked;
       if (downloadBtn) downloadBtn.hidden = !unlocked;
+      if (clearRedoBtn) clearRedoBtn.hidden = !unlocked;
       table.querySelectorAll("tbody tr").forEach(syncRow);
       if (window.__votzRefreshLineFilters) window.__votzRefreshLineFilters();
       syncListChromeHeights();
@@ -403,6 +405,31 @@
         if (saveMeta) {
           saveMeta.textContent =
             "Downloaded — drop into github_listen/reviews/" + speaker + ".json then rebuild/push";
+        }
+      });
+    }
+    if (clearRedoBtn) {
+      clearRedoBtn.addEventListener("click", function () {
+        if (!unlocked) return;
+        var cleared = 0;
+        Object.keys(reviews.lines).forEach(function (sid) {
+          var row = reviews.lines[sid];
+          if (!row || (row.verdict || "").toLowerCase() !== "redo") return;
+          delete reviews.lines[sid];
+          cleared += 1;
+        });
+        persist();
+        table.querySelectorAll("tbody tr").forEach(syncRow);
+        if (window.__votzRefreshLineFilters) window.__votzRefreshLineFilters();
+        if (saveMeta) {
+          saveMeta.textContent =
+            cleared > 0
+              ? "Cleared " +
+                cleared +
+                " Needs redo mark" +
+                (cleared === 1 ? "" : "s") +
+                " (+ comments). Good kept."
+              : "No Needs redo marks to clear";
         }
       });
     }

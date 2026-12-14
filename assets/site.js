@@ -76,31 +76,62 @@
     if (!tabs || !table) return;
     var rows = Array.prototype.slice.call(table.querySelectorAll("tbody tr"));
     var buttons = Array.prototype.slice.call(tabs.querySelectorAll("[data-filter]"));
-    var reviewTabs = document.getElementById("review-tabs");
-    var reviewButtons = reviewTabs
-      ? Array.prototype.slice.call(reviewTabs.querySelectorAll("[data-review-filter]"))
-      : [];
     var statusFilter = "ready";
-    var reviewFilter = "any";
+
+    function rowMeta(tr) {
+      var status = tr.classList.contains("ready")
+        ? "ready"
+        : tr.classList.contains("pending")
+          ? "pending"
+          : tr.classList.contains("keep_uk")
+            ? "keep_uk"
+            : "other";
+      var verdict = (tr.getAttribute("data-verdict") || "none").toLowerCase();
+      if (verdict !== "good" && verdict !== "redo") verdict = "none";
+      return { status: status, verdict: verdict };
+    }
+
+    function updateTabCounts() {
+      var readyQ = 0;
+      var goodN = 0;
+      var redoN = 0;
+      var pendingN = 0;
+      var keepN = 0;
+      rows.forEach(function (tr) {
+        var m = rowMeta(tr);
+        if (m.verdict === "good") goodN += 1;
+        if (m.verdict === "redo") redoN += 1;
+        if (m.status === "ready" && m.verdict !== "good") readyQ += 1;
+        if (m.status === "pending") pendingN += 1;
+        if (m.status === "keep_uk") keepN += 1;
+      });
+      buttons.forEach(function (btn) {
+        var f = btn.getAttribute("data-filter");
+        if (f === "ready") btn.textContent = "Ready (" + readyQ + ")";
+        else if (f === "good") btn.textContent = "Experimental (" + goodN + ")";
+        else if (f === "redo") btn.textContent = "Needs redo (" + redoN + ")";
+        else if (f === "pending") btn.textContent = "Pending (" + pendingN + ")";
+        else if (f === "keep_uk") btn.textContent = "Keep UA (" + keepN + ")";
+        else if (f === "all") btn.textContent = "All (" + rows.length + ")";
+      });
+    }
+
+    function rowMatches(tr) {
+      var m = rowMeta(tr);
+      if (statusFilter === "all") return true;
+      if (statusFilter === "good") return m.verdict === "good";
+      if (statusFilter === "redo") return m.verdict === "redo";
+      if (statusFilter === "ready") {
+        // Synthesized queue: not yet approved. Redo stays here until fixed/approved.
+        return m.status === "ready" && m.verdict !== "good";
+      }
+      return m.status === statusFilter;
+    }
 
     function apply() {
       var shown = 0;
       rows.forEach(function (tr) {
-        var status = tr.classList.contains("ready")
-          ? "ready"
-          : tr.classList.contains("pending")
-            ? "pending"
-            : tr.classList.contains("keep_uk")
-              ? "keep_uk"
-              : "all";
-        var verdict = (tr.getAttribute("data-verdict") || "none").toLowerCase();
-        if (verdict !== "good" && verdict !== "redo") verdict = "none";
-        var statusOk = statusFilter === "all" || status === statusFilter;
-        var reviewOk =
-          reviewFilter === "any" ||
-          (reviewFilter === "none" && verdict === "none") ||
-          verdict === reviewFilter;
-        var match = statusOk && reviewOk;
+        var match = rowMatches(tr);
         tr.hidden = !match;
         if (match) shown += 1;
       });
@@ -108,12 +139,19 @@
         var on = btn.getAttribute("data-filter") === statusFilter;
         btn.setAttribute("aria-selected", on ? "true" : "false");
       });
-      reviewButtons.forEach(function (btn) {
-        var on = btn.getAttribute("data-review-filter") === reviewFilter;
-        btn.setAttribute("aria-selected", on ? "true" : "false");
-      });
+      updateTabCounts();
       var live = document.getElementById("line-count");
-      if (live) live.textContent = shown + " lines shown";
+      if (live) {
+        var label =
+          statusFilter === "good"
+            ? "in Experimental (marked Good)"
+            : statusFilter === "redo"
+              ? "Needs redo"
+              : statusFilter === "ready"
+                ? "in ready queue"
+                : "shown";
+        live.textContent = shown + " lines " + label;
+      }
     }
 
     tabs.addEventListener("click", function (e) {
@@ -122,14 +160,6 @@
       statusFilter = btn.getAttribute("data-filter");
       apply();
     });
-    if (reviewTabs) {
-      reviewTabs.addEventListener("click", function (e) {
-        var btn = e.target.closest("[data-review-filter]");
-        if (!btn) return;
-        reviewFilter = btn.getAttribute("data-review-filter");
-        apply();
-      });
-    }
 
     window.__votzRefreshLineFilters = apply;
     apply();

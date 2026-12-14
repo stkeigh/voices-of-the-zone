@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:16:44Z",
-  "generated_local": "2026-12-15 02:16 Australia/Brisbane",
+  "generated_at": "2026-12-14T16:19:56Z",
+  "generated_local": "2026-12-15 02:19 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1802,
+  "spoken_wav_count": 1827,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 472,
-      "pending": 2547,
+      "ready": 496,
+      "pending": 2523,
       "keep_uk": 73,
-      "pct": 15.6,
+      "pct": 16.4,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 472,
-          "pending": 2547,
+          "ready": 496,
+          "pending": 2523,
           "keep_uk": 73,
-          "pct": 15.6,
+          "pct": 16.4,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Skif."
             },
             {
-              "sid": "46025",
-              "en_text": "That’s none of your business."
+              "sid": "51682",
+              "en_text": "That's all I was looking for."
             },
             {
-              "sid": "15523",
-              "en_text": "What kind of artifact? How could it help you?"
+              "sid": "49458",
+              "en_text": "What’s going to happen to the Slag Heap now?"
             },
             {
               "sid": "51566",
@@ -1065,21 +1065,21 @@
             },
             {
               "sid": "34982",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got any work for me?",
               "uk_text": "Є для мене робота?"
             },
             {
               "sid": "34994",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I could try looking for your shipment.",
               "uk_text": "Я міг би пошукати твій вантаж."
             },
             {
               "sid": "34996",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kind of shipment are we talking about?",
               "uk_text": "Про який вантаж ми говоримо?"
@@ -1093,63 +1093,63 @@
             },
             {
               "sid": "35000",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t have time for this at the moment.",
               "uk_text": "Зараз в мене немає на це часу."
             },
             {
               "sid": "35002",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "About that missing shipment of yours — do you still need help recovering it?",
               "uk_text": "Щодо зниклого вантажу. Допомога все ще потрібна?"
             },
             {
               "sid": "35007",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’ll take the job.",
               "uk_text": "Гараз, я берусь за цю задачу."
             },
             {
               "sid": "35009",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That’s not the kind of job I’m looking for.",
               "uk_text": "Така робота мене не цікавить."
             },
             {
               "sid": "35011",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You wanted me to find that shipment your courier couldn’t deliver.",
               "uk_text": "Ти хотів, щоб я знайшов вантаж, який втратив курʼєр."
             },
             {
               "sid": "35015",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Guess I know who hired your courier. Everything’s on the PDA.",
               "uk_text": "Гадаю, що знаю, хто замовив напад на твого курʼєра. Все на цьому КПК."
             },
             {
               "sid": "35017",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your courier is dead. I found the body.",
               "uk_text": "Твій кур'єр загинув. Я знайшов його тіло."
             },
             {
               "sid": "35019",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got your goods. The job's done.",
               "uk_text": "Твій товар в мене. Роботу зроблено."
             },
             {
               "sid": "35021",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’ll get going.",
               "uk_text": "Гаразд. Пішов розбиратись далі."
@@ -2115,7 +2115,7 @@
             },
             {
               "sid": "40114",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remind me what we agreed on, okay?",
               "uk_text": "Нагадай на чому ми зійшлися?"
@@ -2143,21 +2143,21 @@
             },
             {
               "sid": "40220",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "This is where you talked to me on the radio.",
               "uk_text": "Це зі мною ти говорив по радіо."
             },
             {
               "sid": "40222",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Gonzo was already dead when I arrived. Just like everyone else in the house.",
               "uk_text": "Ґонзо був вже мертвий, коли я прийшов. Як і решта людей в будинку."
             },
             {
               "sid": "40228",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right, I have to go.",
               "uk_text": "Гаразд, я мушу йти."
@@ -2269,7 +2269,7 @@
             },
             {
               "sid": "40498",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A bunch of dead bodies.",
               "uk_text": "Купа мертвих тіл."
@@ -3760,7 +3760,7 @@
             },
             {
               "sid": "45556",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright. Give me the goods and the coordinates for Shah’s stash.",
               "uk_text": "Гаразд. Давай мені товар та координати схрону Шаха."
@@ -4138,14 +4138,14 @@
             },
             {
               "sid": "46173",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "If you want me to work with you — keep your tone down.",
               "uk_text": "Якщо хочеш, щоб я працював з тобою – стеж за базаром."
             },
             {
               "sid": "46175",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Whatever. I’ll just find a job somewhere else.",
               "uk_text": "Як скажеш. Пошукаю роботу в іншому місці."
@@ -4558,7 +4558,7 @@
             },
             {
               "sid": "47092",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t usually work for nothing.",
               "uk_text": "Я зазвичай не працюю за просто так."
@@ -19762,7 +19762,7 @@
             },
             {
               "sid": "86674",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don't have time for this. Good luck.",
               "uk_text": "Немає часу на це. Щасти."
@@ -19839,14 +19839,14 @@
             },
             {
               "sid": "86724",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm hearing. What have to do?",
               "uk_text": "Я слухаю. Що треба зробити?"
             },
             {
               "sid": "86730",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kind of cognitive distortions?",
               "uk_text": "Що за когнітивні викривлення?"

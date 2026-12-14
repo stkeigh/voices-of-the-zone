@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T15:08:16Z",
-  "generated_local": "2026-12-15 01:08 Australia/Brisbane",
+  "generated_at": "2026-12-14T15:09:32Z",
+  "generated_local": "2026-12-15 01:09 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1514,
+  "spoken_wav_count": 1527,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 185,
-      "pending": 2834,
+      "ready": 198,
+      "pending": 2821,
       "keep_uk": 73,
-      "pct": 6.1,
+      "pct": 6.6,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 185,
-          "pending": 2834,
+          "ready": 198,
+          "pending": 2821,
           "keep_uk": 73,
-          "pct": 6.1,
+          "pct": 6.6,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Nope."
             },
             {
-              "sid": "67408",
-              "en_text": "You mean Zhorik set you up?"
+              "sid": "65669",
+              "en_text": "I’ve already got a detector."
             },
             {
-              "sid": "43941",
-              "en_text": "Does Uncle Lyonya work for you or something?"
+              "sid": "15523",
+              "en_text": "What kind of artifact? How could it help you?"
             },
             {
               "sid": "3761",
@@ -1744,7 +1744,7 @@
             },
             {
               "sid": "39025",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t feel like running errands. Got anything good?",
               "uk_text": "Є для мене якась серйозна робота?"
@@ -1772,7 +1772,7 @@
             },
             {
               "sid": "39037",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry, Warlock, but I’m not concerned about your debtors.",
               "uk_text": "Вибачай, але твої боржники – не моя проблема."
@@ -1800,28 +1800,28 @@
             },
             {
               "sid": "39046",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I have bad news. Valik Lummox is dead.",
               "uk_text": "Погані новини. Валян мертвий."
             },
             {
               "sid": "39048",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here, take this. As payment for his debt.",
               "uk_text": "Ось, візьми на сплату боргу."
             },
             {
               "sid": "39050",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here, take this. As payment for his debt.",
               "uk_text": "Тримай, повертаю борг."
             },
             {
               "sid": "39051",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It’s not my fault you lend money to morons. He was begging to get himself shot.",
               "uk_text": "Не моя провина, що ти позичив такому ідіоту. Він сам на кулю наривався."
@@ -1856,49 +1856,49 @@
             },
             {
               "sid": "39081",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Pay up your debt to Warlock first. He promised me a cut.",
               "uk_text": "Ти спочатку з Мольфаром розрахуйся. Мені з цього відсоток обіцяний."
             },
             {
               "sid": "39085",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Looks like you owe money to half of the Zone.",
               "uk_text": "Схоже, ти половині Зони винен."
             },
             {
               "sid": "39088",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s going on in here?",
               "uk_text": "Що тут взагалі сталося?"
             },
             {
               "sid": "39117",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Easy there. I just want to talk.",
               "uk_text": "Спокійно. Я хочу поговорити."
             },
             {
               "sid": "39120",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Try it. I dare you.",
               "uk_text": "Тільки спробуй."
             },
             {
               "sid": "39123",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No need to shoot. I’m leaving.",
               "uk_text": "Не треба стріляти. Я йду."
             },
             {
               "sid": "39126",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "They want your stash. Just tell me where it is.",
               "uk_text": "Їм потрібен схрон. Просто скажи, де він."

@@ -4,7 +4,9 @@
 Code path: `v5_cosyvoice/speak_all.py` loads these rules as constants / rewrites.  
 When a line sounds wrong, use the **Symptom → check** table below before changing knobs.
 
-Last updated: 2026-12-14 ~01:45 Australia/Brisbane
+Last updated: 2026-12-15 ~00:40 Australia/Brisbane
+
+**Spoken baseline (Skif re-run):** Experimental `en_delivery_bias_v1` promoted — `EXAG≈0.46`, `SHORT_LINE_EXAG≈0.28`, `CFG≈0.37`, tighter EN cadence match, seed offset `+7777`. UA timbre lock unchanged.
 
 ---
 
@@ -82,7 +84,7 @@ Pitch rise/drop is **not** controllable in Chatterbox. We approximate with **gap
 | Sounds hesitant / stop-start | Gaps too long (2–4 s) | Lower period/question gaps; don’t pad topic-shift by default |
 | Question rise too sharp / cringy “me?” | Chatterbox exaggeration (expressiveness) | Redo with `redo_spoken_sids.py SID --exag-scale 0.5` (≈ half intensity). True pitch isn’t editable |
 | Lead-in junk: “Eh…”, “Uh…”, “Glow.” | Model false start; Whisper still may score content words OK | `leading_filler` / `score_take(..., hyp=)`; multi-seed until hyp is clean (`_tmp_redo_clean_starts.py` pattern) |
-| Short *Hello* thin / shouted / garbled | Default `EXAG 0.56` too hot for 1–2 word lines | Soft exag **≈ 0.28–0.40** (`SHORT_LINE_EXAG`); multi-seed; prefer **~0.5–0.85 s** active speech |
+| Short *Hello* thin / shouted / garbled | Default exag too hot for 1–2 word lines | Soft exag **≈ 0.28** (`SHORT_LINE_EXAG`); multi-seed; prefer **~0.5–0.85 s** active speech |
 | Whisper says correct text but take sounds bad | ASR ≠ quality | Ear-check; don’t keep on transcript alone |
 | Wrong accent / casting | EN speaker lock | Timbre must stay UA profile |
 | SIRCAA said as “sir-cah-ah” | Missing pronounce rewrite | Confirm `prep_english_text` → SIRCA; redo sid |
@@ -95,7 +97,7 @@ Preview finding (Skif `#273` *Hello.*): default exaggeration often produces a cl
 
 Rules:
 
-1. Use **softer exaggeration** (`SHORT_LINE_EXAG ≈ 0.34`, floor ~0.28) when `n_words ≤ 2`.
+1. Use **softer exaggeration** (`SHORT_LINE_EXAG ≈ 0.28`) when `n_words ≤ 2`.
 2. Prefer active speech in **~0.50–0.85 s** — under ~0.4 s usually sounds chopped.
 3. Reject lead-in fillers and false starts (`Glow.`, `Quakello?`, doubled `Hello. Hello.`).
 4. Sample **several seeds**; keep the best scored clean take — do not stop on the first ASR match.

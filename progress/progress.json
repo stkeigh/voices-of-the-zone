@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:13:41Z",
-  "generated_local": "2026-12-15 02:13 Australia/Brisbane",
+  "generated_at": "2026-12-14T16:15:48Z",
+  "generated_local": "2026-12-15 02:15 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1777,
+  "spoken_wav_count": 1795,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 447,
-      "pending": 2572,
+      "ready": 465,
+      "pending": 2554,
       "keep_uk": 73,
-      "pct": 14.8,
+      "pct": 15.4,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 447,
-          "pending": 2572,
+          "ready": 465,
+          "pending": 2554,
           "keep_uk": 73,
-          "pct": 14.8,
+          "pct": 15.4,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Skif."
             },
             {
-              "sid": "63551",
-              "en_text": "Thought about it. I’ll do it."
+              "sid": "46025",
+              "en_text": "That’s none of your business."
             },
             {
-              "sid": "44309",
-              "en_text": "Why did you kill Mastiff’s men in the tunnel?"
+              "sid": "17091",
+              "en_text": "But it has to be me that goes there. Not you."
             },
             {
               "sid": "51566",
@@ -981,63 +981,63 @@
             },
             {
               "sid": "32920",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Is there any work for me?",
               "uk_text": "Цікаве є що-небудь? Підзаробити хочу."
             },
             {
               "sid": "32968",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I gave it some thought, and I’m not doing it.",
               "uk_text": "Я подумав і вирішив, що не допоможу з завданням."
             },
             {
               "sid": "32970",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sure. Not interested.",
               "uk_text": "Точно. Мені нецікаво."
             },
             {
               "sid": "32972",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay, fine, I’ll do it.",
               "uk_text": "Я передумав. Зроблю."
             },
             {
               "sid": "32975",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll do it.",
               "uk_text": "Я займусь цим."
             },
             {
               "sid": "32977",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Are there any other options?",
               "uk_text": "А інші пропозиції будуть?"
             },
             {
               "sid": "33992",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you remember the artifact you asked for?",
               "uk_text": "Артефакт, який ти просив, пам'ятаєш?"
             },
             {
               "sid": "33994",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t have it yet.",
               "uk_text": "У мене його поки немає."
             },
             {
               "sid": "33996",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here’s your artifact.",
               "uk_text": "Ось твій артефакт."
@@ -1058,7 +1058,7 @@
             },
             {
               "sid": "34291",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No one else is trying to take your clients. Or poison them, for that matter.",
               "uk_text": "Більше ніхто не спробує забрати твоїх клієнтів. Чи отруїти."
@@ -3648,21 +3648,21 @@
             },
             {
               "sid": "45429",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "He doesn’t want to talk?",
               "uk_text": "Що, говорити не хоче?"
             },
             {
               "sid": "45433",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll talk to him anyway. See what I can do.",
               "uk_text": "Я все одно з ним поговорю. Пошукаю підхід."
             },
             {
               "sid": "45435",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How do I get into the Depot without being seen? I’ve got a couple of questions for Chornozem.",
               "uk_text": "Як потай потрапити в Депо? Хочу задати пару питань Чорнозему."
@@ -3690,7 +3690,7 @@
             },
             {
               "sid": "45449",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let’s get down to brass tacks.",
               "uk_text": "Давай до справи."
@@ -5097,7 +5097,7 @@
             },
             {
               "sid": "48205",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me how to sneak into the Depot without being seen — and we’re even.",
               "uk_text": "Скажеш, як потай в Депо потрапити — і ми квити."
@@ -13476,14 +13476,14 @@
             },
             {
               "sid": "63780",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That’s not what interests me.",
               "uk_text": "Це не те, що мені цікаво."
             },
             {
               "sid": "63782",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I took care of the kingpin.",
               "uk_text": "Я прибрав пахана."
@@ -13518,7 +13518,7 @@
             },
             {
               "sid": "63793",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here’s your package.",
               "uk_text": "Ось твоя посилка."

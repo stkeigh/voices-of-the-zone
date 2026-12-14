@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:30:41Z",
-  "generated_local": "2026-12-15 02:30 Australia/Brisbane",
+  "generated_at": "2026-12-14T16:33:24Z",
+  "generated_local": "2026-12-15 02:33 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1877,
+  "spoken_wav_count": 1892,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 546,
-      "pending": 2473,
+      "ready": 561,
+      "pending": 2458,
       "keep_uk": 73,
-      "pct": 18.1,
+      "pct": 18.6,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 546,
-          "pending": 2473,
+          "ready": 561,
+          "pending": 2458,
           "keep_uk": 73,
-          "pct": 18.1,
+          "pct": 18.6,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Skif."
             },
             {
-              "sid": "63780",
-              "en_text": "That’s not what interests me."
+              "sid": "86724",
+              "en_text": "I'm hearing. What have to do?"
             },
             {
-              "sid": "17091",
-              "en_text": "But it has to be me that goes there. Not you."
+              "sid": "35162",
+              "en_text": "Alright, I’ll do it. But no vodka as payment."
             },
             {
               "sid": "51566",
@@ -3116,70 +3116,70 @@
             },
             {
               "sid": "44814",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Misha and Grisha asked me to put some vodka in your stashes. It’s to protect you against radiation.",
               "uk_text": "Міша та Гріша попросили тобі горілку по схронах розкидати. Як захист від радіації."
             },
             {
               "sid": "44816",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Exploring the countryside.",
               "uk_text": "Досліджую околиці."
             },
             {
               "sid": "44818",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And there was a stash all on its own. Nice stuff, well hidden.",
               "uk_text": "Та схрон от собі знайшов. Речі непогані й закопані добре."
             },
             {
               "sid": "44824",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Doesn’t vodka cure radiation?",
               "uk_text": "А що, горілка не лікує від опромінення?"
             },
             {
               "sid": "44826",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Misha and Grisha asked me to deliver some vodka. The rest is none of my business.",
               "uk_text": "Мене просили передати горілку. Решта — не моє діло."
             },
             {
               "sid": "44834",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I got some. Here you go.",
               "uk_text": "Знайдеться. Тримай."
             },
             {
               "sid": "44838",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I have some vodka. It’s a normal way to protect yourself from radiation.",
               "uk_text": "Є горілка. Нормальний засіб, якщо не пити по-чорному."
             },
             {
               "sid": "44840",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry, but I don’t have any anti-rad on me.",
               "uk_text": "Вибач, але антираду немає."
             },
             {
               "sid": "44847",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It was Misha and Grisha who wanted to give you vodka.",
               "uk_text": "Моїх рук справа. Міша та Гріша тобі горілку передавали."
             },
             {
               "sid": "44849",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Misha and Grisha said you need anti-rad.",
               "uk_text": "Міша та Гріша сказали, що тобі антирад потрібен."
@@ -3214,14 +3214,14 @@
             },
             {
               "sid": "44874",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Panas wanted to venture further into the Zone. Are you okay?",
               "uk_text": "Панас наче хотів далі в Зону рушати. З ним все в порядку?"
             },
             {
               "sid": "44875",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve had enough fun. I’ve got other things to do.",
               "uk_text": "Вам і так весело. А у мене інші справи є."
@@ -8527,14 +8527,14 @@
             },
             {
               "sid": "53378",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright. He won’t bother us again.",
               "uk_text": "Так. Більше не заважатиме."
             },
             {
               "sid": "53382",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Zakhar survived.",
               "uk_text": "Бабай залишився живий."
@@ -8618,7 +8618,7 @@
             },
             {
               "sid": "53427",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What can you tell me about him?",
               "uk_text": "Що можеш про нього розказати?"

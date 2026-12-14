@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T14:53:55Z",
-  "generated_local": "2026-12-15 00:53 Australia/Brisbane",
+  "generated_at": "2026-12-14T14:56:08Z",
+  "generated_local": "2026-12-15 00:56 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1415,
+  "spoken_wav_count": 1427,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 88,
-      "pending": 2931,
+      "ready": 100,
+      "pending": 2919,
       "keep_uk": 73,
-      "pct": 2.9,
+      "pct": 3.3,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 88,
-          "pending": 2931,
+          "ready": 100,
+          "pending": 2919,
           "keep_uk": 73,
-          "pct": 2.9,
+          "pct": 3.3,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,16 +42,16 @@
               "en_text": "Nope."
             },
             {
-              "sid": "38689",
-              "en_text": "What exactly does a guide do?"
+              "sid": "49846",
+              "en_text": "What sensors did you mention?"
             },
             {
-              "sid": "65659",
-              "en_text": "Time to plant the Scanner and get out of here."
+              "sid": "45489",
+              "en_text": "I thought you were leaving the Zone immediately."
             },
             {
-              "sid": "37158",
-              "en_text": "I was attacked while on a job. Got hit in the head. When I woke up, I was in almost nothing but my birthday suit."
+              "sid": "3761",
+              "en_text": "They were attacked from behind. Three men, swift and professional. No insignia, one’s got a weird mask on his face. Next thing I knew, I was knocked out."
             }
           ],
           "lines": [
@@ -113,21 +113,21 @@
             },
             {
               "sid": "3760",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I was doing my job, and that’s when your men showed up. And then…",
               "uk_text": "Я виконував свою роботу. З'явилися ваші. І потім…"
             },
             {
               "sid": "3761",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "They were attacked from behind. Three men, swift and professional. No insignia, one’s got a weird mask on his face. Next thing I knew, I was knocked out.",
               "uk_text": "На них напали зі спини — швидко й чітко. Троє. На формі жодної символіки, в одного на обличчі дивна маска. Далі мене вирубили."
             },
             {
               "sid": "3766",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Ironclad proof, Captain. I feel like you’re trying to screw me. You don’t know where Solder is.",
               "uk_text": "Залізобетонні докази, капітане. Здається, ти просто не знаєш, де Припій, і намагаєшся мене кинути."
@@ -2374,14 +2374,14 @@
             },
             {
               "sid": "40661",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s this Sphere?",
               "uk_text": "Що ще за «Сфера»?"
             },
             {
               "sid": "40662",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s IPSF?",
               "uk_text": "Що таке МСОП?"
@@ -2395,14 +2395,14 @@
             },
             {
               "sid": "40667",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Perimeter security is keeping the Ward from questioning a witness?",
               "uk_text": "«Варту» не пускає до свідка якийсь там МСОП?"
             },
             {
               "sid": "40668",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Roger that. Guess I’m on my own then.",
               "uk_text": "Пробиватися так пробиватися."
@@ -2717,7 +2717,7 @@
             },
             {
               "sid": "43906",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found Squint. He’s at the mill over by Deaf Meadow.",
               "uk_text": "Я знайшов Косого. Він на млині біля Глухого лугу."
@@ -2731,7 +2731,7 @@
             },
             {
               "sid": "43910",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I wanted to talk about Squint.",
               "uk_text": "Я з приводу Косого."
@@ -3886,14 +3886,14 @@
             },
             {
               "sid": "45664",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That was the device I had on me. It was taken by the same strangers who attacked your men.",
               "uk_text": "Приладу, який я із собою мав. І який забрали ті ж невідомі, що напали на твоїх людей."
             },
             {
               "sid": "45665",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "He told me where to turn it on.",
               "uk_text": "Він давав указівки, де його вмикати."
@@ -3907,7 +3907,7 @@
             },
             {
               "sid": "45777",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Don’t you want to know what happened to Squint?",
               "uk_text": "А що сталося з Косим, тебе вже не цікавить?"

@@ -24,6 +24,8 @@
   --tap: 2.75rem;
   --content: 68rem;
   --prose: 40rem;
+  --nav-sticky: 3.35rem;
+  --list-chrome-h: 3.4rem;
 }
 
 *,
@@ -404,6 +406,10 @@ a:hover {
   max-width: var(--content);
   margin: 0 auto;
 }
+.section.section-wide {
+  max-width: none;
+  width: 100%;
+}
 .section h2 {
   font-family: var(--display);
   font-weight: 600;
@@ -678,11 +684,68 @@ a:hover {
   letter-spacing: 0.04em;
 }
 
+.list-chrome {
+  position: sticky;
+  top: var(--nav-sticky);
+  z-index: 28;
+  margin: 0 0 0.75rem;
+  padding: 0.55rem 0;
+  background: rgba(10, 12, 8, 0.94);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.28);
+}
+.list-chrome-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem 1.25rem;
+}
+.list-vol {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: var(--tap);
+  padding: 0.2rem 0.55rem;
+  border: 1px solid var(--line);
+  background: #0b0b0b;
+  color: #f2f2f2;
+}
+.list-vol-mute {
+  width: 1.5rem;
+  height: 1.5rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #f2f2f2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.list-vol-mute:hover { color: #fff; }
+.list-vol-label {
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--fog-dim);
+}
+.list-vol-range {
+  width: min(9rem, 28vw);
+  height: 0.3rem;
+  accent-color: #f2f2f2;
+  cursor: pointer;
+}
+
 .tabs {
   display: flex;
   flex-wrap: wrap;
   gap: 0.35rem;
   margin: 0 0 1rem;
+}
+.list-chrome .tabs {
+  margin: 0;
 }
 .tabs button {
   min-height: var(--tap);
@@ -826,9 +889,12 @@ table.lines th {
   font-weight: 400;
   font-size: 0.68rem;
   position: sticky;
-  top: 3.5rem;
+  top: calc(var(--nav-sticky) + var(--list-chrome-h));
   background: rgba(10, 12, 8, 0.95);
   z-index: 5;
+}
+.section-wide table.lines th {
+  top: calc(var(--nav-sticky) + var(--list-chrome-h));
 }
 table.lines td.listen {
   width: min(22rem, 42vw);
@@ -876,22 +942,21 @@ tr.pending td:nth-child(2) { color: var(--fog-dim); }
 tr.keep_uk td:nth-child(2) { color: #7a8470; }
 tr[hidden] { display: none; }
 
-/* Narrow list player — matches dark compact review control */
+/* Narrow list player — volume is on the sticky list chrome */
 .line-player {
   display: flex;
   align-items: center;
   gap: 0.4rem;
   height: 1.7rem;
-  padding: 0 0.35rem 0 0.2rem;
+  padding: 0 0.45rem 0 0.2rem;
   background: #0b0b0b;
   border: 1px solid #1c1c1c;
   color: #f2f2f2;
-  max-width: 22rem;
+  max-width: 100%;
   user-select: none;
 }
 .line-player audio { display: none; }
-.line-player .lp-play,
-.line-player .lp-mute {
+.line-player .lp-play {
   flex: 0 0 auto;
   width: 1.35rem;
   height: 1.35rem;
@@ -904,19 +969,12 @@ tr[hidden] { display: none; }
   justify-content: center;
   cursor: pointer;
 }
-.line-player .lp-play:hover,
-.line-player .lp-mute:hover {
+.line-player .lp-play:hover {
   color: #fff;
 }
 .line-player .lp-seek {
   flex: 1 1 auto;
   min-width: 3.5rem;
-  height: 0.28rem;
-  accent-color: #f2f2f2;
-  cursor: pointer;
-}
-.line-player .lp-vol {
-  flex: 0 0 3.2rem;
   height: 0.28rem;
   accent-color: #f2f2f2;
   cursor: pointer;

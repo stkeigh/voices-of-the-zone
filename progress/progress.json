@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:33:24Z",
-  "generated_local": "2026-12-15 02:33 Australia/Brisbane",
+  "generated_at": "2026-12-14T16:34:30Z",
+  "generated_local": "2026-12-15 02:34 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1892,
+  "spoken_wav_count": 1902,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 561,
-      "pending": 2458,
+      "ready": 571,
+      "pending": 2448,
       "keep_uk": 73,
-      "pct": 18.6,
+      "pct": 18.9,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 561,
-          "pending": 2458,
+          "ready": 571,
+          "pending": 2448,
           "keep_uk": 73,
-          "pct": 18.6,
+          "pct": 18.9,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -46,8 +46,8 @@
               "en_text": "I'm hearing. What have to do?"
             },
             {
-              "sid": "35162",
-              "en_text": "Alright, I’ll do it. But no vodka as payment."
+              "sid": "15523",
+              "en_text": "What kind of artifact? How could it help you?"
             },
             {
               "sid": "51566",
@@ -8569,49 +8569,49 @@
             },
             {
               "sid": "53403",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here, take it.",
               "uk_text": "Ось, тримай."
             },
             {
               "sid": "53405",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry, can’t help you with this.",
               "uk_text": "Вибач, не допоможу з цим."
             },
             {
               "sid": "53408",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Need a hand dealing with Babay?",
               "uk_text": "Допомогти розібратися з Бабаєм?"
             },
             {
               "sid": "53412",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let's go then. What's the plan?",
               "uk_text": "Припустимо, згоден. Який план?"
             },
             {
               "sid": "53419",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why am I solo? What'll you be doing?",
               "uk_text": "Чому самотужки? А ти чим будеш зайнятий?"
             },
             {
               "sid": "53422",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t want to talk to him.",
               "uk_text": "Не хочу із ним зв'язуватися."
             },
             {
               "sid": "53424",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So, what happened here, anyway?",
               "uk_text": "Що взагалі сталося?"
@@ -8625,21 +8625,21 @@
             },
             {
               "sid": "53431",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What was your plan for taking down Zakhar Babay?",
               "uk_text": "Який план по Бабаю?"
             },
             {
               "sid": "53433",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got it. I’ll do my best.",
               "uk_text": "Зрозумів. Зроблю."
             },
             {
               "sid": "53434",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Still need help with Zakhar Babay?",
               "uk_text": "З Бабаєм ще потрібна допомога?"

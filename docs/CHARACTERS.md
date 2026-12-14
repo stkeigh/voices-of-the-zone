@@ -11,6 +11,8 @@ We stopped the unbounded “speak everything” pass. Quality feedback is cleare
 | 3 | Named bandit-adjacent | `sram`, `bespredel`, … | After the generic pool |
 | later | Everyone else | — | After Skif + bandits are solid |
 
+**Later (bandit diaspora accents):** mix Russian / Ukrainian (VotZ) / Albanian–Balkan / some vanilla EN — English only; sticky accent at NPC creation. Full write-up: [PROJECT.md § Later](PROJECT.md#later-design-notes--not-building-yet).
+
 Machine list: [`../characters.json`](../characters.json).
 
 ## Skip rules (all characters)

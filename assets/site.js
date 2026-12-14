@@ -1,16 +1,36 @@
 /**
  * Voices of the Zone — light progressive enhancement.
  * Filter roster, tab line lists, sticky list chrome volume, announce counts.
+ * Owner-gated ear-review (Good / Needs redo + comment) on character pages.
  */
 (function () {
   "use strict";
 
   var VOL_KEY = "votz-list-volume";
   var MUTE_KEY = "votz-list-muted";
+  var REVIEW_UNLOCK_KEY = "votz-review-unlocked";
+  // SHA-256 of the owner passphrase (client gate only; private repo is the real wall).
+  var REVIEW_PASS_SHA256 =
+    "81f2f4c69f71e7a585dfa6963f0cd58a21def97ef3f28fe720f92bb74e8f334e";
 
   function ready(fn) {
     if (document.readyState !== "loading") fn();
     else document.addEventListener("DOMContentLoaded", fn);
+  }
+
+  function sha256Hex(text) {
+    if (!window.crypto || !window.crypto.subtle) {
+      return Promise.reject(new Error("Web Crypto unavailable"));
+    }
+    var data = new TextEncoder().encode(text);
+    return window.crypto.subtle.digest("SHA-256", data).then(function (buf) {
+      var bytes = new Uint8Array(buf);
+      var hex = "";
+      for (var i = 0; i < bytes.length; i++) {
+        hex += bytes[i].toString(16).padStart(2, "0");
+      }
+      return hex;
+    });
   }
 
   function filterRoster() {
@@ -56,8 +76,14 @@
     if (!tabs || !table) return;
     var rows = Array.prototype.slice.call(table.querySelectorAll("tbody tr"));
     var buttons = Array.prototype.slice.call(tabs.querySelectorAll("[data-filter]"));
+    var reviewTabs = document.getElementById("review-tabs");
+    var reviewButtons = reviewTabs
+      ? Array.prototype.slice.call(reviewTabs.querySelectorAll("[data-review-filter]"))
+      : [];
+    var statusFilter = "ready";
+    var reviewFilter = "any";
 
-    function apply(filter) {
+    function apply() {
       var shown = 0;
       rows.forEach(function (tr) {
         var status = tr.classList.contains("ready")
@@ -67,12 +93,23 @@
             : tr.classList.contains("keep_uk")
               ? "keep_uk"
               : "all";
-        var match = filter === "all" || status === filter;
+        var verdict = (tr.getAttribute("data-verdict") || "none").toLowerCase();
+        if (verdict !== "good" && verdict !== "redo") verdict = "none";
+        var statusOk = statusFilter === "all" || status === statusFilter;
+        var reviewOk =
+          reviewFilter === "any" ||
+          (reviewFilter === "none" && verdict === "none") ||
+          verdict === reviewFilter;
+        var match = statusOk && reviewOk;
         tr.hidden = !match;
         if (match) shown += 1;
       });
       buttons.forEach(function (btn) {
-        var on = btn.getAttribute("data-filter") === filter;
+        var on = btn.getAttribute("data-filter") === statusFilter;
+        btn.setAttribute("aria-selected", on ? "true" : "false");
+      });
+      reviewButtons.forEach(function (btn) {
+        var on = btn.getAttribute("data-review-filter") === reviewFilter;
         btn.setAttribute("aria-selected", on ? "true" : "false");
       });
       var live = document.getElementById("line-count");
@@ -82,10 +119,262 @@
     tabs.addEventListener("click", function (e) {
       var btn = e.target.closest("[data-filter]");
       if (!btn) return;
-      apply(btn.getAttribute("data-filter"));
+      statusFilter = btn.getAttribute("data-filter");
+      apply();
+    });
+    if (reviewTabs) {
+      reviewTabs.addEventListener("click", function (e) {
+        var btn = e.target.closest("[data-review-filter]");
+        if (!btn) return;
+        reviewFilter = btn.getAttribute("data-review-filter");
+        apply();
+      });
+    }
+
+    window.__votzRefreshLineFilters = apply;
+    apply();
+  }
+
+  function initLineReviews() {
+    var table = document.getElementById("line-table");
+    var speaker = document.body.getAttribute("data-speaker");
+    if (!table || !speaker) return;
+
+    var unlockBtn = document.getElementById("review-unlock");
+    var lockBtn = document.getElementById("review-lock");
+    var downloadBtn = document.getElementById("review-download");
+    var lockState = document.getElementById("review-lock-state");
+    var saveMeta = document.getElementById("review-save-meta");
+    var storageKey = "votz-reviews:" + speaker;
+    var unlocked = false;
+
+    function parseSeed() {
+      var el = document.getElementById("line-reviews-seed");
+      if (!el) return { speaker_id: speaker, lines: {} };
+      try {
+        var data = JSON.parse(el.textContent || "{}");
+        if (!data || typeof data !== "object") return { speaker_id: speaker, lines: {} };
+        if (!data.lines || typeof data.lines !== "object") data.lines = {};
+        data.speaker_id = speaker;
+        return data;
+      } catch (e) {
+        return { speaker_id: speaker, lines: {} };
+      }
+    }
+
+    function loadLocal() {
+      try {
+        var raw = localStorage.getItem(storageKey);
+        if (!raw) return null;
+        var data = JSON.parse(raw);
+        if (!data || typeof data !== "object") return null;
+        if (!data.lines || typeof data.lines !== "object") data.lines = {};
+        return data;
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function mergeReviews(base, overlay) {
+      var out = {
+        speaker_id: speaker,
+        updated: (overlay && overlay.updated) || (base && base.updated) || null,
+        lines: {},
+      };
+      var srcs = [base, overlay];
+      srcs.forEach(function (src) {
+        if (!src || !src.lines) return;
+        Object.keys(src.lines).forEach(function (sid) {
+          var row = src.lines[sid];
+          if (!row || typeof row !== "object") return;
+          var v = (row.verdict || "").toLowerCase();
+          if (v !== "good" && v !== "redo") {
+            if (!row.comment) return;
+            v = "";
+          }
+          out.lines[sid] = {
+            verdict: v,
+            comment: String(row.comment || ""),
+            updated: row.updated || null,
+          };
+        });
+      });
+      return out;
+    }
+
+    var reviews = mergeReviews(parseSeed(), loadLocal());
+
+    function persist() {
+      reviews.updated = new Date().toISOString();
+      try {
+        localStorage.setItem(storageKey, JSON.stringify(reviews));
+      } catch (e) {}
+      if (saveMeta) {
+        var n = Object.keys(reviews.lines).filter(function (sid) {
+          var v = reviews.lines[sid] && reviews.lines[sid].verdict;
+          return v === "good" || v === "redo";
+        }).length;
+        saveMeta.textContent = "Saved locally · " + n + " marked";
+      }
+    }
+
+    function renderReadonly(cell, sid) {
+      var ro = cell.querySelector(".review-ro");
+      if (!ro) return;
+      var row = reviews.lines[sid] || {};
+      var v = (row.verdict || "").toLowerCase();
+      var comment = row.comment || "";
+      if (v !== "good" && v !== "redo" && !comment) {
+        ro.innerHTML = '<span class="review-badge muted">Unmarked</span>';
+        return;
+      }
+      var label = v === "good" ? "Good" : v === "redo" ? "Needs redo" : "Note";
+      var cls = v === "good" ? "good" : v === "redo" ? "redo" : "muted";
+      ro.innerHTML =
+        '<span class="review-badge ' +
+        cls +
+        '">' +
+        label +
+        "</span>" +
+        (comment
+          ? '<p class="review-comment-ro">' +
+            comment.replace(/[&<>"']/g, function (ch) {
+              return (
+                { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch] ||
+                ch
+              );
+            }) +
+            "</p>"
+          : "");
+    }
+
+    function syncRow(tr) {
+      var sid = tr.getAttribute("data-sid");
+      if (!sid) return;
+      var cell = tr.querySelector(".line-review");
+      if (!cell) return;
+      var row = reviews.lines[sid] || {};
+      var v = (row.verdict || "").toLowerCase();
+      if (v !== "good" && v !== "redo") v = "";
+      tr.setAttribute("data-verdict", v || "none");
+      var sel = cell.querySelector(".review-verdict");
+      var ta = cell.querySelector(".review-comment");
+      if (sel) sel.value = v;
+      if (ta) ta.value = row.comment || "";
+      renderReadonly(cell, sid);
+      var ro = cell.querySelector(".review-ro");
+      var ed = cell.querySelector(".review-edit");
+      if (ro) ro.hidden = unlocked;
+      if (ed) ed.hidden = !unlocked;
+    }
+
+    function setUnlocked(on) {
+      unlocked = !!on;
+      try {
+        if (unlocked) sessionStorage.setItem(REVIEW_UNLOCK_KEY, "1");
+        else sessionStorage.removeItem(REVIEW_UNLOCK_KEY);
+      } catch (e) {}
+      if (lockState) lockState.textContent = unlocked ? "Review unlocked" : "Review locked";
+      if (unlockBtn) unlockBtn.hidden = unlocked;
+      if (lockBtn) lockBtn.hidden = !unlocked;
+      if (downloadBtn) downloadBtn.hidden = !unlocked;
+      table.querySelectorAll("tbody tr").forEach(syncRow);
+      if (window.__votzRefreshLineFilters) window.__votzRefreshLineFilters();
+      syncListChromeHeights();
+    }
+
+    function readCellIntoReviews(cell) {
+      var sid = cell.getAttribute("data-sid");
+      if (!sid) return;
+      var sel = cell.querySelector(".review-verdict");
+      var ta = cell.querySelector(".review-comment");
+      var verdict = sel ? (sel.value || "").toLowerCase() : "";
+      var comment = ta ? String(ta.value || "").trim() : "";
+      if (verdict !== "good" && verdict !== "redo") verdict = "";
+      if (!verdict && !comment) {
+        delete reviews.lines[sid];
+      } else {
+        reviews.lines[sid] = {
+          verdict: verdict,
+          comment: comment,
+          updated: new Date().toISOString(),
+        };
+      }
+      var tr = cell.closest("tr");
+      if (tr) tr.setAttribute("data-verdict", verdict || "none");
+      persist();
+      if (window.__votzRefreshLineFilters) window.__votzRefreshLineFilters();
+    }
+
+    table.querySelectorAll("tbody tr").forEach(syncRow);
+
+    table.addEventListener("change", function (e) {
+      if (!unlocked) return;
+      var t = e.target;
+      if (!t || (!t.classList.contains("review-verdict") && !t.classList.contains("review-comment")))
+        return;
+      var cell = t.closest(".line-review");
+      if (cell) readCellIntoReviews(cell);
+    });
+    table.addEventListener("input", function (e) {
+      if (!unlocked) return;
+      var t = e.target;
+      if (!t || !t.classList.contains("review-comment")) return;
+      var cell = t.closest(".line-review");
+      if (cell) readCellIntoReviews(cell);
     });
 
-    apply("ready");
+    if (unlockBtn) {
+      unlockBtn.addEventListener("click", function () {
+        var pass = window.prompt("Review passphrase (owner only):");
+        if (pass == null) return;
+        sha256Hex(pass)
+          .then(function (hex) {
+            if (hex !== REVIEW_PASS_SHA256) {
+              window.alert("Wrong passphrase — review stays locked.");
+              return;
+            }
+            setUnlocked(true);
+          })
+          .catch(function () {
+            window.alert("Could not unlock (browser crypto unavailable).");
+          });
+      });
+    }
+    if (lockBtn) {
+      lockBtn.addEventListener("click", function () {
+        setUnlocked(false);
+      });
+    }
+    if (downloadBtn) {
+      downloadBtn.addEventListener("click", function () {
+        reviews.speaker_id = speaker;
+        reviews.updated = new Date().toISOString();
+        var blob = new Blob([JSON.stringify(reviews, null, 2)], {
+          type: "application/json",
+        });
+        var a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = speaker + ".json";
+        document.body.appendChild(a);
+        a.click();
+        setTimeout(function () {
+          URL.revokeObjectURL(a.href);
+          a.remove();
+        }, 0);
+        if (saveMeta) {
+          saveMeta.textContent =
+            "Downloaded — drop into github_listen/reviews/" + speaker + ".json then rebuild/push";
+        }
+      });
+    }
+
+    try {
+      if (sessionStorage.getItem(REVIEW_UNLOCK_KEY) === "1") setUnlocked(true);
+      else setUnlocked(false);
+    } catch (e) {
+      setUnlocked(false);
+    }
   }
 
   function fmtTime(sec) {
@@ -266,6 +555,7 @@
   ready(function () {
     filterRoster();
     lineTabs();
+    initLineReviews();
     initListVolume();
     initLinePlayers();
     syncListChromeHeights();

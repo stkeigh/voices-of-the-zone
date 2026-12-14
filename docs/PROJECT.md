@@ -50,6 +50,49 @@
 
 See [CHARACTERS.md](CHARACTERS.md). Site UI: [`../index.html`](../index.html) (briefing), [`../characters.html`](../characters.html) (roster), [`../voice-guide.html`](../voice-guide.html) (quality rules), [`../progress/index.html`](../progress/index.html) (samples).
 
+## Later (design notes — not building yet)
+
+Captured 2026-12-14 (Australia/Brisbane). Intent only; current ship is still full VotZ replace via `zzzz_` packs.
+
+### World / immersion
+
+- Heart of Chornobyl is ~20 years after Call of Pripyat → plausible **international diaspora** in the Zone (volunteers, mercs, deserters, fortune-seekers), similar gravity to real-world foreign fighters but with artifacts instead of a front.
+- **One language in the ear:** everyone speaks **English**. No mixing Ukrainian/Russian/other languages into spoken gameplay lines — realistic multilingual would break immersion for an English playthrough.
+- Variety = **who** is speaking English (accent / voice bank), not which language they use.
+
+### Voice mix
+
+- Keep **Voices of the Zone** (authentic Ukrainian-accent English) as the local/diaspora spine.
+- Also keep **shipped vanilla English** in the mix so the Zone doesn’t sound monoculture.
+- Goal: more diversity than one casting department everywhere.
+
+### Bandits (accent palette ideas)
+
+- **Russian** — core bandit flavour; heavy, familiar.
+- **Ukrainian (VotZ)** — locals who went wrong / stayed in the war economy.
+- **Albanian / Balkan** — one colour in the gang, not the whole faction.
+- Also plausible: Romanian/Moldovan, Polish/Baltic, light Caucasus colour (easy to overcook), plus some **vanilla EN** imports.
+- Usually avoid as bandit defaults: soft RP, bright American sitcom, idealist/scientist mouths (save for other factions).
+
+### Sticky accent at spawn
+
+- When an NPC bandit is **created**, roll (or assign) an accent **once**; that NPC keeps it for every line for their lifetime.
+- **Never** re-roll accent per line.
+- Ideal: shared line set across diaspora banks (same English text, different mouth). Optional later: paraphrase twins (same meaning, different wording) for extra variety — higher synth/QA/lip-sync cost; **same-line + accent first**.
+- Practical near-term without deep game hooks: the game already has several bandit speakers (`general_bandits`, `gen_bandits_…`) — assign each speaker a fixed accent so different spawns already feel mixed. True per-instance random among banks needs runtime selection on top of file overrides.
+
+### Listen site / repo (decided for now)
+
+- Keep the listen repo **private** with full compare audio as today.
+- Discussed public samples-only URL; **not doing that** for now.
+
+### Ear review on character pages (live)
+
+- Each character line inventory has an **Ear review** column: Good / Needs redo + optional comment.
+- **Owner unlock** (passphrase) enables the dropdowns; everyone else sees read-only badges only.
+- Marks save in the browser; **Download reviews.json** → drop into `reviews/{speaker}.json` (e.g. `pc.json`) then rebuild/push.
+- Verdict filters: Any mark / Unmarked / Good / Needs redo (combine with Ready/Pending tabs).
+
 ## Playing audio from GitHub
 
 See [AUDIO_ON_GITHUB.md](AUDIO_ON_GITHUB.md). Short answer: **not securely from github.com’s file UI on a private repo.** We embed small MP3 samples in HTML and/or use relative `audio/` paths after clone; full trees stay off GitHub.

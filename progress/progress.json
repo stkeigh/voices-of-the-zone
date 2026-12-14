@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:41:18Z",
-  "generated_local": "2026-12-15 02:41 Australia/Brisbane",
+  "generated_at": "2026-12-14T16:45:34Z",
+  "generated_local": "2026-12-15 02:45 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1927,
+  "spoken_wav_count": 1952,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 596,
-      "pending": 2423,
+      "ready": 620,
+      "pending": 2399,
       "keep_uk": 73,
-      "pct": 19.7,
+      "pct": 20.5,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 596,
-          "pending": 2423,
+          "ready": 620,
+          "pending": 2399,
           "keep_uk": 73,
-          "pct": 19.7,
+          "pct": 20.5,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Skif."
             },
             {
-              "sid": "40567",
-              "en_text": "Enough chitchat. I need to go."
+              "sid": "40627",
+              "en_text": "Tell me more about the Sphere."
             },
             {
-              "sid": "49458",
-              "en_text": "What’s going to happen to the Slag Heap now?"
+              "sid": "39085",
+              "en_text": "Looks like you owe money to half of the Zone."
             },
             {
               "sid": "51566",
@@ -169,14 +169,14 @@
             },
             {
               "sid": "12317",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, take it. Hold on to it next time.",
               "uk_text": "Так. Забирай. Наступного разу не губи."
             },
             {
               "sid": "12319",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It's a good gun. It'd be a waste to give it to a dumbass who can't hold onto his gear.",
               "uk_text": "Якось шкода віддавати добрий ствол в такі діряві руки. Залишу собі."
@@ -869,28 +869,28 @@
             },
             {
               "sid": "30834",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What made you leave Noontide?",
               "uk_text": "Як так сталося, що ти пішов з «Полудня»?"
             },
             {
               "sid": "30838",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "There's plenty to do in the Zone. Why did you choose trading?",
               "uk_text": "У Зоні ж багато чим можна зайнятися. Чому ти обрав торгівлю?"
             },
             {
               "sid": "30842",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about Wild Island.",
               "uk_text": "Розкажи мені про Дикий острів."
             },
             {
               "sid": "30847",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I want to ask about something else.",
               "uk_text": "Хочу спитати дещо інше."
@@ -5699,7 +5699,7 @@
             },
             {
               "sid": "48923",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No way. I’m not helping you. Go deal with Huron on your own.",
               "uk_text": "Мені ніколи. Розбирайся сам. Бувай."
@@ -5727,7 +5727,7 @@
             },
             {
               "sid": "48933",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yeah, I got your gun right here. Take it, and don’t lose it again.",
               "uk_text": "Домовилися. Допоможу."
@@ -8408,21 +8408,21 @@
             },
             {
               "sid": "53279",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here you go. And next time, think twice who you’re borrowing from.",
               "uk_text": "Ні, але знайшов труп Битка. Ти його там помирати лишив?"
             },
             {
               "sid": "53283",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm keeping it and putting it to good use. Say hi to Huron for me.",
               "uk_text": "Собі залишу. Більше користі буде. Передавай вітання Гурону."
             },
             {
               "sid": "53285",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Take care. And next time, think twice who you're boring from.",
               "uk_text": "Забирай. Наступного разу думай, у кого в борг береш."
@@ -8779,14 +8779,14 @@
             },
             {
               "sid": "53726",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t have time for this. Go find it yourself.",
               "uk_text": "Що за мутанти на тебе напали в підземці?"
             },
             {
               "sid": "53730",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found Eight-ball’s body. You left him there to die.",
               "uk_text": "Внизу не тільки тушкани були. Чому не сказав про бюрера?"
@@ -9997,7 +9997,7 @@
             },
             {
               "sid": "56463",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Fine, I’ll help you.",
               "uk_text": "А у чому проблема купити нову пушку? До бази «Долгу» два кроки."
@@ -10032,21 +10032,21 @@
             },
             {
               "sid": "56568",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kinds of mutants attacked you?",
               "uk_text": "Мутантів я завалив, тому можеш сам спуститися за своєю пушкою."
             },
             {
               "sid": "56570",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay, fuck it, I’ll get you your precious gun.",
               "uk_text": "Ні, допомагати не буду. Вирішуй проблеми з Гуроном сам."
             },
             {
               "sid": "56579",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It wasn’t just rodents there. Why didn’t you warn me about the Burer?",
               "uk_text": "Гаразд, хрін з тобою. Сходжу за твоєю пушкою."
@@ -10095,14 +10095,14 @@
             },
             {
               "sid": "56715",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "We got off on the wrong foot. I’d like to make things right.",
               "uk_text": "Ми погано почали, але я б хотів виправити ситуацію."
             },
             {
               "sid": "56717",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about Wild Island.",
               "uk_text": "Розкажи мені про Дикий острів."
@@ -11845,14 +11845,14 @@
             },
             {
               "sid": "59539",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here. I hope this helps.",
               "uk_text": "Ось, сподіваюся, це допоможе."
             },
             {
               "sid": "59541",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need to think it over.",
               "uk_text": "Мені треба подумати."
@@ -12790,14 +12790,14 @@
             },
             {
               "sid": "61164",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yeah, I got your gun right here, and I’m keeping it. It'd be a waste to give it to a dumbass who can't hold onto his gear.",
               "uk_text": "Так, вона в мене. Забирай. Наступного разу не губи."
             },
             {
               "sid": "61166",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I killed all the mutants. You can go get it yourself.",
               "uk_text": "Я її знайшов, але, мабуть, залишу собі. Шкода віддавати добрий ствол у діряві руки."
@@ -13217,7 +13217,7 @@
             },
             {
               "sid": "63517",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about Icarus.",
               "uk_text": "Розкажи мені про «Ікар»."

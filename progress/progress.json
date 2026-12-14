@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:18:10Z",
-  "generated_local": "2026-12-15 04:18 Australia/Brisbane",
+  "generated_at": "2026-12-14T18:20:41Z",
+  "generated_local": "2026-12-15 04:20 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2509,
+  "spoken_wav_count": 2527,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1176,
-      "pending": 1843,
+      "ready": 1194,
+      "pending": 1825,
       "keep_uk": 73,
-      "pct": 39.0,
+      "pct": 39.5,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1176,
-          "pending": 1843,
+          "ready": 1194,
+          "pending": 1825,
           "keep_uk": 73,
-          "pct": 39.0,
+          "pct": 39.5,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "12687",
-              "en_text": "Take care. And get out of here."
+              "sid": "86639",
+              "en_text": "Emitter or bullet to the head?"
             },
             {
-              "sid": "35162",
-              "en_text": "Alright, I’ll do it. But no vodka as payment."
+              "sid": "39085",
+              "en_text": "Looks like you owe money to half of the Zone."
             },
             {
               "sid": "51566",
@@ -19272,7 +19272,7 @@
             },
             {
               "sid": "80785",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I ran into another hunter. He goes by Trapper. We took down a hornhead.",
               "uk_text": "Я тут ще одного мисливця зустрів, разом рогача завалили. Звіробій звуть."
@@ -19300,21 +19300,21 @@
             },
             {
               "sid": "80809",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Haven't got everything yet. I'll be back later.",
               "uk_text": "Ще не зібрав усе. Повернуся пізніше."
             },
             {
               "sid": "80811",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Working on it. Need a bit more time.",
               "uk_text": "У процесі. Скоро закінчу."
             },
             {
               "sid": "80813",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not yet. I'm working on it.",
               "uk_text": "Працюю над цим."
@@ -19461,98 +19461,98 @@
             },
             {
               "sid": "80882",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I cleared that spot of snorks.",
               "uk_text": "Ну, точку від снорків зачистив."
             },
             {
               "sid": "80886",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remind me how to hunt snorks.",
               "uk_text": "А нагадай, як на снорків полювати."
             },
             {
               "sid": "80889",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How do I hunt a burer?",
               "uk_text": "Як полювати на бюрера?"
             },
             {
               "sid": "80892",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got it. Heading out.",
               "uk_text": "Усе ясно. Вирушаю."
             },
             {
               "sid": "80895",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Working on it.",
               "uk_text": "У процесі."
             },
             {
               "sid": "80898",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remind me how to hunt a burer.",
               "uk_text": "А нагадай, як на бюрера полювати."
             },
             {
               "sid": "80901",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Talked to Zhuzha. He wants fame, and the faster the better. He won't listen to me either.",
               "uk_text": "Поговорив із Жужею. Він швидкої слави хоче. Йому що твої, що мої слова – мимо вух."
             },
             {
               "sid": "80903",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Talked to Zhuzha. He wants fame, and fast. He's a grown man, if he wants to take the risk, let him.",
               "uk_text": "Поговорив із Жужею. Йому швидка слава потрібна. Він дорослий мужик, хоче ризикувати – нехай ризикує."
             },
             {
               "sid": "80906",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Working on it.",
               "uk_text": "У процесі."
             },
             {
               "sid": "80909",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "None of my business, but what's the deal with you and Honta?",
               "uk_text": "Не моє діло, але що у вас із Гонтою сталося?"
             },
             {
               "sid": "80911",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why did you bring a snork here?",
               "uk_text": "Нащо ти сюди снорка притяг?"
             },
             {
               "sid": "80913",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Listen, I can't talk right now.",
               "uk_text": "Слухай, зараз не до розмов."
             },
             {
               "sid": "80917",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Honta's keeping you alive, and for free. Just listen to him. You'll get your time to shine.",
               "uk_text": "Гонта, тобі безплатно життя продовжує. Прислухайся до нього, а  прославитися ще встигнеш."
             },
             {
               "sid": "80919",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It's not like Honta put you on a leash. If you want more, and you're sure you can do it, go do it.",
               "uk_text": "Ніби Гонта тебе на ціпок посадив. Хочеш більшого і впевнений що потягнеш – роби."

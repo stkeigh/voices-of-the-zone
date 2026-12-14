@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:13:20Z",
-  "generated_local": "2026-12-15 04:13 Australia/Brisbane",
+  "generated_at": "2026-12-14T18:16:58Z",
+  "generated_local": "2026-12-15 04:16 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2478,
+  "spoken_wav_count": 2502,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1145,
-      "pending": 1874,
+      "ready": 1169,
+      "pending": 1850,
       "keep_uk": 73,
-      "pct": 37.9,
+      "pct": 38.7,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1145,
-          "pending": 1874,
+          "ready": 1169,
+          "pending": 1850,
           "keep_uk": 73,
-          "pct": 37.9,
+          "pct": 38.7,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "67414",
-              "en_text": "Got anything more interesting?"
+              "sid": "37101",
+              "en_text": "I need Solder. Do you know him?"
             },
             {
-              "sid": "55880",
-              "en_text": "I never give up what's mine without a fight."
+              "sid": "39085",
+              "en_text": "Looks like you owe money to half of the Zone."
             },
             {
               "sid": "51566",
@@ -19188,14 +19188,14 @@
             },
             {
               "sid": "80741",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Zhuzha had his reasons to take this risk, and it wasn't for nothing. If Yaryk feels like explaining why, he will.",
               "uk_text": "У Жужі були причини піти на цей ризик. Захоче, сам усе пояснить."
             },
             {
               "sid": "80742",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Zhuzha had been watching it. He knew when it slept and when it hunted. He dragged some barrels to the lair.",
               "uk_text": "Жужа вистежував її. Знав, коли вона спить, коли полює. Бочки до лігва притяг."
@@ -19258,14 +19258,14 @@
             },
             {
               "sid": "80772",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You just saw he wasn't ready. And you acted right, as his guide.",
               "uk_text": "Ти просто бачив, що він не готовий. І робив усе правильно."
             },
             {
               "sid": "80774",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "In the end, Zhuzha's wish did come true. We'll definitely remember him.",
               "uk_text": "Ну своє бажання він все ж таки здійснив. Тепер ми його не забудемо."
@@ -19342,63 +19342,63 @@
             },
             {
               "sid": "80824",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I've run into one of those 'teachers' before. Spoke nonsense and took advantage of rookies. You're the same, right?",
               "uk_text": "Зустрів я якось одного «вчителя». Обдирав новачків і ніс повну дичину. У тебе так само?"
             },
             {
               "sid": "80826",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Maybe. Give me the details and I'll consider it.",
               "uk_text": "Може бути. Розкажи, що і як, і я подумаю."
             },
             {
               "sid": "80832",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let's start with fleshes.",
               "uk_text": "Давай з плотей."
             },
             {
               "sid": "80838",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What can you tell me about blind dogs?",
               "uk_text": "Що про сліпих собак розкажеш?"
             },
             {
               "sid": "80843",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Free lessons? That's interesting, but why would you do that?",
               "uk_text": "Безплатні уроки – дуже цікаво. Ось тільки навіщо тобі це?"
             },
             {
               "sid": "80847",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not now. Got too much to handle.",
               "uk_text": "Не зараз. Інших справ вистачає."
             },
             {
               "sid": "80850",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let's take it step by step, like I'm new to this.",
               "uk_text": "Давай поступово, ніби я новачок."
             },
             {
               "sid": "80852",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Treat me as an experienced one. I'm not a rookie in the Zone.",
               "uk_text": "Давай одразу як з досвідченим. Я не перший день у Зоні."
             },
             {
               "sid": "80853",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Treat me as an experienced one. I'm not a rookie in the Zone.",
               "uk_text": "Давай одразу як з досвідченим. Я не перший день у Зоні."
@@ -19412,35 +19412,35 @@
             },
             {
               "sid": "80859",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Night-vision device? I had one during my service. It'll definitely come in handy in the Zone.",
               "uk_text": "О прилад нічого бачення? Мав з ним справу на службі. У Зоні точно знадобиться."
             },
             {
               "sid": "80860",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And remind me how to hunt fleshes.",
               "uk_text": "А нагадай, як на плотей полювати."
             },
             {
               "sid": "80863",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Like hunting blind dogs. Remind me.",
               "uk_text": "Як на сліпих собак полювати. Нагадай."
             },
             {
               "sid": "80865",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Could use some advice on hunting with an NVD. You know, like hunting blind dogs.",
               "uk_text": "Порадиш як з ПНБ краще полювати."
             },
             {
               "sid": "80869",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You know, about snorks? How do I hunt them?",
               "uk_text": "Чуєш, а снорки? Як на них полювати?"
@@ -19454,7 +19454,7 @@
             },
             {
               "sid": "80874",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "On it.",
               "uk_text": "У процесі."
@@ -19587,35 +19587,35 @@
             },
             {
               "sid": "80956",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me how to hunt mutants.",
               "uk_text": "Розкажи, як на мутантів полювати."
             },
             {
               "sid": "80958",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm curious about the simpler beasts.",
               "uk_text": "Цікавить якась простіша звірина."
             },
             {
               "sid": "80968",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And I plan to go after a more dangerous beast.",
               "uk_text": "Та збираюся на небезпечного звіра піти."
             },
             {
               "sid": "80976",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I want to know how to hunt the… humanoid ones.",
               "uk_text": "Хочу знати, як на гуманоїдних полювати."
             },
             {
               "sid": "80984",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need advice on the most dangerous mutants.",
               "uk_text": "Цікавлять найсильніші тварюки."

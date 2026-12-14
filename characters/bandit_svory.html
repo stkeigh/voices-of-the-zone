@@ -21,6 +21,7 @@
 </header>
 <main id="main">
 <script type="application/json" id="line-reviews-seed">{"speaker_id": "bandit_svory", "updated": null, "lines": {}}</script>
+<script type="application/json" id="line-experimental-seed">{"speaker_id": "bandit_svory", "lines": {}}</script>
 <section class="page-hero">
   <div class="hero-bg" role="img" aria-label="Zone landscape"></div>
   <div class="hero-inner">
@@ -58,12 +59,13 @@
 </section>
 <section class="section section-wide" aria-labelledby="lines-h" id="line-inventory">
   <h2 id="lines-h">Line inventory</h2>
-  <p class="sub">Defaults to the <b>ready</b> queue (synthesized, not yet marked Good). Marking <b>Good</b> moves a line into <b>Experimental</b> — approved takes held as the probe set for a future vanilla-Skif delivery × VotZ-timbre mesh (not built yet). <b>Needs redo</b> has its own list. Compare: Ukrainian / English (vanilla) / Voices of the Zone. Unlock ear-review with your passphrase — everyone else sees read-only badges.</p>
+  <p class="sub">Defaults to the <b>ready</b> queue (synthesized, not yet marked Good). Marking <b>Good</b> keeps the approved VotZ take in the <b>Good</b> list — nothing is replaced. <b>Experimental</b> is a separate list for upgraded mesh takes later (vanilla Skif delivery × VotZ timbre); it stays empty until those exist. <b>Needs redo</b> has its own list. Unlock ear-review with your passphrase — everyone else sees read-only badges.</p>
   <div class="list-chrome" id="list-chrome">
     <div class="list-chrome-inner">
       <div class="tabs" id="line-tabs" role="tablist" aria-label="Filter lines by status">
         <button type="button" role="tab" data-filter="ready" aria-selected="true">Ready (3)</button>
-        <button type="button" role="tab" data-filter="good" aria-selected="false">Experimental (0)</button>
+        <button type="button" role="tab" data-filter="good" aria-selected="false">Good (0)</button>
+        <button type="button" role="tab" data-filter="experimental" aria-selected="false">Experimental (0)</button>
         <button type="button" role="tab" data-filter="redo" aria-selected="false">Needs redo (0)</button>
         <button type="button" role="tab" data-filter="pending" aria-selected="false">Pending (0)</button>
         <button type="button" role="tab" data-filter="keep_uk" aria-selected="false">Keep UA (0)</button>
@@ -90,7 +92,7 @@
   </div>
   <p class="filter-meta" id="line-count" aria-live="polite"></p>
   <table class="lines lines-compare" id="line-table"><thead><tr><th scope="col">sid</th><th scope="col">status</th><th scope="col">ear review</th><th scope="col">compare</th></tr></thead>
-  <tbody><tr class="ready" data-sid="50540" data-verdict="none"><td>50540</td><td>ready for review</td><td class="line-review" data-sid="50540"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 50540"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 50540"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">А Шах чотку мазу кинув. Он скіки ми мансуєм перед «Долгом», а вони даже сраку не підняли. Тєрпіли, хулє.</div><div class="line-player" data-sid="50540-uk">
+  <tbody><tr class="ready" data-sid="50540" data-verdict="none" data-experimental="0"><td>50540</td><td>ready for review</td><td class="line-review" data-sid="50540"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 50540"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 50540"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">А Шах чотку мазу кинув. Он скіки ми мансуєм перед «Долгом», а вони даже сраку не підняли. Тєрпіли, хулє.</div><div class="line-player" data-sid="50540-uk">
   <button type="button" class="lp-play" aria-label="Play Ukrainian 50540-uk">
     <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
     <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
@@ -114,7 +116,7 @@
   <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
   <span class="lp-time">0:00 / 0:00</span>
   <audio preload="none" src="bandit_svory/audio/50540.votz.mp3"></audio>
-</div></div></div></td></tr><tr class="ready" data-sid="51623" data-verdict="none"><td>51623</td><td>ready for review</td><td class="line-review" data-sid="51623"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 51623"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 51623"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Клюва прикрив і зир далі. Нас у рейд послали, а не ляси точити.</div><div class="line-player" data-sid="51623-uk">
+</div></div></div></td></tr><tr class="ready" data-sid="51623" data-verdict="none" data-experimental="0"><td>51623</td><td>ready for review</td><td class="line-review" data-sid="51623"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 51623"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 51623"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Клюва прикрив і зир далі. Нас у рейд послали, а не ляси точити.</div><div class="line-player" data-sid="51623-uk">
   <button type="button" class="lp-play" aria-label="Play Ukrainian 51623-uk">
     <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
     <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
@@ -138,7 +140,7 @@
   <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
   <span class="lp-time">0:00 / 0:00</span>
   <audio preload="none" src="bandit_svory/audio/51623.votz.mp3"></audio>
-</div></div></div></td></tr><tr class="ready" data-sid="51625" data-verdict="none"><td>51625</td><td>ready for review</td><td class="line-review" data-sid="51625"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 51625"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 51625"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Пацани! Шухер! Зальотний!</div><div class="line-player" data-sid="51625-uk">
+</div></div></div></td></tr><tr class="ready" data-sid="51625" data-verdict="none" data-experimental="0"><td>51625</td><td>ready for review</td><td class="line-review" data-sid="51625"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 51625"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 51625"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Пацани! Шухер! Зальотний!</div><div class="line-player" data-sid="51625-uk">
   <button type="button" class="lp-play" aria-label="Play Ukrainian 51625-uk">
     <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
     <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
@@ -174,7 +176,7 @@
 
 <footer class="site-foot" role="contentinfo">
   Private archive · Spoken wavs on disk: 3061 ·
-  Updated <span id="gen">2026-12-14 23:33 Australia/Brisbane</span>
+  Updated <span id="gen">2026-12-14 23:40 Australia/Brisbane</span>
   · Samples play from embedded audio · Vanilla paks untouched
 </footer>
 </div>

@@ -95,12 +95,14 @@
       var readyQ = 0;
       var goodN = 0;
       var redoN = 0;
+      var expN = 0;
       var pendingN = 0;
       var keepN = 0;
       rows.forEach(function (tr) {
         var m = rowMeta(tr);
         if (m.verdict === "good") goodN += 1;
         if (m.verdict === "redo") redoN += 1;
+        if (tr.getAttribute("data-experimental") === "1") expN += 1;
         if (m.status === "ready" && m.verdict !== "good") readyQ += 1;
         if (m.status === "pending") pendingN += 1;
         if (m.status === "keep_uk") keepN += 1;
@@ -108,7 +110,8 @@
       buttons.forEach(function (btn) {
         var f = btn.getAttribute("data-filter");
         if (f === "ready") btn.textContent = "Ready (" + readyQ + ")";
-        else if (f === "good") btn.textContent = "Experimental (" + goodN + ")";
+        else if (f === "good") btn.textContent = "Good (" + goodN + ")";
+        else if (f === "experimental") btn.textContent = "Experimental (" + expN + ")";
         else if (f === "redo") btn.textContent = "Needs redo (" + redoN + ")";
         else if (f === "pending") btn.textContent = "Pending (" + pendingN + ")";
         else if (f === "keep_uk") btn.textContent = "Keep UA (" + keepN + ")";
@@ -120,6 +123,9 @@
       var m = rowMeta(tr);
       if (statusFilter === "all") return true;
       if (statusFilter === "good") return m.verdict === "good";
+      if (statusFilter === "experimental") {
+        return tr.getAttribute("data-experimental") === "1";
+      }
       if (statusFilter === "redo") return m.verdict === "redo";
       if (statusFilter === "ready") {
         // Synthesized queue: not yet approved. Redo stays here until fixed/approved.
@@ -144,12 +150,14 @@
       if (live) {
         var label =
           statusFilter === "good"
-            ? "in Experimental (marked Good)"
-            : statusFilter === "redo"
-              ? "Needs redo"
-              : statusFilter === "ready"
-                ? "in ready queue"
-                : "shown";
+            ? "marked Good (approved VotZ — kept)"
+            : statusFilter === "experimental"
+              ? "Experimental (upgrades; Good untouched)"
+              : statusFilter === "redo"
+                ? "Needs redo"
+                : statusFilter === "ready"
+                  ? "in ready queue"
+                  : "shown";
         live.textContent = shown + " lines " + label;
       }
     }

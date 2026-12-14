@@ -91,8 +91,9 @@ Captured 2026-12-14 (Australia/Brisbane). Intent only; current ship is still ful
 - Each character line inventory has an **Ear review** column: Good / Needs redo + optional comment.
 - **Owner unlock** (passphrase) enables the dropdowns; everyone else sees read-only badges only.
 - Marks save in the browser; **Download reviews.json** → drop into `reviews/{speaker}.json` (e.g. `pc.json`) then rebuild/push.
-- Line tabs: **Ready** (synthesized, not yet Good) · **Experimental** (marked Good — probe set) · **Needs redo** · Pending · Keep UA · All. Marking Good moves the line out of Ready into Experimental.
-- **Experimental mesh (idea, not built):** on Good-marked Skif lines only, try vanilla Skif *delivery/timing* meshed with VotZ Skif *timbre*; keep results in a separate experimental list for A/B against current VotZ.
+- Line tabs: **Ready** · **Good** (approved VotZ — kept) · **Experimental** (parallel upgrades only; empty until mesh exists) · **Needs redo** · Pending · Keep UA · All.
+- Marking Good does **not** replace the take and does **not** move it into Experimental.
+- **Experimental mesh (idea, not built):** try vanilla Skif *delivery/timing* × VotZ *timbre* on Good sids; store results in `reviews/{speaker}.experimental.json` + audio beside Good for A/B — never overwrite Good/Spoken.
 
 ## Playing audio from GitHub
 

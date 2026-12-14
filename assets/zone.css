@@ -732,6 +732,11 @@ a:hover {
   background: #8faf6a;
   border-color: #8faf6a;
 }
+.tabs button[data-filter="experimental"][aria-selected="true"] {
+  background: #6a8faf;
+  border-color: #6a8faf;
+  color: #12160f;
+}
 .tabs button[data-filter="redo"][aria-selected="true"] {
   background: #c47a4a;
   border-color: #c47a4a;

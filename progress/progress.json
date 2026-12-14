@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T14:41:44Z",
-  "generated_local": "2026-12-15 00:41 Australia/Brisbane",
+  "generated_at": "2026-12-14T14:42:51Z",
+  "generated_local": "2026-12-15 00:42 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1352,
+  "spoken_wav_count": 1356,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 25,
-      "pending": 2994,
+      "ready": 29,
+      "pending": 2990,
       "keep_uk": 73,
-      "pct": 0.8,
+      "pct": 1.0,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 25,
-          "pending": 2994,
+          "ready": 29,
+          "pending": 2990,
           "keep_uk": 73,
-          "pct": 0.8,
+          "pct": 1.0,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -46,12 +46,12 @@
               "en_text": "I’ve already got a detector."
             },
             {
-              "sid": "65657",
-              "en_text": "Nehoda’s dead. So are the other scientists."
+              "sid": "65659",
+              "en_text": "Time to plant the Scanner and get out of here."
             },
             {
-              "sid": "62492",
-              "en_text": "Your men don't seem happy to see me, Captain. Can you put in a good word for me?"
+              "sid": "70695",
+              "en_text": "Fuck! No comms, a total shitfest all around. Hermann, damn in, what did you drag me into?!"
             }
           ],
           "lines": [
@@ -18943,14 +18943,14 @@
             },
             {
               "sid": "70514",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hermann, Solder’s premium coordinates smell like a scam.",
               "uk_text": "Ці блатні координати Припоя пахнуть наєбаловом."
             },
             {
               "sid": "70516",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "We'll find out soon.",
               "uk_text": "Скоро дізнаємось."
@@ -18964,14 +18964,14 @@
             },
             {
               "sid": "70693",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hermann! Over! Can you hear me? Over!",
               "uk_text": "Германе! Прийом! Чуєш мене? Прийом!"
             },
             {
               "sid": "70695",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Fuck! No comms, a total shitfest all around. Hermann, damn in, what did you drag me into?!",
               "uk_text": "Курва! Зв’язку нуль, тут коїться якась срань. Германе, твою ж... у що ти мене втягнув?!"

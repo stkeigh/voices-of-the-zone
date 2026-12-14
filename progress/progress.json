@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:52:27Z",
-  "generated_local": "2026-12-15 02:52 Australia/Brisbane",
+  "generated_at": "2026-12-14T16:55:10Z",
+  "generated_local": "2026-12-15 02:55 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1981,
+  "spoken_wav_count": 2002,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 649,
-      "pending": 2370,
+      "ready": 670,
+      "pending": 2349,
       "keep_uk": 73,
-      "pct": 21.5,
+      "pct": 22.2,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 649,
-          "pending": 2370,
+          "ready": 670,
+          "pending": 2349,
           "keep_uk": 73,
-          "pct": 21.5,
+          "pct": 22.2,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Skif."
             },
             {
-              "sid": "40770",
-              "en_text": "I found your icon. Here it is."
+              "sid": "43910",
+              "en_text": "I wanted to talk about Squint."
             },
             {
-              "sid": "44309",
-              "en_text": "Why did you kill Mastiff’s men in the tunnel?"
+              "sid": "35162",
+              "en_text": "Alright, I’ll do it. But no vodka as payment."
             },
             {
               "sid": "51566",
@@ -6098,28 +6098,28 @@
             },
             {
               "sid": "49502",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need to talk to Strider.",
               "uk_text": "Поговорити з Бродягою."
             },
             {
               "sid": "49505",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What were you and that Faust guy arguing about?",
               "uk_text": "Про що ти сперечався із цим Фаустом?"
             },
             {
               "sid": "49507",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me more about what happened at the storage facility.",
               "uk_text": "Розкажи детальніше, що сталося на складі."
             },
             {
               "sid": "49509",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright. I’ll leave you to it.",
               "uk_text": "Вважай, я більше не заважаю."
@@ -6322,14 +6322,14 @@
             },
             {
               "sid": "50101",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Like it or not, I’ve got things to do here.",
               "uk_text": "А що?"
             },
             {
               "sid": "50130",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who’s that guy you were arguing with?",
               "uk_text": "Хто цей чоловік, з яким ти сперечався?"
@@ -6343,7 +6343,7 @@
             },
             {
               "sid": "50158",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Just the right amount, actually.",
               "uk_text": "Якраз стільки й маю."
@@ -6364,7 +6364,7 @@
             },
             {
               "sid": "50169",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got some problems with stalkers, huh?",
               "uk_text": "Якісь проблеми зі сталкерами?"
@@ -6462,70 +6462,70 @@
             },
             {
               "sid": "50372",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You mean you've never been to the Mainland?",
               "uk_text": "Голосно про це оголосили."
             },
             {
               "sid": "50374",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The Scanner. We'd better turn it off.",
               "uk_text": "Я не бачив Викидів поза Зоною."
             },
             {
               "sid": "50377",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I want to talk to Strider. Do you know where he is?",
               "uk_text": "Ти що, ніколи не був на Великій?"
             },
             {
               "sid": "50381",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I haven't seen Emissions outside the Zone.",
               "uk_text": "Взагалі-то мені треба поговорити з Бродягою."
             },
             {
               "sid": "50384",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Actually, I need to talk to Strider.",
               "uk_text": "Хочу поговорити з Бродягою. Знаєш, де він?"
             },
             {
               "sid": "50387",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "They announced my arrival over the radio.",
               "uk_text": "Тобі що, заборонено залишати Дикий острів?"
             },
             {
               "sid": "50390",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So what?",
               "uk_text": "А що ти думаєш з приводу цього місця?"
             },
             {
               "sid": "50393",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I have to go. See you around.",
               "uk_text": "Мені час. Бувай здоровий."
             },
             {
               "sid": "50402",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Like it or not, I still have things to do here.",
               "uk_text": "Подобається вам чи ні, але я ще маю справи."
             },
             {
               "sid": "50406",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll take some coupons instead.",
               "uk_text": "Оплату візьму купонами."
@@ -7519,7 +7519,7 @@
             },
             {
               "sid": "51968",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Scanner. We'd better turn it off.",
               "uk_text": "Сканер. Краще його вимкнути."
@@ -7596,7 +7596,7 @@
             },
             {
               "sid": "52012",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The explosion at the storage facility was caused by a Scanner. Do you know anything about them?",
               "uk_text": "Вибух на складі стався через сканер. Що ви про них знаєте?"
@@ -8982,7 +8982,7 @@
             },
             {
               "sid": "54019",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m afraid I did.",
               "uk_text": "На жаль, доводилося."

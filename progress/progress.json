@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:04:48Z",
-  "generated_local": "2026-12-15 04:04 Australia/Brisbane",
+  "generated_at": "2026-12-14T18:12:44Z",
+  "generated_local": "2026-12-15 04:12 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2452,
+  "spoken_wav_count": 2477,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1119,
-      "pending": 1900,
+      "ready": 1144,
+      "pending": 1875,
       "keep_uk": 73,
-      "pct": 37.1,
+      "pct": 37.9,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1119,
-          "pending": 1900,
+          "ready": 1144,
+          "pending": 1875,
           "keep_uk": 73,
-          "pct": 37.1,
+          "pct": 37.9,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "63432",
-              "en_text": "Your guess is as good as mine."
+              "sid": "86639",
+              "en_text": "Emitter or bullet to the head?"
             },
             {
-              "sid": "50617",
-              "en_text": "Have you seen a wounded stalker around here?"
+              "sid": "55880",
+              "en_text": "I never give up what's mine without a fight."
             },
             {
               "sid": "51566",
@@ -16458,91 +16458,91 @@
             },
             {
               "sid": "66575",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you have any special jobs for me? With the appropriate remuneration, of course.",
               "uk_text": "Задачка із зірочкою знайдеться для мене? І оплатою відповідною."
             },
             {
               "sid": "66578",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm in. Where do I find this Wisp?",
               "uk_text": "Візьмуся. Де цього Джгута шукати?"
             },
             {
               "sid": "66580",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So you're just going to off the guy? Have you tried talking some sense into him?",
               "uk_text": "Отак одразу на той світ? А поговорити з ним не пробував?"
             },
             {
               "sid": "66583",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got enough on my plate right now.",
               "uk_text": "У мене зараз інші проблеми."
             },
             {
               "sid": "66586",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Is the job to eliminate Wisp still on the table?",
               "uk_text": "Завдання по усунення Джгута ще актуальне?"
             },
             {
               "sid": "66593",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It seems you've got some competition. Wisp is dead — mutants got him. I looked through his PDA, and there’s a chat on it about a new trading post in the tunnel camp.",
               "uk_text": "Схоже, у тебе з'явилися конкуренти. Джгут мертвий: мутанти розірвали. У КПК переписка про торгову точку у тунелі Табору."
             },
             {
               "sid": "66596",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I heard you’re setting up a store here.",
               "uk_text": "Чув тут буде торгова точка."
             },
             {
               "sid": "66598",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got it. I’ll come back later. Intrigued.",
               "uk_text": "Зрозумів. Зайду пізніше. Заінтригував."
             },
             {
               "sid": "66600",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I saw Wisp’s PDA. Took it from his dead body. Mutants got him at the Pig Farm.",
               "uk_text": "З КПК Джгута. Його вбили мутанти на Свинофермі."
             },
             {
               "sid": "66603",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That’s not all…",
               "uk_text": "Це ще не все…"
             },
             {
               "sid": "66604",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It doesn't matter, I have to go.",
               "uk_text": "Та не важливо, я вже йду."
             },
             {
               "sid": "66606",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sidorovich hired me to eliminate you. I don't want to do it, but he'll find someone else. So you should leave.",
               "uk_text": "Сидорович найняв мене вас прибрати. Я цим займатись не хочу. Але він найме іще когось. І не одного. Тож валіть звідси."
             },
             {
               "sid": "66609",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sidorovich sends his regards. Your little joint is closed.",
               "uk_text": "Сидорович вам вітання передає. Схоже ваша точка зачиняється."
@@ -19209,49 +19209,49 @@
             },
             {
               "sid": "80750",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "He just called me. Invited me to the north tunnel.",
               "uk_text": "Не уявляю, де він."
             },
             {
               "sid": "80752",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm going with you head-on.",
               "uk_text": "Він дзвонив щойно. Казав, що чекає у північного тунеля."
             },
             {
               "sid": "80757",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yaryk had his reasons to risk it. He left on his own terms.",
               "uk_text": "У ньго були причини ризикувати. Він на своїх умовах пішов."
             },
             {
               "sid": "80758",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I think you know what happened. Maybe he wouldn't have gone alone.",
               "uk_text": "Думаю, ти розумієш, що сталося. Мабуть не треба було з ним йти, сам би він не наважився."
             },
             {
               "sid": "80759",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'll leave you to be on your own.",
               "uk_text": "Ось подивись його КПК. Зрозумієш, чому він був такий безбашений."
             },
             {
               "sid": "80762",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yaryk had his reasons to risk it. He left on his own terms.",
               "uk_text": "І що тепер робитимеш?"
             },
             {
               "sid": "80765",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What will you do now?",
               "uk_text": "Я краще піду. Залишу тебе самого."
@@ -19447,7 +19447,7 @@
             },
             {
               "sid": "80872",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got it. Heading out.",
               "uk_text": "Наче зрозуміло. Вирушаю."
@@ -19559,28 +19559,28 @@
             },
             {
               "sid": "80928",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Take a look at his PDA. You'll see why he was so fearless and didn't care what might have happened to him.",
               "uk_text": "Прикриватиму з вагону."
             },
             {
               "sid": "80929",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'll cover you.",
               "uk_text": "З вами піду"
             },
             {
               "sid": "80949",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "He dragged himself into this. Never thought what it'd turn into for you and those saving him. Not your fault.",
               "uk_text": "Він сам сюди поліз. І не думав, що підставить тебе й тих, хто його рятувати прийде. Ти не винен."
             },
             {
               "sid": "80951",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don't have a clue where he is.",
               "uk_text": "Але твої поради потрібні іншим. Не лишай їх без допомоги через те, що сталося."

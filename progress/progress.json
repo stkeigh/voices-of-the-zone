@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T15:33:14Z",
-  "generated_local": "2026-12-15 01:33 Australia/Brisbane",
+  "generated_at": "2026-12-14T15:36:00Z",
+  "generated_local": "2026-12-15 01:36 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1552,
+  "spoken_wav_count": 1575,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 223,
-      "pending": 2796,
+      "ready": 246,
+      "pending": 2773,
       "keep_uk": 73,
-      "pct": 7.4,
+      "pct": 8.1,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 223,
-          "pending": 2796,
+          "ready": 246,
+          "pending": 2773,
           "keep_uk": 73,
-          "pct": 7.4,
+          "pct": 8.1,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Nope."
             },
             {
-              "sid": "67411",
-              "en_text": "I’ve already got a detector."
+              "sid": "40623",
+              "en_text": "Just tell me what to do next."
             },
             {
-              "sid": "17091",
-              "en_text": "But it has to be me that goes there. Not you."
+              "sid": "44309",
+              "en_text": "Why did you kill Mastiff’s men in the tunnel?"
             },
             {
               "sid": "51297",
@@ -2479,7 +2479,7 @@
             },
             {
               "sid": "41292",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What's up with you?",
               "uk_text": "Яка там у тебе справа?"
@@ -2493,35 +2493,35 @@
             },
             {
               "sid": "41298",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’ll get an icon.",
               "uk_text": "Буде тобі ікона."
             },
             {
               "sid": "41304",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "This job isn't interesting for me.",
               "uk_text": "Мені така робота не цікава."
             },
             {
               "sid": "41306",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you know the root cellar’s coordinates?",
               "uk_text": "Можеш дати координати погреба?"
             },
             {
               "sid": "41309",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And why can’t you go look for the icon yourself?",
               "uk_text": "А в тебе чому не вийшло дістати ікону?"
             },
             {
               "sid": "41316",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Did you get your icon?",
               "uk_text": "Ти дістав свою ікону?"
@@ -2535,28 +2535,28 @@
             },
             {
               "sid": "41443",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Is this the icon you was talking 'bout?",
               "uk_text": "Ти про цю ікону говориш?"
             },
             {
               "sid": "42114",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I see you made it here after all. What do you think of this place?",
               "uk_text": "Бачу, ти все ж дістався цілі. Як тобі це місце?"
             },
             {
               "sid": "42157",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m glad you’ve reached your goal.",
               "uk_text": "Я радий, що ти досяг своєї цілі."
             },
             {
               "sid": "42159",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You don’t look happy. Why?",
               "uk_text": "Ти не виглядаєш щасливим. Чому?"
@@ -2864,42 +2864,42 @@
             },
             {
               "sid": "44305",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What did you do to Mastiff?",
               "uk_text": "Що ти зробив з Мастифом?"
             },
             {
               "sid": "44309",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why did you kill Mastiff’s men in the tunnel?",
               "uk_text": "Навіщо ти вбив людей Мастифа в тунелі?"
             },
             {
               "sid": "44311",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re going to pay for all the people you’ve killed.",
               "uk_text": "Ти заплатиш за всіх, кого убив."
             },
             {
               "sid": "44324",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Where are you going now?",
               "uk_text": "Куди ж ти тепер підеш?"
             },
             {
               "sid": "44326",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The loners say a lot of things about you. Who are you, really?",
               "uk_text": "Вільні про тебе різне говорять. Хто ти насправді?"
             },
             {
               "sid": "44330",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It’s time we went our separate ways.",
               "uk_text": "Час прощатися."
@@ -3004,14 +3004,14 @@
             },
             {
               "sid": "44498",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I heard you saying something like a prayer. What was that?",
               "uk_text": "Я чув щось схоже молитву. Що це було?"
             },
             {
               "sid": "44501",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What exactly do you call the Monolith?",
               "uk_text": "Що саме ти називаєш Монолітом?"
@@ -6959,28 +6959,28 @@
             },
             {
               "sid": "51349",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You said you lived here before the crash. How was it then?",
               "uk_text": "Ти казав, що жив тут до аварії. Як воно тоді було?"
             },
             {
               "sid": "51351",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about your life before the Chornobyl incident.",
               "uk_text": "Як ви раніше тут жили, ще до аварії на ЧАЕС?"
             },
             {
               "sid": "51355",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you remember anything about the disaster in '86?",
               "uk_text": "Щось пам'ятаєш про аварію вісімдесят шостого?"
             },
             {
               "sid": "51358",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And how did you live after the evacuation?",
               "uk_text": "І як тобі жилося після евакуації?"
@@ -7232,7 +7232,7 @@
             },
             {
               "sid": "51682",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That's all I was looking for.",
               "uk_text": "Це все, що я хотів дізнатися."

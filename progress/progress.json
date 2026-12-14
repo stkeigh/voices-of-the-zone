@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T14:59:43Z",
-  "generated_local": "2026-12-15 00:59 Australia/Brisbane",
+  "generated_at": "2026-12-14T15:03:08Z",
+  "generated_local": "2026-12-15 01:03 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1452,
+  "spoken_wav_count": 1477,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 124,
-      "pending": 2895,
+      "ready": 149,
+      "pending": 2870,
       "keep_uk": 73,
-      "pct": 4.1,
+      "pct": 4.9,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 124,
-          "pending": 2895,
+          "ready": 149,
+          "pending": 2870,
           "keep_uk": 73,
-          "pct": 4.1,
+          "pct": 4.9,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Nope."
             },
             {
-              "sid": "40623",
-              "en_text": "Just tell me what to do next."
+              "sid": "67411",
+              "en_text": "I’ve already got a detector."
             },
             {
-              "sid": "45777",
-              "en_text": "Don’t you want to know what happened to Squint?"
+              "sid": "65659",
+              "en_text": "Time to plant the Scanner and get out of here."
             },
             {
               "sid": "3761",
@@ -288,14 +288,14 @@
             },
             {
               "sid": "19569",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Solder doesn’t know shit, but he did mention a guy called Nestor.",
               "uk_text": "Припій сам ні хріна не знає. Але він згадав якось Нестора."
             },
             {
               "sid": "19589",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Solder was just a pawn. He was working for a guy called Nestor.",
               "uk_text": "Припій — пішак. Він працював на якогось Нестора."
@@ -1366,14 +1366,14 @@
             },
             {
               "sid": "36689",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How do I know you’re not going to screw me?",
               "uk_text": "А звідки мені знати, що ти не кинеш мене?"
             },
             {
               "sid": "36691",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And what can I do?",
               "uk_text": "І що я можу зробити?"
@@ -1506,56 +1506,56 @@
             },
             {
               "sid": "37459",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What happened here?",
               "uk_text": "Що відбувається?"
             },
             {
               "sid": "37461",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for a man named Solder. Do you know him?",
               "uk_text": "Я шукаю людину на ім'я Припій. Знаєш такого?"
             },
             {
               "sid": "37623",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I know where Squint is.",
               "uk_text": "Я знаю, де Косий."
             },
             {
               "sid": "37701",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got a couple of questions.",
               "uk_text": "Є кілька питань."
             },
             {
               "sid": "37703",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What's the Ward?",
               "uk_text": "Що таке «Варта»?"
             },
             {
               "sid": "37705",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Mind telling me more about yourself?",
               "uk_text": "Розкажи про себе."
             },
             {
               "sid": "37707",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I see. That’s all I needed to know.",
               "uk_text": "Зрозумів, більше питань немає."
             },
             {
               "sid": "38016",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you really think it was Squint who killed your men near the cabin?",
               "uk_text": "Ти дійсно віриш, що це Косий убив твоїх людей?"
@@ -2276,7 +2276,7 @@
             },
             {
               "sid": "40554",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got what you are looking for.",
               "uk_text": "Сенсори в мене."
@@ -2290,7 +2290,7 @@
             },
             {
               "sid": "40564",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Is Squint a friend of yours?",
               "uk_text": "Косий — твій друг?"
@@ -2570,14 +2570,14 @@
             },
             {
               "sid": "42926",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What is the Ward, anyway?",
               "uk_text": "Що ця «Варта» взагалі таке?"
             },
             {
               "sid": "42930",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who should I ask about Solder?",
               "uk_text": "У кого мені за Припоя дізнатися?"
@@ -2598,14 +2598,14 @@
             },
             {
               "sid": "42942",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "They said you might be able to help with Solder.",
               "uk_text": "Мені сказали, що ти можеш допомогти з Припоєм."
             },
             {
               "sid": "42945",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Squint?",
               "uk_text": "Косий?"
@@ -2780,7 +2780,7 @@
             },
             {
               "sid": "43934",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why are these sensors more important than Squint?",
               "uk_text": "Чому ці сенсори важливіші за Косого?"
@@ -2794,7 +2794,7 @@
             },
             {
               "sid": "43941",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Does Uncle Lyonya work for you or something?",
               "uk_text": "Дядько Льоня працює на тебе?"
@@ -17396,7 +17396,7 @@
             },
             {
               "sid": "67402",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That’ll do. Hand it over.",
               "uk_text": "Годиться. Давай сюди."
@@ -17417,28 +17417,28 @@
             },
             {
               "sid": "67411",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve already got a detector.",
               "uk_text": "Детектор у мене вже є."
             },
             {
               "sid": "67414",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got anything more interesting?",
               "uk_text": "Може, цікавіше знайдеш?"
             },
             {
               "sid": "67427",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What were you doing here?",
               "uk_text": "Що ви тут робили?"
             },
             {
               "sid": "67429",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How long have you been in the Zone?",
               "uk_text": "Давно ти в Зоні?"

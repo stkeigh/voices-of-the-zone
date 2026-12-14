@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:39:33Z",
-  "generated_local": "2026-12-15 03:39 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:41:57Z",
+  "generated_local": "2026-12-15 03:41 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2281,
+  "spoken_wav_count": 2302,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 948,
-      "pending": 2071,
+      "ready": 969,
+      "pending": 2050,
       "keep_uk": 73,
-      "pct": 31.4,
+      "pct": 32.1,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 948,
-          "pending": 2071,
+          "ready": 969,
+          "pending": 2050,
           "keep_uk": 73,
-          "pct": 31.4,
+          "pct": 32.1,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "54555",
+              "sid": "54560",
               "en_text": "Easy now. I’m already leaving."
             },
             {
-              "sid": "44309",
-              "en_text": "Why did you kill Mastiff’s men in the tunnel?"
+              "sid": "32968",
+              "en_text": "I gave it some thought, and I’m not doing it."
             },
             {
               "sid": "51566",
@@ -1240,35 +1240,35 @@
             },
             {
               "sid": "36230",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A wager, huh? Let’s do it.",
               "uk_text": "Парі, кажеш? Давай."
             },
             {
               "sid": "36232",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why would you want to mess with this?",
               "uk_text": "Нащо тобі так заморочуватись?"
             },
             {
               "sid": "36234",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Is someone paying you to hunt blind dogs?",
               "uk_text": "Хтось платить тобі за сліпих собак?"
             },
             {
               "sid": "36236",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m too busy right now.",
               "uk_text": "Зараз немає часу."
             },
             {
               "sid": "36297",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "They say you buy these collars.",
               "uk_text": "Ходять чутки, ти скуповуєш такі нашийники."
@@ -2199,63 +2199,63 @@
             },
             {
               "sid": "40334",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you know anything about these collars?",
               "uk_text": "Тобі щось відомо про ці нашийники?"
             },
             {
               "sid": "40336",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I have to go.",
               "uk_text": "Я маю йти."
             },
             {
               "sid": "40341",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Nightingale is dead.",
               "uk_text": "Він загинув."
             },
             {
               "sid": "40343",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Beats me. I don’t work with him.",
               "uk_text": "Уявлення не маю, я з ним не працюю."
             },
             {
               "sid": "40345",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "He’s working on something else.",
               "uk_text": "У нього інші справи."
             },
             {
               "sid": "40347",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here’s what I’ve got.",
               "uk_text": "Ось, що маю."
             },
             {
               "sid": "40349",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found one of these on a bloodsucker.",
               "uk_text": "Один із них я знайшов на кровососі."
             },
             {
               "sid": "40351",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Is there anything you can tell me about the guy who’s buying these collars?",
               "uk_text": "А можеш щось розповісти про того, хто купує ці нашийники?"
             },
             {
               "sid": "40353",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hold on, I’ll bring them in a bit.",
               "uk_text": "Зажди, зараз принесу."
@@ -2304,7 +2304,7 @@
             },
             {
               "sid": "40601",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll do it. Let’s go.",
               "uk_text": "Я готовий, ходімо."
@@ -5874,21 +5874,21 @@
             },
             {
               "sid": "49343",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Captain, could I be of some use?",
               "uk_text": "Капітане, можу бути чимось корисним?"
             },
             {
               "sid": "49354",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why don’t you just discharge him?",
               "uk_text": "Чому б його не звільнити?"
             },
             {
               "sid": "49357",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll be back later. Maybe you’ll have something more serious for me then.",
               "uk_text": "Підійду пізніше. Може, щось більш серйозне буде."
@@ -5972,14 +5972,14 @@
             },
             {
               "sid": "49406",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got news about that Khoteyev guy we talked about.",
               "uk_text": "Є новини по Хотєєву, про які ми говорили."
             },
             {
               "sid": "49408",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The sergeant was supplying equipment to the Sultan’s bandits.",
               "uk_text": "Сержант поставляв спорягу султанівським бандитам."
@@ -10011,7 +10011,7 @@
             },
             {
               "sid": "56532",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Fine. What do you need me to do?",
               "uk_text": "Згоден. Що саме потрібно зробити?"

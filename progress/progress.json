@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:00:38Z",
-  "generated_local": "2026-12-15 02:00 Australia/Brisbane",
+  "generated_at": "2026-12-14T16:02:40Z",
+  "generated_local": "2026-12-15 02:02 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1677,
+  "spoken_wav_count": 1691,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 347,
-      "pending": 2672,
+      "ready": 361,
+      "pending": 2658,
       "keep_uk": 73,
-      "pct": 11.5,
+      "pct": 12.0,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 347,
-          "pending": 2672,
+          "ready": 361,
+          "pending": 2658,
           "keep_uk": 73,
-          "pct": 11.5,
+          "pct": 12.0,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,8 +42,8 @@
               "en_text": "Nope."
             },
             {
-              "sid": "41295",
-              "en_text": "What else is that field like?"
+              "sid": "46025",
+              "en_text": "That’s none of your business."
             },
             {
               "sid": "45642",
@@ -3991,14 +3991,14 @@
             },
             {
               "sid": "45990",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got it. Don't get your panties in a bunch, I'll stay out.",
               "uk_text": "Зрозумів. Не лізу — не кіпішуй."
             },
             {
               "sid": "45992",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t give a damn about your rules.",
               "uk_text": "Мені пофігу, що у вас тут заборонено."
@@ -4012,49 +4012,49 @@
             },
             {
               "sid": "46001",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Docent handed your stash over to me.",
               "uk_text": "Доцент здав твій схрон."
             },
             {
               "sid": "46003",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found it on my own.",
               "uk_text": "Сам знайшов."
             },
             {
               "sid": "46005",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I got the coordinates from Roosevelt.",
               "uk_text": "Рузвельт здав місце схрону."
             },
             {
               "sid": "46007",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why should I tell you? You’re already dead.",
               "uk_text": "Мертвим знання не потрібні."
             },
             {
               "sid": "46010",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need your PDA. I can trade it for the gun, or I can just take it.",
               "uk_text": "Потрібен твій КПК. Можу обміняти на ствол, або так забрати."
             },
             {
               "sid": "46012",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I want some coupons in exchange for your gun.",
               "uk_text": "Хочу ствол твій на купони поміняти."
             },
             {
               "sid": "46019",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Well, speak up.",
               "uk_text": "Ну, говори."
@@ -4082,21 +4082,21 @@
             },
             {
               "sid": "46025",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That’s none of your business.",
               "uk_text": "Це тебе не стосується."
             },
             {
               "sid": "46030",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What about you?",
               "uk_text": "А тобі можна?"
             },
             {
               "sid": "46034",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’m listening.",
               "uk_text": "Гаразд, давай миром."
@@ -4124,7 +4124,7 @@
             },
             {
               "sid": "46046",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need something more substantial than just your word.",
               "uk_text": "Твого слова замало, треба щось вагоміше."
@@ -5328,7 +5328,7 @@
             },
             {
               "sid": "48459",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I wanted to see your face once you realized I’ve got your gun.",
               "uk_text": "Та... Хотів на твою пику подивитися, коли свою пушку у мене побачиш."

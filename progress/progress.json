@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T15:49:50Z",
-  "generated_local": "2026-12-15 01:49 Australia/Brisbane",
+  "generated_at": "2026-12-14T15:53:51Z",
+  "generated_local": "2026-12-15 01:53 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1602,
+  "spoken_wav_count": 1627,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 272,
-      "pending": 2747,
+      "ready": 297,
+      "pending": 2722,
       "keep_uk": 73,
-      "pct": 9.0,
+      "pct": 9.8,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 272,
-          "pending": 2747,
+          "ready": 297,
+          "pending": 2722,
           "keep_uk": 73,
-          "pct": 9.0,
+          "pct": 9.8,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Nope."
             },
             {
-              "sid": "67411",
-              "en_text": "I’ve already got a detector."
+              "sid": "65655",
+              "en_text": "What the fuck happened here?"
             },
             {
-              "sid": "17091",
-              "en_text": "But it has to be me that goes there. Not you."
+              "sid": "39085",
+              "en_text": "Looks like you owe money to half of the Zone."
             },
             {
               "sid": "51566",
@@ -1387,21 +1387,21 @@
             },
             {
               "sid": "36818",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Scared? You must have me confused with someone else. Nothing to be scared about.",
               "uk_text": "Сциканув? Ти мене з кимось плутаєш, мабуть. Було б тут чого боятися."
             },
             {
               "sid": "36820",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Should I be?",
               "uk_text": "А в мене є причина?"
             },
             {
               "sid": "36822",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m not done here yet. I just wanted to chat for a bit.",
               "uk_text": "У мене тут ще справи, просто поспілкуватися хотів."
@@ -2906,14 +2906,14 @@
             },
             {
               "sid": "44357",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Lens sent me. He said he lost contact with your group.",
               "uk_text": "Мені Лінза відправив. Сказав, ваша група перестала виходити на зв'язок."
             },
             {
               "sid": "44360",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What happened?",
               "uk_text": "Що з тобою сталося?"
@@ -2927,21 +2927,21 @@
             },
             {
               "sid": "44367",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sure, I can help. Do you know where the Monolithian took Mastiff?",
               "uk_text": "Я допоможу. Не знаєш, куди монолітівець міг потягти Мастифа?"
             },
             {
               "sid": "44369",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me exactly what happened.",
               "uk_text": "Розкажи по-порядку, що тут сталося."
             },
             {
               "sid": "44373",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What's a Monolithian?",
               "uk_text": "Монолітівець? Це ще хто?"
@@ -3249,7 +3249,7 @@
             },
             {
               "sid": "44903",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for the Colonel. Zotov sent me.",
               "uk_text": "Я до полковника. Від Зотова."
@@ -3361,28 +3361,28 @@
             },
             {
               "sid": "45043",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Calm down. I’m here to talk.",
               "uk_text": "Тш, шум не підіймай. Я поговорити."
             },
             {
               "sid": "45048",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got everything I wanted. Go to the balcony with your hands up. The Wardens will know we made a deal.",
               "uk_text": "Я дізнався все, що хотів. Виходь на балкон з піднятими руками. Варта зрозуміє, що ми домовились."
             },
             {
               "sid": "45051",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m already involved. I just need to figure out how. What kinds of deals?",
               "uk_text": "А я вже вліз. І тепер хочу розібратися, в що саме. Які нафіг схеми?"
             },
             {
               "sid": "45054",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Diode? Who’s that?",
               "uk_text": "Паяльник? Це взагалі хто?"
@@ -3697,7 +3697,7 @@
             },
             {
               "sid": "45463",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’ve got the Ward at your doorstep. Tell me where Nestor is, and Korshunov won’t send his men in.",
               "uk_text": "У тебе «Варта» на порозі. Розповіси, де Нестор — Коршунов не відправить людей на штурм."
@@ -3774,7 +3774,7 @@
             },
             {
               "sid": "45577",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for the Colonel. Zotov sent me.",
               "uk_text": "Я до полковника. Від Зотова."
@@ -4362,7 +4362,7 @@
             },
             {
               "sid": "46667",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What the hell, Colonel?",
               "uk_text": "От срань..."
@@ -4754,7 +4754,7 @@
             },
             {
               "sid": "47728",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "They keep the place secure for SIRCAA.",
               "uk_text": "Охороняє НДІЧАЗ."
@@ -5090,7 +5090,7 @@
             },
             {
               "sid": "48200",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Skif.",
               "uk_text": "Скіф."
@@ -7106,7 +7106,7 @@
             },
             {
               "sid": "51525",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sounds like your group was attacked by a mutant. A Poltergeist.",
               "uk_text": "З того, що ти розказав, схоже, на вас напав мутант. Полтергейст."
@@ -10508,21 +10508,21 @@
             },
             {
               "sid": "57184",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’d like to smooth things over with you guys. I can’t have a drink in peace when they’re staring at me like that. This isn’t a deal.",
               "uk_text": "Мені б з вами непорозуміння утрясти, а то поки сядеш склянку пропустити, від поглядів спина димить. Це не діло."
             },
             {
               "sid": "57187",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here. I hope this helps.",
               "uk_text": "Ось, сподіваюся, це допоможе."
             },
             {
               "sid": "57188",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need to think about it.",
               "uk_text": "Мені треба подумати."
@@ -13203,14 +13203,14 @@
             },
             {
               "sid": "63430",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Right. He did.",
               "uk_text": "Не здається. Звідти і прийшов."
             },
             {
               "sid": "63432",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your guess is as good as mine.",
               "uk_text": "Коли здається — треба хреститись."
@@ -13378,7 +13378,7 @@
             },
             {
               "sid": "63677",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about the Slag Heap.",
               "uk_text": "Розкажи мені про Терикон."

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T15:53:51Z",
-  "generated_local": "2026-12-15 01:53 Australia/Brisbane",
+  "generated_at": "2026-12-14T15:54:35Z",
+  "generated_local": "2026-12-15 01:54 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1627,
+  "spoken_wav_count": 1629,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 297,
-      "pending": 2722,
+      "ready": 299,
+      "pending": 2720,
       "keep_uk": 73,
-      "pct": 9.8,
+      "pct": 9.9,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 297,
-          "pending": 2722,
+          "ready": 299,
+          "pending": 2720,
           "keep_uk": 73,
-          "pct": 9.8,
+          "pct": 9.9,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -4334,7 +4334,7 @@
             },
             {
               "sid": "46643",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Setting up ambushes. Attacking. Robbing.",
               "uk_text": "Влаштовують засідки. Нападають. Грабують."
@@ -4761,7 +4761,7 @@
             },
             {
               "sid": "47730",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Taking over the Zone. Stealing whatever they want.",
               "uk_text": "Захоплює Зону. Бере, що хоче."

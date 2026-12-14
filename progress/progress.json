@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:38:39Z",
-  "generated_local": "2026-12-15 03:38 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:39:33Z",
+  "generated_local": "2026-12-15 03:39 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2277,
+  "spoken_wav_count": 2281,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 944,
-      "pending": 2075,
+      "ready": 948,
+      "pending": 2071,
       "keep_uk": 73,
-      "pct": 31.3,
+      "pct": 31.4,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 944,
-          "pending": 2075,
+          "ready": 948,
+          "pending": 2071,
           "keep_uk": 73,
-          "pct": 31.3,
+          "pct": 31.4,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -5909,14 +5909,14 @@
             },
             {
               "sid": "49371",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who am I supposed to give this to?",
               "uk_text": "Кому я маю віддати товар?"
             },
             {
               "sid": "49373",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What's in the box, if you don't mind me asking?",
               "uk_text": "І що в посилці, якщо не секрет?"
@@ -5986,7 +5986,7 @@
             },
             {
               "sid": "49411",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yeah, got it, heading back.",
               "uk_text": "Так, забрав, повертаю."
@@ -7036,7 +7036,7 @@
             },
             {
               "sid": "51461",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not right now.",
               "uk_text": "Поки не до цього."

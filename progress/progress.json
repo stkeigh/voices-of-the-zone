@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:03:49Z",
-  "generated_local": "2026-12-15 02:03 Australia/Brisbane",
+  "generated_at": "2026-12-14T16:06:56Z",
+  "generated_local": "2026-12-15 02:06 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1702,
+  "spoken_wav_count": 1727,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 372,
-      "pending": 2647,
+      "ready": 397,
+      "pending": 2622,
       "keep_uk": 73,
-      "pct": 12.3,
+      "pct": 13.2,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 372,
-          "pending": 2647,
+          "ready": 397,
+          "pending": 2622,
           "keep_uk": 73,
-          "pct": 12.3,
+          "pct": 13.2,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Nope."
             },
             {
-              "sid": "41295",
-              "en_text": "What else is that field like?"
+              "sid": "46569",
+              "en_text": "Tell me more about that Shah."
             },
             {
-              "sid": "15523",
-              "en_text": "What kind of artifact? How could it help you?"
+              "sid": "17091",
+              "en_text": "But it has to be me that goes there. Not you."
             },
             {
               "sid": "51566",
@@ -2423,14 +2423,14 @@
             },
             {
               "sid": "40814",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright. Here they are.",
               "uk_text": "Так. Ось вони."
             },
             {
               "sid": "40816",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found them, but my services aren’t free.",
               "uk_text": "Доки я знайшов, але я не працюю за так."
@@ -3718,14 +3718,14 @@
             },
             {
               "sid": "45482",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Nestor. The Scanner. Ring a bell? The only right answer is an honest one.",
               "uk_text": "Нестор. Сканер. Щось пригадуєш? Єдина правильна відповідь тут — чесна."
             },
             {
               "sid": "45483",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Look familiar?",
               "uk_text": "Знайшов це на бандитах. Знайоме?"
@@ -3802,42 +3802,42 @@
             },
             {
               "sid": "45596",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’ve got problems. That’s obvious. I can help you deal with them... in exchange for some information.",
               "uk_text": "У тебе проблеми. Це очевидно. Я можу з ними допомогти... В обмін на деяку інформацію."
             },
             {
               "sid": "45598",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you have a choice? The bandits have got you by the balls, and I don’t think they’re going to let you go.",
               "uk_text": "А у тебе є вибір? Бандити тебе тримають за яйця, і щось мені не здається, що збираються відпускати."
             },
             {
               "sid": "45600",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Where can I find Nestor?",
               "uk_text": "Де знайти Нестора?"
             },
             {
               "sid": "45603",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What happened to you? Don’t spare any details.",
               "uk_text": "Що з тобою сталось? Давай усі подробиці."
             },
             {
               "sid": "45607",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You sure know a lot about the Scanners for an ordinary tech. How?",
               "uk_text": "Ти явно багато знаєш про сканери, як для простого техніка. Звідки?"
             },
             {
               "sid": "45611",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’ll have a look at your workshop.",
               "uk_text": "Гаразд, загляну в твою майстерню."
@@ -3851,21 +3851,21 @@
             },
             {
               "sid": "45644",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Any idea who they were working for?",
               "uk_text": "Є ідеї, чиї то були люди?"
             },
             {
               "sid": "45648",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you think whoever sent those men after you has Nestor?",
               "uk_text": "Думаєш, Нестор у тих, хто навів на тебе цих людей?"
             },
             {
               "sid": "45651",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’ll go have a look.",
               "uk_text": "Гаразд, я перевірю."
@@ -4271,63 +4271,63 @@
             },
             {
               "sid": "46527",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "First me. Your people attacked me and took my scanner?",
               "uk_text": "Спочатку я. Це твої люди напали на мене й забрали мій сканер?"
             },
             {
               "sid": "46530",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "But I’ve got proof you ordered Nestor to be taken.",
               "uk_text": "Але у мене є докази, що це ти наказав узяти Нестора."
             },
             {
               "sid": "46537",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You know who went after your guys?",
               "uk_text": "Ти знаєш, хто напав на твоїх людей?"
             },
             {
               "sid": "46540",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I hope that’s enough.",
               "uk_text": "Сподіваюся, цього буде досить."
             },
             {
               "sid": "46561",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That's cash for sure. Any other deals?",
               "uk_text": "Це достобіса грошей. Є якість інші варіанти?"
             },
             {
               "sid": "46565",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let’s say I’ll go through with it.",
               "uk_text": "Припустимо, я погодився."
             },
             {
               "sid": "46569",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me more about that Shah.",
               "uk_text": "Розкажи більше про того Шаха."
             },
             {
               "sid": "46572",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kind of guy is that Roosevelt?",
               "uk_text": "Що за людина той Рузвельт?"
             },
             {
               "sid": "46575",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Or I take this myself.",
               "uk_text": "Або я заберу цю річ сам."
@@ -4453,7 +4453,7 @@
             },
             {
               "sid": "46989",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll think about your proposal.",
               "uk_text": "Я подумаю над твоєю пропозицією."
@@ -4684,7 +4684,7 @@
             },
             {
               "sid": "47538",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you suspect anybody in particular for the attack?",
               "uk_text": "Підозрюєш когось у нападі?"
@@ -5258,7 +5258,7 @@
             },
             {
               "sid": "48327",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s that? ‘Project X’?",
               "uk_text": "Що таке Проєкт «Х»?"

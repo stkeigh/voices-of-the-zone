@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T14:48:35Z",
-  "generated_local": "2026-12-15 00:48 Australia/Brisbane",
+  "generated_at": "2026-12-14T14:53:55Z",
+  "generated_local": "2026-12-15 00:53 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1402,
+  "spoken_wav_count": 1415,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 75,
-      "pending": 2944,
+      "ready": 88,
+      "pending": 2931,
       "keep_uk": 73,
-      "pct": 2.5,
+      "pct": 2.9,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 75,
-          "pending": 2944,
+          "ready": 88,
+          "pending": 2931,
           "keep_uk": 73,
-          "pct": 2.5,
+          "pct": 2.9,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -46,8 +46,8 @@
               "en_text": "What exactly does a guide do?"
             },
             {
-              "sid": "45489",
-              "en_text": "I thought you were leaving the Zone immediately."
+              "sid": "65659",
+              "en_text": "Time to plant the Scanner and get out of here."
             },
             {
               "sid": "37158",
@@ -106,7 +106,7 @@
             },
             {
               "sid": "3341",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "My part is done. Tell me about Solder now.",
               "uk_text": "Я свою частину угоди виконав. Тепер розповідай про Припоя."
@@ -1338,7 +1338,7 @@
             },
             {
               "sid": "36496",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Information needed. About Squint.",
               "uk_text": "Потрібна інформація. Про Косого."
@@ -2311,63 +2311,63 @@
             },
             {
               "sid": "40610",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me more about IPSF.",
               "uk_text": "Розкажи детальніше про цей МСОП."
             },
             {
               "sid": "40612",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who do I look like, according to you?",
               "uk_text": "А на кого я, по-твоєму, схожий?"
             },
             {
               "sid": "40614",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not many. That’s all you’ve figured out?",
               "uk_text": "Не густо. Це все, що ти з'ясував?"
             },
             {
               "sid": "40616",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I activated one device. Then a flood of light, the Ward, and three unknowns who tried to kill everyone.",
               "uk_text": "Я активував один пристрій. Ну, а далі — фонтан світла, «Варта» і троє невідомих, що намагалися всіх убити."
             },
             {
               "sid": "40618",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What I did there is my problem. What you did there? Good question.",
               "uk_text": "Що я там робив — мої проблеми. А от що ти там забув — гарне питання."
             },
             {
               "sid": "40621",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Am I supposed to just believe that? If you’ve got skin in the game, say so. If you don’t, back off.",
               "uk_text": "І я маю просто взяти й повірити? Якщо в тебе є свій інтерес, кажи прямо. А ні — відвали."
             },
             {
               "sid": "40623",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Just tell me what to do next.",
               "uk_text": "Просто скажи, що робити далі."
             },
             {
               "sid": "40625",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about Sukhin.",
               "uk_text": "Розкажи про Сухіна."
             },
             {
               "sid": "40627",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me more about the Sphere.",
               "uk_text": "Розкажи детальніше про «Сферу»."
@@ -2388,7 +2388,7 @@
             },
             {
               "sid": "40663",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Then I’m off to the Sphere.",
               "uk_text": "Отже, час вирушати на «Сферу»."
@@ -3914,7 +3914,7 @@
             },
             {
               "sid": "45818",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So? Monsters?",
               "uk_text": "І що? Там монстри?"

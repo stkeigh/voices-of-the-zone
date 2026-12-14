@@ -1,9 +1,12 @@
 /**
  * Voices of the Zone — light progressive enhancement.
- * Filter roster, tab line lists, announce counts (HCI: feedback + recognition).
+ * Filter roster, tab line lists, sticky list chrome volume, announce counts.
  */
 (function () {
   "use strict";
+
+  var VOL_KEY = "votz-list-volume";
+  var MUTE_KEY = "votz-list-muted";
 
   function ready(fn) {
     if (document.readyState !== "loading") fn();
@@ -31,7 +34,6 @@
       }
     }
 
-    // Pause other mini-players when one starts (one voice at a time).
     roster.addEventListener(
       "play",
       function (e) {
@@ -83,7 +85,6 @@
       apply(btn.getAttribute("data-filter"));
     });
 
-    // Default: ready for review — reviewer's primary task (goal focus).
     apply("ready");
   }
 
@@ -94,8 +95,14 @@
     return m + ":" + (s < 10 ? "0" : "") + s;
   }
 
+  function allListAudio() {
+    return document.querySelectorAll(
+      ".line-player audio, .mini-player audio, .sample audio"
+    );
+  }
+
   function pauseOthers(exceptAudio) {
-    document.querySelectorAll(".line-player audio, .mini-player audio, .sample audio").forEach(function (a) {
+    allListAudio().forEach(function (a) {
       if (a !== exceptAudio) {
         a.pause();
         var wrap = a.closest(".line-player");
@@ -110,14 +117,96 @@
     });
   }
 
+  function applyMasterVolume(vol, muted) {
+    allListAudio().forEach(function (a) {
+      a.volume = muted ? 0 : vol;
+      a.muted = muted;
+    });
+  }
+
+  function syncListChromeHeights() {
+    var nav = document.querySelector(".topnav");
+    var chrome = document.getElementById("list-chrome");
+    if (nav) {
+      document.documentElement.style.setProperty(
+        "--nav-sticky",
+        Math.ceil(nav.getBoundingClientRect().height) + "px"
+      );
+    }
+    if (chrome) {
+      document.documentElement.style.setProperty(
+        "--list-chrome-h",
+        Math.ceil(chrome.getBoundingClientRect().height) + "px"
+      );
+    }
+  }
+
+  function initListVolume() {
+    var range = document.getElementById("list-volume");
+    var muteBtn = document.getElementById("list-vol-mute");
+    if (!range) return;
+
+    var vol = 1;
+    var muted = false;
+    try {
+      var stored = localStorage.getItem(VOL_KEY);
+      if (stored != null) vol = Math.min(1, Math.max(0, Number(stored)));
+      muted = localStorage.getItem(MUTE_KEY) === "1";
+    } catch (e) {}
+
+    range.value = String(vol);
+
+    function syncMuteUi() {
+      if (!muteBtn) return;
+      muteBtn.setAttribute("aria-pressed", muted ? "true" : "false");
+      muteBtn.setAttribute("aria-label", muted ? "Unmute" : "Mute");
+      var on = muteBtn.querySelector(".lv-icon-on");
+      var off = muteBtn.querySelector(".lv-icon-off");
+      if (on) on.hidden = muted;
+      if (off) off.hidden = !muted;
+    }
+
+    function commit() {
+      applyMasterVolume(vol, muted);
+      try {
+        localStorage.setItem(VOL_KEY, String(vol));
+        localStorage.setItem(MUTE_KEY, muted ? "1" : "0");
+      } catch (e) {}
+      syncMuteUi();
+    }
+
+    range.addEventListener("input", function () {
+      vol = Number(range.value);
+      if (vol > 0) muted = false;
+      commit();
+    });
+    if (muteBtn) {
+      muteBtn.addEventListener("click", function () {
+        muted = !muted;
+        commit();
+      });
+    }
+
+    commit();
+    // New audio nodes (lazy) pick up volume on play via play handler below.
+    document.addEventListener(
+      "play",
+      function (e) {
+        var a = e.target;
+        if (!a || a.tagName !== "AUDIO") return;
+        a.volume = muted ? 0 : vol;
+        a.muted = muted;
+      },
+      true
+    );
+  }
+
   function initLinePlayers() {
     document.querySelectorAll(".line-player").forEach(function (wrap) {
       var audio = wrap.querySelector("audio");
       var playBtn = wrap.querySelector(".lp-play");
       var seek = wrap.querySelector(".lp-seek");
       var time = wrap.querySelector(".lp-time");
-      var muteBtn = wrap.querySelector(".lp-mute");
-      var vol = wrap.querySelector(".lp-vol");
       var iconPlay = wrap.querySelector(".lp-icon-play");
       var iconPause = wrap.querySelector(".lp-icon-pause");
       if (!audio || !playBtn || !seek || !time) return;
@@ -159,19 +248,6 @@
         syncTime();
       });
 
-      if (vol) {
-        vol.addEventListener("input", function () {
-          audio.volume = Number(vol.value);
-          if (audio.volume > 0) audio.muted = false;
-        });
-      }
-      if (muteBtn) {
-        muteBtn.addEventListener("click", function () {
-          audio.muted = !audio.muted;
-          muteBtn.setAttribute("aria-pressed", audio.muted ? "true" : "false");
-        });
-      }
-
       audio.addEventListener("play", function () {
         pauseOthers(audio);
         syncIcons();
@@ -190,6 +266,9 @@
   ready(function () {
     filterRoster();
     lineTabs();
+    initListVolume();
     initLinePlayers();
+    syncListChromeHeights();
+    window.addEventListener("resize", syncListChromeHeights);
   });
 })();

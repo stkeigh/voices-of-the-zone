@@ -55,14 +55,26 @@
   <p class="sub">Listen first — this is the review loop. Embedded MP3s from the latest Spoken batch.</p>
   <div class="samples"><p class="missing">No samples ready for review yet. Check back after the next batch.</p></div>
 </section>
-<section class="section" aria-labelledby="lines-h">
+<section class="section section-wide" aria-labelledby="lines-h" id="line-inventory">
   <h2 id="lines-h">Line inventory</h2>
   <p class="sub">Defaults to <b>ready for review</b>. Each row compares <b>Ukrainian</b> original, <b>English (vanilla)</b>, and <b>Voices of the Zone</b> (text + audio). Open this page from a local clone of the listen repo so the MP3s load.</p>
-  <div class="tabs" id="line-tabs" role="tablist" aria-label="Filter lines by status">
-    <button type="button" role="tab" data-filter="ready" aria-selected="true">Ready for review (0)</button>
-    <button type="button" role="tab" data-filter="pending" aria-selected="false">Pending (1)</button>
-    <button type="button" role="tab" data-filter="keep_uk" aria-selected="false">Keep UA (0)</button>
-    <button type="button" role="tab" data-filter="all" aria-selected="false">All (1)</button>
+  <div class="list-chrome" id="list-chrome">
+    <div class="list-chrome-inner">
+      <div class="tabs" id="line-tabs" role="tablist" aria-label="Filter lines by status">
+        <button type="button" role="tab" data-filter="ready" aria-selected="true">Ready for review (0)</button>
+        <button type="button" role="tab" data-filter="pending" aria-selected="false">Pending (1)</button>
+        <button type="button" role="tab" data-filter="keep_uk" aria-selected="false">Keep UA (0)</button>
+        <button type="button" role="tab" data-filter="all" aria-selected="false">All (1)</button>
+      </div>
+      <div class="list-vol" title="Master volume for all line players">
+        <button type="button" class="list-vol-mute" id="list-vol-mute" aria-label="Mute" aria-pressed="false">
+          <svg class="lv-icon-on" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M2 6h3l3-3v10L5 10H2V6zm8.5 2a2.5 2.5 0 0 1-1.2 2.1l.7 1.1A3.8 3.8 0 0 0 12 8a3.8 3.8 0 0 0-2-3.3l-.7 1.1A2.5 2.5 0 0 1 10.5 8z"/></svg>
+          <svg class="lv-icon-off" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" hidden><path fill="currentColor" d="M2 6h3l3-3v10L5 10H2V6zm11.1-2.1l-.7.7L14.1 6l-1.7 1.4.7.7L14.8 6.7 16.5 8l.7-.7L15.5 6l1.7-1.4-.7-.7L14.8 5.3z"/></svg>
+        </button>
+        <label class="list-vol-label" for="list-volume">Vol</label>
+        <input class="list-vol-range" id="list-volume" type="range" min="0" max="1" step="0.05" value="1" aria-label="Master volume">
+      </div>
+    </div>
   </div>
   <p class="filter-meta" id="line-count" aria-live="polite"></p>
   <table class="lines lines-compare" id="line-table"><thead><tr><th scope="col">sid</th><th scope="col">status</th><th scope="col">compare</th></tr></thead>
@@ -78,7 +90,7 @@
 
 <footer class="site-foot" role="contentinfo">
   Private archive · Spoken wavs on disk: 3061 ·
-  Updated <span id="gen">2026-12-14 14:09 Australia/Brisbane</span>
+  Updated <span id="gen">2026-12-14 17:53 Australia/Brisbane</span>
   · Samples play from embedded audio · Vanilla paks untouched
 </footer>
 </div>

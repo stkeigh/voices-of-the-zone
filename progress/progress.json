@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:45:34Z",
-  "generated_local": "2026-12-15 02:45 Australia/Brisbane",
+  "generated_at": "2026-12-14T16:46:06Z",
+  "generated_local": "2026-12-15 02:46 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1952,
+  "spoken_wav_count": 1953,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 620,
-      "pending": 2399,
+      "ready": 621,
+      "pending": 2398,
       "keep_uk": 73,
-      "pct": 20.5,
+      "pct": 20.6,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 620,
-          "pending": 2399,
+          "ready": 621,
+          "pending": 2398,
           "keep_uk": 73,
-          "pct": 20.5,
+          "pct": 20.6,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,8 +42,8 @@
               "en_text": "Skif."
             },
             {
-              "sid": "40627",
-              "en_text": "Tell me more about the Sphere."
+              "sid": "40770",
+              "en_text": "I found your icon. Here it is."
             },
             {
               "sid": "39085",
@@ -13224,7 +13224,7 @@
             },
             {
               "sid": "63521",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about the Rookie Village.",
               "uk_text": "Розкажи мені про село новачків."

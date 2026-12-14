@@ -8,8 +8,8 @@ What still fails on a private repo: `<audio src="https://raw.githubusercontent.c
 
 | Approach | Private? | Plays? | Notes |
 |----------|----------|--------|--------|
-| **Base64 MP3 inside HTML** (`progress/index.html` samples) | Yes | **Yes — works from GitHub HTML** | Preferred for a few lines per character; page grows with each embed |
-| **Relative `audio/*.mp3` + local HTML** | Yes | After clone/ZIP | Fine for more samples; needs files next to the page |
+| **Base64 MP3 inside HTML** (hero samples) | Yes | **Yes — works from GitHub HTML** | A few lines per character only |
+| **Relative `characters/<id>/audio/*.mp3`** | Yes | After clone/ZIP / local open | **UK + English vanilla + Voices of the Zone** compare players on character pages |
 | **Local `listen_server.py`** | Yes | Yes | Full work-tree wavs; not on GitHub |
 | **GitHub Pages** | Content becomes public | Yes | Avoid for this private listen repo |
 | **Token in a public URL / proxy** | Leaky | Yes | Don’t |
@@ -17,8 +17,8 @@ What still fails on a private repo: `<audio src="https://raw.githubusercontent.c
 ## Practical workflow
 
 1. Docs + progress stay on [Voices of the Zone](https://github.com/OctoKeights/Voices-Of-The-Zone).
-2. `build_character_progress.py` embeds a small set of sample MP3s per priority character.
-3. Open the HTML (from GitHub download, clone, or any viewer that loads the file) → play samples.
-4. Full Spoken wav trees stay on `D:\Stalker2_VoiceMod_Work` only.
+2. `build_character_progress.py` embeds a small set of sample MP3s per priority character, and ships compact compare MP3s (`{sid}.uk.mp3`, `{sid}.en.mp3`, `{sid}.votz.mp3`) next to each character page.
+3. Clone or open the HTML locally → play the three-way compare on each line.
+4. Full Spoken / game wav trees stay on `D:\Stalker2_VoiceMod_Work` only.
 
-We do **not** commit thousands of game wavs to GitHub.
+We do **not** commit thousands of raw game wavs to GitHub — only the small review MP3s.

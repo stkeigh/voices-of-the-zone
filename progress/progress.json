@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T19:06:18Z",
-  "generated_local": "2026-12-15 05:06 Australia/Brisbane",
+  "generated_at": "2026-12-14T19:07:34Z",
+  "generated_local": "2026-12-15 05:07 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2702,
+  "spoken_wav_count": 2710,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1369,
-      "pending": 1650,
+      "ready": 1377,
+      "pending": 1642,
       "keep_uk": 73,
-      "pct": 45.3,
+      "pct": 45.6,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1369,
-          "pending": 1650,
+          "ready": 1377,
+          "pending": 1642,
           "keep_uk": 73,
-          "pct": 45.3,
+          "pct": 45.6,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "53809",
-              "en_text": "I’ll find them on my own then."
+              "sid": "54555",
+              "en_text": "Easy now. I’m already leaving."
             },
             {
-              "sid": "47066",
-              "en_text": "You say you got the finest bread in the Zone?"
+              "sid": "67438",
+              "en_text": "No one sent me. Guess today’s your lucky day."
             },
             {
               "sid": "51566",
@@ -14043,7 +14043,7 @@
             },
             {
               "sid": "64572",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A simple ‘thank you’ won’t do. I’m more interested in the reward.",
               "uk_text": "«Дякую» на хліб не намажеш. Мене винагорода цікавить."
@@ -15933,28 +15933,28 @@
             },
             {
               "sid": "65805",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Take it, soldier. I don’t want any trouble.",
               "uk_text": "Ну гаразд, тримай. Розійдемося по-доброму."
             },
             {
               "sid": "65810",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Maybe you still owe me something...",
               "uk_text": "Може, щось іще тобі віддати?"
             },
             {
               "sid": "65816",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who’s this Trickster guy? I heard him over the radio.",
               "uk_text": "Хто такий— Факір? Я чув його радіоповідомлення."
             },
             {
               "sid": "65817",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright then, grab your flash drive. And hurry up before the Ward comes to check on their patrol.",
               "uk_text": "Тримай свою флешку. І поквапся, поки «Варта» не прийшла перевірити, що з її патрулем."
@@ -16388,14 +16388,14 @@
             },
             {
               "sid": "66375",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So that's why you're shaking with this flash drive. But why does the Ward want it?",
               "uk_text": "Ну тоді зрозуміло, чому над цією флешкою трясешся. Але навіщо вона «Варті»?"
             },
             {
               "sid": "66379",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Well, for such valuable data, there's an extra fee.",
               "uk_text": "Ну, за такі цінні дані варто доплатити."
@@ -17935,7 +17935,7 @@
             },
             {
               "sid": "68043",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not here, soldiers. Let the professor go and leave us alone.",
               "uk_text": "Не туди воюєте, бійці. Відпускайте доцента та йдіть собі."

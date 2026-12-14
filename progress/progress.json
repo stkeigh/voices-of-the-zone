@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:58:40Z",
-  "generated_local": "2026-12-15 03:58 Australia/Brisbane",
+  "generated_at": "2026-12-14T18:00:31Z",
+  "generated_local": "2026-12-15 04:00 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2402,
+  "spoken_wav_count": 2415,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1069,
-      "pending": 1950,
+      "ready": 1082,
+      "pending": 1937,
       "keep_uk": 73,
-      "pct": 35.4,
+      "pct": 35.8,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1069,
-          "pending": 1950,
+          "ready": 1082,
+          "pending": 1937,
           "keep_uk": 73,
-          "pct": 35.4,
+          "pct": 35.8,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "67414",
-              "en_text": "Got anything more interesting?"
+              "sid": "65665",
+              "en_text": "I’ve already got the artifact."
             },
             {
-              "sid": "15523",
-              "en_text": "What kind of artifact? How could it help you?"
+              "sid": "53439",
+              "en_text": "He asked to show you this. You recognize it?"
             },
             {
               "sid": "51566",
@@ -6392,35 +6392,35 @@
             },
             {
               "sid": "50221",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You said you had a proposal for me.",
               "uk_text": "Ти казала, для мене є справа."
             },
             {
               "sid": "50237",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll take the job.",
               "uk_text": "Беруся за твоє замовлення."
             },
             {
               "sid": "50246",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Those are your internal issues. I'll stay out of it.",
               "uk_text": "Це ваші внутрішні проблеми. Я туди лізти не буду"
             },
             {
               "sid": "50248",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remind me of what you wanted me to do.",
               "uk_text": "Нагадай деталі справи."
             },
             {
               "sid": "50250",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got it, no more questions.",
               "uk_text": "Зрозумів, питань більше нема."
@@ -6441,7 +6441,7 @@
             },
             {
               "sid": "50286",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "When Kalina hired me to take you out.",
               "uk_text": "Коли намані табе замовила."
@@ -8996,14 +8996,14 @@
             },
             {
               "sid": "54048",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Take the case if it's that important to you.",
               "uk_text": "Тримай кейс, якщо він так потрібен."
             },
             {
               "sid": "54051",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'll manage without the case.",
               "uk_text": "Обійдешся без кейса."
@@ -9724,7 +9724,7 @@
             },
             {
               "sid": "55881",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "If anyone or anything gets in my way, I clear it out.",
               "uk_text": "Якщо хтось чи щось мені заважає — я це усуваю."
@@ -9766,21 +9766,21 @@
             },
             {
               "sid": "55903",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What about the Sultansk now?",
               "uk_text": "що тепер буде з Султанським."
             },
             {
               "sid": "55907",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And where did Kalina disappear to?",
               "uk_text": "А що тепер з калиною?"
             },
             {
               "sid": "55909",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, I have to go.",
               "uk_text": "Ну, мені час."
@@ -10564,7 +10564,7 @@
             },
             {
               "sid": "57259",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How does it feel to be back at it again?",
               "uk_text": "І як воно, працювати на старому місці?"

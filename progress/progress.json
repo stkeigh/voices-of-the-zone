@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:28:30Z",
-  "generated_local": "2026-12-15 02:28 Australia/Brisbane",
+  "generated_at": "2026-12-14T16:30:41Z",
+  "generated_local": "2026-12-15 02:30 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1859,
+  "spoken_wav_count": 1877,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 528,
-      "pending": 2491,
+      "ready": 546,
+      "pending": 2473,
       "keep_uk": 73,
-      "pct": 17.5,
+      "pct": 18.1,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 528,
-          "pending": 2491,
+          "ready": 546,
+          "pending": 2473,
           "keep_uk": 73,
-          "pct": 17.5,
+          "pct": 18.1,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,8 +42,8 @@
               "en_text": "Skif."
             },
             {
-              "sid": "39123",
-              "en_text": "No need to shoot. I’m leaving."
+              "sid": "63780",
+              "en_text": "That’s not what interests me."
             },
             {
               "sid": "17091",
@@ -1156,70 +1156,70 @@
             },
             {
               "sid": "35144",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hmm... Pour some. Why not?",
               "uk_text": "Хм... Наливай. Чому б ні?"
             },
             {
               "sid": "35147",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here’s to our health.",
               "uk_text": "Нехай буде... за здоров'я."
             },
             {
               "sid": "35150",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here’s to the fallen.",
               "uk_text": "За тих, хто загинув."
             },
             {
               "sid": "35152",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let's... let's to the Zone.",
               "uk_text": "А давайте... давайте за Зону."
             },
             {
               "sid": "35154",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here’s to good company.",
               "uk_text": "Та... за добру компанію."
             },
             {
               "sid": "35157",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Well, I might pass. I'm looking for work.",
               "uk_text": "Та, мабуть, відмовлюсь. Я роботу шукаю."
             },
             {
               "sid": "35162",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, I’ll do it. But no vodka as payment.",
               "uk_text": "Гаразд, сходжу. Але горілку у винагороду не пропонувати."
             },
             {
               "sid": "35165",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why don’t you do it yourself?",
               "uk_text": "А чому б вам, самим не піти?"
             },
             {
               "sid": "35169",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Scavenging through other people’ stash isn't my thing.",
               "uk_text": "В чужих схронах шаритися мені не цікаво."
             },
             {
               "sid": "35174",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Did you already give your friend the vodka?",
               "uk_text": "А ви другу вже передали горілку?"
@@ -3102,14 +3102,14 @@
             },
             {
               "sid": "44790",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Could you remind me what we agreed on?",
               "uk_text": "Краще нагадайте, про що ми домовились."
             },
             {
               "sid": "44793",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, clear.",
               "uk_text": "Добре, все ясно."
@@ -3186,28 +3186,28 @@
             },
             {
               "sid": "44859",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You asked me to put vodka in his stashes. I did that.",
               "uk_text": "Ви просили розкидати горілку по схронах. Я розкидав."
             },
             {
               "sid": "44860",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Panas can’t stand digging through trash with you anymore. He wants to explore the Zone.",
               "uk_text": "Панасу набридло разом з вами в смітті копирсатися. Він Зону вирішив досліджувати."
             },
             {
               "sid": "44861",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Maybe they gave me methanol? He didn’t come back.",
               "uk_text": "Може, ви мені шмурдяк дали? От він і не повернувся."
             },
             {
               "sid": "44869",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Drink yourselves. I’ll skip it.",
               "uk_text": "Пийте самі. Обійдуся."
@@ -19629,7 +19629,7 @@
             },
             {
               "sid": "86454",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you have any work for me?",
               "uk_text": "Робота для мене знайдеться?"
@@ -19741,7 +19741,7 @@
             },
             {
               "sid": "86653",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why do you need the emitter? Want to sell it?",
               "uk_text": "Для чого тобі випромінювач? На продаж?"

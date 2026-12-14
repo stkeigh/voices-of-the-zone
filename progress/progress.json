@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:20:41Z",
-  "generated_local": "2026-12-15 04:20 Australia/Brisbane",
+  "generated_at": "2026-12-14T18:39:39Z",
+  "generated_local": "2026-12-15 04:39 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2527,
+  "spoken_wav_count": 2549,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1194,
-      "pending": 1825,
+      "ready": 1216,
+      "pending": 1803,
       "keep_uk": 73,
-      "pct": 39.5,
+      "pct": 40.3,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1194,
-          "pending": 1825,
+          "ready": 1216,
+          "pending": 1803,
           "keep_uk": 73,
-          "pct": 39.5,
+          "pct": 40.3,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -46,8 +46,8 @@
               "en_text": "Emitter or bullet to the head?"
             },
             {
-              "sid": "39085",
-              "en_text": "Looks like you owe money to half of the Zone."
+              "sid": "86653",
+              "en_text": "Why do you need the emitter? Want to sell it?"
             },
             {
               "sid": "51566",
@@ -5846,7 +5846,7 @@
             },
             {
               "sid": "49134",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You're mistaken. I never risk my ass for free.",
               "uk_text": "Тобто «просто так»? Я голову задурно не підставляю."
@@ -5860,14 +5860,14 @@
             },
             {
               "sid": "49140",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What happened to your camp?",
               "uk_text": "Що у вас сталося?"
             },
             {
               "sid": "49147",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right, I should get going.",
               "uk_text": "Гаразд, я пішов."
@@ -6252,28 +6252,28 @@
             },
             {
               "sid": "49989",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m headed to your base, believe it or not. Have to check something.",
               "uk_text": "Не повіриш — до вас на базу. Треба дещо перевірити."
             },
             {
               "sid": "49991",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let’s find out.",
               "uk_text": "Зараз дізнаємося."
             },
             {
               "sid": "49992",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m just going for a stroll. Shooting mutants, collecting artifacts…",
               "uk_text": "Я гуляю. Мутантів стріляю, артефакти збираю..."
             },
             {
               "sid": "49994",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t report to you.",
               "uk_text": "Ти що мені начальник, щоб я тобі звітував?"
@@ -6742,28 +6742,28 @@
             },
             {
               "sid": "51075",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Fine. Your funeral. There's a path there from the Smoldering Farmstead. Here, I'm sending it to your PDA.",
               "uk_text": "Гаразд. Хто я такий, щоб заважати вам померти, якщо так закортіло. Є стежка від Зотлілого хутора. Лови, скинув тобі на КПК."
             },
             {
               "sid": "51077",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You think anything scares me after the Swamps? Let’s part ways while I’m still in a good mood.",
               "uk_text": "Думаєш, мене після боліт щось лякає? Давай мирно розійдемося, поки я добрий."
             },
             {
               "sid": "51079",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The gun works well, and my hands aren’t shaking.",
               "uk_text": "Зате зброя добре працює. І руки не тремтять."
             },
             {
               "sid": "51083",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You can find some artifacts if you bring a detector.",
               "uk_text": "Якщо з детектором пройтися, то добряче артефактів можна нагребти."
@@ -7722,7 +7722,7 @@
             },
             {
               "sid": "52304",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why would they abandon Icarus?",
               "uk_text": "Навіщо «Варті» залишати «Ікар»?"
@@ -19118,70 +19118,70 @@
             },
             {
               "sid": "80702",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What do you mean?",
               "uk_text": "Ти про що взагалі?"
             },
             {
               "sid": "80708",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your plan is bullshit, but I won't leave you alone with a chimera.",
               "uk_text": "Та хуйова \"тємка\". Але тебе самого з химерою я не залишу."
             },
             {
               "sid": "80712",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you have a death wish with these ideas of yours?",
               "uk_text": "\"Тємка\". Тобі жити набридло?"
             },
             {
               "sid": "80715",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I can't believe I'm saying this, but I'm with you.",
               "uk_text": "Сам не вірю, що це кажу. Але я в \"тємє\"."
             },
             {
               "sid": "80716",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I won't be joining you.",
               "uk_text": "Я в \"тємках\" участі не беру."
             },
             {
               "sid": "80722",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "We took out the chimera, just like you wanted. What's up?",
               "uk_text": "Ми ж вальнули химеру, як ти й хотів. Чого не радий?"
             },
             {
               "sid": "80723",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I thought you'd cut the chimera's head off right away and claim your bragging rights. What's the matter?",
               "uk_text": "Я думав, ти першим ділом химері голову відріжеш. Щоб ходити й вихвалятися. Що не так?"
             },
             {
               "sid": "80727",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "After a couple of months in the Zone, you'll see more wonders than the Mainland could ever offer. You just have to look. Maybe you'll find something for yourself out there.",
               "uk_text": "У Зоні за пів року можна такі чудеса побачити, які на Великій і не снилися. Шукай — і знайдеш щось для себе."
             },
             {
               "sid": "80729",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The Zone has enough critters – and I don't just mean mutants. Help others, and you'll be remembered as more than just a hothead or a daredevil.",
               "uk_text": "У Зоні повно потвор. І я не тільки про мутантів. Допомагай іншим — і запам'ятаєшся не лише як шибайголова."
             },
             {
               "sid": "80731",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm not one to give advice, but one thing's for sure – I'll definitely remember you.",
               "uk_text": "Такі питання не до мене. Але.. тебе я точно запам'ятаю."

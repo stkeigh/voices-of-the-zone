@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:19:57Z",
-  "generated_local": "2026-12-15 03:19 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:21:54Z",
+  "generated_local": "2026-12-15 03:21 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2141,
+  "spoken_wav_count": 2152,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 808,
-      "pending": 2211,
+      "ready": 819,
+      "pending": 2200,
       "keep_uk": 73,
-      "pct": 26.8,
+      "pct": 27.1,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 808,
-          "pending": 2211,
+          "ready": 819,
+          "pending": 2200,
           "keep_uk": 73,
-          "pct": 26.8,
+          "pct": 27.1,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -46,8 +46,8 @@
               "en_text": "Easy now. I’m already leaving."
             },
             {
-              "sid": "32968",
-              "en_text": "I gave it some thought, and I’m not doing it."
+              "sid": "44309",
+              "en_text": "Why did you kill Mastiff’s men in the tunnel?"
             },
             {
               "sid": "51566",
@@ -5125,21 +5125,21 @@
             },
             {
               "sid": "48232",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve been informed that there’s a traitor in the Ward. He probably has Monolith connections. Can you help me find him?",
               "uk_text": "У мене є інформація, що серед «Варти» є зрадник. Скоріше за все, він якось пов'язаний з «Монолітом». Допоможете його знайти?"
             },
             {
               "sid": "48240",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s that psi-signature?",
               "uk_text": "Яка ще псі-сигнатура?"
             },
             {
               "sid": "48243",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Deal. I’ll get your data.",
               "uk_text": "Домовились. Я добуду вам дані."
@@ -5223,7 +5223,7 @@
             },
             {
               "sid": "48299",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "They altered it. How?",
               "uk_text": "Його переробили. Як?"
@@ -5237,7 +5237,7 @@
             },
             {
               "sid": "48307",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Get to the point.",
               "uk_text": "Давай уже до суті."
@@ -5272,7 +5272,7 @@
             },
             {
               "sid": "48359",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "If you ask me, Senkevych’s methods inspire more confidence.",
               "uk_text": "М-м-м, я більше довіряю методам Сенкевича."
@@ -7057,7 +7057,7 @@
             },
             {
               "sid": "51493",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The captain isn't happy about your antennas. He even asked me to destroy them.",
               "uk_text": "Капітан дуже незадоволений вашими антенами. Настільки, що навіть пропонує мені їх знищити."
@@ -7981,14 +7981,14 @@
             },
             {
               "sid": "52554",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "For this, you’re needed. I have info about a traitor at Icarus. Can you find him?",
               "uk_text": "Для цього ви мені й потрібні. Маю інформацію про зрадника на «Ікарі». Зможете його знайти?"
             },
             {
               "sid": "52555",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So what exactly is going on here, anyway?",
               "uk_text": "А що тут, власне, відбувається?"
@@ -9038,7 +9038,7 @@
             },
             {
               "sid": "54162",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How would your data help us figure out what’s going on?",
               "uk_text": "Як ці дані допоможуть зрозуміти, що тут відбувається?"
@@ -9059,7 +9059,7 @@
             },
             {
               "sid": "54210",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not bad. I found a portable sea installation. It had more rads than any anomaly.",
               "uk_text": "Відносно. Знайшов там компактну псі-установку. Фонить крутіше за будь-яку аномалію."

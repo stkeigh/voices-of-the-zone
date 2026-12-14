@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:40:36Z",
-  "generated_local": "2026-12-15 04:40 Australia/Brisbane",
+  "generated_at": "2026-12-14T18:43:32Z",
+  "generated_local": "2026-12-15 04:43 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2552,
+  "spoken_wav_count": 2577,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1219,
-      "pending": 1800,
+      "ready": 1244,
+      "pending": 1775,
       "keep_uk": 73,
-      "pct": 40.4,
+      "pct": 41.2,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1219,
-          "pending": 1800,
+          "ready": 1244,
+          "pending": 1775,
           "keep_uk": 73,
-          "pct": 40.4,
+          "pct": 41.2,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,8 +42,8 @@
               "en_text": "We?"
             },
             {
-              "sid": "86758",
-              "en_text": "Alright. What do I need to do?"
+              "sid": "80819",
+              "en_text": "Here are all the mutant parts."
             },
             {
               "sid": "46023",
@@ -6707,21 +6707,21 @@
             },
             {
               "sid": "51063",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Well, they’re wrong.",
               "uk_text": "Як бачиш, є."
             },
             {
               "sid": "51065",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What can I say? I had motivation. And some survival tips from Nimble.",
               "uk_text": "Життя припре — і не туди полізеш. Шустрий підказав, як там вижити."
             },
             {
               "sid": "51067",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That’s true, he didn’t bring me. Just gave me some advice.",
               "uk_text": "І мене не повів, але дещо розказав."
@@ -11425,35 +11425,35 @@
             },
             {
               "sid": "58716",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How can he be a Monolithian? He’s got the same uniform as you.",
               "uk_text": "Як монолітівець? На ньому ж ваша форма."
             },
             {
               "sid": "58719",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let me see what I can do.",
               "uk_text": "Давай подивлюся, що можна зробити."
             },
             {
               "sid": "58722",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No, guys. You’re on your own here.",
               "uk_text": "Ні, хлопці, розбирайтеся самі."
             },
             {
               "sid": "58743",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I was just doing what he asked me to.",
               "uk_text": "Я зробив лише те, про що мене просили."
             },
             {
               "sid": "58745",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What are you going to do next?",
               "uk_text": "Що далі?"
@@ -11831,14 +11831,14 @@
             },
             {
               "sid": "59525",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. What’s the plan?",
               "uk_text": "Добре. Який план?"
             },
             {
               "sid": "59526",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m too busy at the moment.",
               "uk_text": "Поки не до цього."
@@ -11901,28 +11901,28 @@
             },
             {
               "sid": "59727",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’d love to know what for.",
               "uk_text": "Знати б ще, на яке саме."
             },
             {
               "sid": "59760",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Choosing... Left.",
               "uk_text": "Обираю... Ліву."
             },
             {
               "sid": "59761",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Let’s give it a try.",
               "uk_text": "Давай спробую."
             },
             {
               "sid": "59762",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t like scams.",
               "uk_text": "Не люблю лохотрони."
@@ -11943,7 +11943,7 @@
             },
             {
               "sid": "59808",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve picked mine already.",
               "uk_text": "Я свій вибір зробив."
@@ -11957,7 +11957,7 @@
             },
             {
               "sid": "59824",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Choosing... Right.",
               "uk_text": "Обираю праву."
@@ -12146,21 +12146,21 @@
             },
             {
               "sid": "60105",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hand over the collar or you’ll regret it.",
               "uk_text": "Віддайте нашийник або пошкодуєте."
             },
             {
               "sid": "60107",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I was just passing by. You can keep the collar.",
               "uk_text": "Я повз проходив. Нашийник можете собі лишити."
             },
             {
               "sid": "60124",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Fine, I'll buy it. Even though it's a real rip-off.",
               "uk_text": "Куплю. Хоча міг би вирішити інакше."
@@ -12804,28 +12804,28 @@
             },
             {
               "sid": "61279",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s this show of unrequited generosity all about?",
               "uk_text": "Що це за атракціон нечуваної щедрості?"
             },
             {
               "sid": "61282",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "We had a common enemy and we beat them together.",
               "uk_text": "У нас був спільний ворог, і ми разом із ним упорались."
             },
             {
               "sid": "61284",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Cool off. I didn’t ask for this, all right?",
               "uk_text": "Та охолонь. Я не напрошувався."
             },
             {
               "sid": "61286",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Without me you’d still be fighting Faust. I helped you and earned my share of the loot.",
               "uk_text": "Без мене ви б досі з Фаустом буцались. Я допоміг вам і заслужив трофей."
@@ -17452,14 +17452,14 @@
             },
             {
               "sid": "67537",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It seems you’ve found a collar. I need it.",
               "uk_text": "Ви, здається, знайшли нашийник. Він мені потрібен."
             },
             {
               "sid": "67538",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Nothing from you.",
               "uk_text": "Від вас — нічого."

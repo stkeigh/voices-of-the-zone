@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:36:00Z",
+  "generated_at": "2026-12-14T15:36:09Z",
   "generated_local": "2026-12-15 01:36 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1575,
+  "spoken_wav_count": 1577,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 246,
-      "pending": 2773,
+      "ready": 247,
+      "pending": 2772,
       "keep_uk": 73,
-      "pct": 8.1,
+      "pct": 8.2,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 246,
-          "pending": 2773,
+          "ready": 247,
+          "pending": 2772,
           "keep_uk": 73,
-          "pct": 8.1,
+          "pct": 8.2,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Nope."
             },
             {
-              "sid": "40623",
-              "en_text": "Just tell me what to do next."
+              "sid": "38689",
+              "en_text": "What exactly does a guide do?"
             },
             {
-              "sid": "44309",
-              "en_text": "Why did you kill Mastiff’s men in the tunnel?"
+              "sid": "39085",
+              "en_text": "Looks like you owe money to half of the Zone."
             },
             {
               "sid": "51297",
@@ -2955,7 +2955,7 @@
             },
             {
               "sid": "44418",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How can I help you?",
               "uk_text": "Як я можу тобі допомогти?"

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:13:43Z",
-  "generated_local": "2026-12-15 03:13 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:15:03Z",
+  "generated_local": "2026-12-15 03:15 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2102,
+  "spoken_wav_count": 2107,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 770,
-      "pending": 2249,
+      "ready": 775,
+      "pending": 2244,
       "keep_uk": 73,
-      "pct": 25.5,
+      "pct": 25.7,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 770,
-          "pending": 2249,
+          "ready": 775,
+          "pending": 2244,
           "keep_uk": 73,
-          "pct": 25.5,
+          "pct": 25.7,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -9885,7 +9885,7 @@
             },
             {
               "sid": "55990",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Everything okay? Or are you celebrating something?",
               "uk_text": "Усе добре? Ти щось святкуєш?"
@@ -9899,21 +9899,21 @@
             },
             {
               "sid": "55999",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yes. I understand.",
               "uk_text": "Так. Розумію."
             },
             {
               "sid": "56001",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No, not really.",
               "uk_text": "Ні, не дуже."
             },
             {
               "sid": "56003",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need a guide, not a gig as a therapist. Get to the point.",
               "uk_text": "Я шукаю провідника, а не роботу терапевта. Давай до справи."
@@ -9969,7 +9969,7 @@
             },
             {
               "sid": "56189",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you know anything about Clear Sky?",
               "uk_text": "Тобі щось відомо про «Чисте небо»?"

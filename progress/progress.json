@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T19:13:30Z",
-  "generated_local": "2026-12-15 05:13 Australia/Brisbane",
+  "generated_at": "2026-12-14T19:16:49Z",
+  "generated_local": "2026-12-15 05:16 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2752,
+  "spoken_wav_count": 2777,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1419,
-      "pending": 1600,
+      "ready": 1444,
+      "pending": 1575,
       "keep_uk": 73,
-      "pct": 47.0,
+      "pct": 47.8,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1419,
-          "pending": 1600,
+          "ready": 1444,
+          "pending": 1575,
           "keep_uk": 73,
-          "pct": 47.0,
+          "pct": 47.8,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -46,8 +46,8 @@
               "en_text": "Easy now. I’m already leaving."
             },
             {
-              "sid": "57430",
-              "en_text": "What, are you feeling sorry for this monster?"
+              "sid": "51516",
+              "en_text": "Why did the zombies just walk right past you?"
             },
             {
               "sid": "51566",
@@ -316,7 +316,7 @@
             },
             {
               "sid": "21648",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Can you remind me who you are again?",
               "uk_text": "Нагадай, хто ти взагалі такий?"
@@ -3606,42 +3606,42 @@
             },
             {
               "sid": "45391",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I helped you with mutants. Are you going to give me something in return?",
               "uk_text": "Мутантів більше нема. Винагорода буде?"
             },
             {
               "sid": "45397",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need to go. Goodbye.",
               "uk_text": "Мені час. Бувай."
             },
             {
               "sid": "45401",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Strelok? Who’s that?",
               "uk_text": "Стрілець? Це хто?"
             },
             {
               "sid": "45403",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And what about Tolik? How did he die?",
               "uk_text": "А що з напарником сталось? Як він помер?"
             },
             {
               "sid": "45408",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Mutants dug up the grave?",
               "uk_text": "Мутанти розрили могилу?"
             },
             {
               "sid": "45409",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who was buried here? A partner of yours?",
               "uk_text": "Хто тут був похований? Напарник?"
@@ -5048,7 +5048,7 @@
             },
             {
               "sid": "48147",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hold onto the anti-rad.",
               "uk_text": "Тримай антирадін."
@@ -5069,14 +5069,14 @@
             },
             {
               "sid": "48153",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I can’t help you.",
               "uk_text": "Нічим не можу допомогти."
             },
             {
               "sid": "48156",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re okay. What’s wrong?",
               "uk_text": "Здоров. Що саме?"
@@ -5300,28 +5300,28 @@
             },
             {
               "sid": "48444",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I brought you some medicine. It’ll help with the radiation—and your failing health, too.",
               "uk_text": "Я тобі ліки приніс. І з радіацією допоможе, і зі здоров'ям зіпсованим."
             },
             {
               "sid": "48445",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You asked for some vodka—here it is. Go see a doctor.",
               "uk_text": "Ти просив горілки — ось твоя горілка. Іди до лікаря."
             },
             {
               "sid": "48446",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hold onto the meds—I’ll help with the radiation.",
               "uk_text": "Тримай препарат — допоможе від опромінення."
             },
             {
               "sid": "48451",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry, but I can’t do anything about your condition.",
               "uk_text": "Шкода, нічим не можу зарадити ситуації."
@@ -5832,14 +5832,14 @@
             },
             {
               "sid": "49127",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "These are the men you served with?",
               "uk_text": "Тут поховані ті, з ким ти служив?"
             },
             {
               "sid": "49130",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Can you tell me more about that?",
               "uk_text": "Розкажеш?"
@@ -5853,7 +5853,7 @@
             },
             {
               "sid": "49139",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry, for disturbing you. I have to go.",
               "uk_text": "Вибач, що потурбував. Я піду."
@@ -5993,14 +5993,14 @@
             },
             {
               "sid": "49447",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What happened if you’re drinking alone?",
               "uk_text": "Щось сталося, якщо п'єш наодинці?"
             },
             {
               "sid": "49449",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll leave you to it. See you around.",
               "uk_text": "Не буду заважати. Бувай."
@@ -7477,7 +7477,7 @@
             },
             {
               "sid": "51938",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m sorry for your loss. I need to go now.",
               "uk_text": "Мої співчуття. Шкода твоїх хлопців. Піду, не буду заважати."
@@ -8737,14 +8737,14 @@
             },
             {
               "sid": "53492",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Care to discuss your students?",
               "uk_text": "Може поговоримо про твоїх вихованців?"
             },
             {
               "sid": "53495",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’ve heard enough.",
               "uk_text": "Ну добре, досить про це."
@@ -11187,14 +11187,14 @@
             },
             {
               "sid": "58303",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry for your loss. I’ll leave you to it. See you around.",
               "uk_text": "Співчуваю. Не заважатиму. Бувай."
             },
             {
               "sid": "58306",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who went and dug up this grave?",
               "uk_text": "Хто це могилу розкопав?"
@@ -18488,7 +18488,7 @@
             },
             {
               "sid": "69699",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found a stash of energy drinks in the Poppy Field. Your handiwork? Pretty useful.",
               "uk_text": "Знайшов схрон з енергетиками біля Макового поля. Корисна річ, скажу тобі. Схоже, він твій."

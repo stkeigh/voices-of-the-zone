@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T19:12:28Z",
-  "generated_local": "2026-12-15 05:12 Australia/Brisbane",
+  "generated_at": "2026-12-14T19:13:30Z",
+  "generated_local": "2026-12-15 05:13 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2742,
+  "spoken_wav_count": 2752,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1409,
-      "pending": 1610,
+      "ready": 1419,
+      "pending": 1600,
       "keep_uk": 73,
-      "pct": 46.7,
+      "pct": 47.0,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1409,
-          "pending": 1610,
+          "ready": 1419,
+          "pending": 1600,
           "keep_uk": 73,
-          "pct": 46.7,
+          "pct": 47.0,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -46,8 +46,8 @@
               "en_text": "Easy now. I’m already leaving."
             },
             {
-              "sid": "67438",
-              "en_text": "No one sent me. Guess today’s your lucky day."
+              "sid": "57430",
+              "en_text": "What, are you feeling sorry for this monster?"
             },
             {
               "sid": "51566",
@@ -7169,56 +7169,56 @@
             },
             {
               "sid": "51579",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sure, let’s hear it.",
               "uk_text": "Так, ну давай свою пораду."
             },
             {
               "sid": "51580",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why don’t you tell me how to track a chimera with fuel barrels? Bedlam’s still hunting one.",
               "uk_text": "О, а розповіси, як вистежити химеру по діжках від бензину? Бєспрєдєл досі шукає."
             },
             {
               "sid": "51581",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me how important it is to develop my anomaly sense? Amalgam almost died trying to do that.",
               "uk_text": "А розповіси, наскільки важливе аномальне чуття? Бо Амальгама своє ледь до смерті не розвинув."
             },
             {
               "sid": "51582",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’d better go. You can keep your tips.",
               "uk_text": "Краще піду. Свої поради собі залиш."
             },
             {
               "sid": "51583",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Enough of this bullshit.",
               "uk_text": "Зав'язуй влаштовувати вистави."
             },
             {
               "sid": "51587",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright, so what are you suggesting?",
               "uk_text": "Припустимо. Що пропонуєш?"
             },
             {
               "sid": "51588",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your coupons can’t silence me.",
               "uk_text": "Не вийде заткнути мене купонами."
             },
             {
               "sid": "51589",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Fine, it’s none of my business.",
               "uk_text": "Годі, мене це все не стосується."
@@ -8366,14 +8366,14 @@
             },
             {
               "sid": "53224",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay, give me another tip.",
               "uk_text": "Давай наступну пораду. Що там в тебе ще є?"
             },
             {
               "sid": "53227",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Third time’s the charm. Any more tips?",
               "uk_text": "Ну, давай, давай і третю пораду, цікаво що там?"

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T15:26:37Z",
-  "generated_local": "2026-12-15 01:26 Australia/Brisbane",
+  "generated_at": "2026-12-14T15:33:14Z",
+  "generated_local": "2026-12-15 01:33 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1542,
+  "spoken_wav_count": 1552,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 213,
-      "pending": 2806,
+      "ready": 223,
+      "pending": 2796,
       "keep_uk": 73,
-      "pct": 7.1,
+      "pct": 7.4,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 213,
-          "pending": 2806,
+          "ready": 223,
+          "pending": 2796,
           "keep_uk": 73,
-          "pct": 7.1,
+          "pct": 7.4,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,8 +42,8 @@
               "en_text": "Nope."
             },
             {
-              "sid": "65655",
-              "en_text": "What the fuck happened here?"
+              "sid": "67411",
+              "en_text": "I’ve already got a detector."
             },
             {
               "sid": "17091",
@@ -2409,7 +2409,7 @@
             },
             {
               "sid": "40770",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found your icon. Here it is.",
               "uk_text": "Знайшов я твою ікону. Забирай."
@@ -2486,7 +2486,7 @@
             },
             {
               "sid": "41295",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What else is that field like?",
               "uk_text": "Що ще за поле таке?"
@@ -2528,7 +2528,7 @@
             },
             {
               "sid": "41318",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remind me about your job again.",
               "uk_text": "Нагадай ще раз деталі справи."
@@ -6777,14 +6777,14 @@
             },
             {
               "sid": "51095",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I sold her to a man from the Poppy Field, Pomor. He paid me more.",
               "uk_text": "Я продав її чоловіку з Макового поля, Помору. Він заплатив більше."
             },
             {
               "sid": "51099",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The icon is in the Poppy Field. I can’t get it.",
               "uk_text": "Вибачай, але ікона залишилася на Маковому."
@@ -6861,7 +6861,7 @@
             },
             {
               "sid": "51302",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What about you? What are you doing here?",
               "uk_text": "А сам що тут робиш?"
@@ -6882,7 +6882,7 @@
             },
             {
               "sid": "51311",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here’s the icon.",
               "uk_text": "Тримай ікону."
@@ -6903,7 +6903,7 @@
             },
             {
               "sid": "51318",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’d rather keep my coupons. How can I work it off?",
               "uk_text": "Купони мені ще стануть в пригоді. Яку роботу пропонуєш?"
@@ -6917,7 +6917,7 @@
             },
             {
               "sid": "51324",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here's what I got from the bodies.",
               "uk_text": "Я зібрав з трупів все, що ти просив. Ось."
@@ -6945,7 +6945,7 @@
             },
             {
               "sid": "51335",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Finding that root cellar turned out to be more difficult than I thought. Does your offer still stand?",
               "uk_text": "Знайти погріб виявилося важче, ніж я думав. Твоя пропозиція ще в силі?"

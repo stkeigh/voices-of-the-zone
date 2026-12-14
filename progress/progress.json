@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:03:55Z",
-  "generated_local": "2026-12-15 04:03 Australia/Brisbane",
+  "generated_at": "2026-12-14T18:04:48Z",
+  "generated_local": "2026-12-15 04:04 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2443,
+  "spoken_wav_count": 2452,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1110,
-      "pending": 1909,
+      "ready": 1119,
+      "pending": 1900,
       "keep_uk": 73,
-      "pct": 36.8,
+      "pct": 37.1,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1110,
-          "pending": 1909,
+          "ready": 1119,
+          "pending": 1900,
           "keep_uk": 73,
-          "pct": 36.8,
+          "pct": 37.1,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "54560",
-              "en_text": "Easy now. I’m already leaving."
+              "sid": "63432",
+              "en_text": "Your guess is as good as mine."
             },
             {
-              "sid": "50662",
-              "en_text": "Did he say anything at all? Is he conscious?"
+              "sid": "50617",
+              "en_text": "Have you seen a wounded stalker around here?"
             },
             {
               "sid": "51566",
@@ -9458,35 +9458,35 @@
             },
             {
               "sid": "55380",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did you end up getting captured?",
               "uk_text": "Як в полоні у бандитів опинились?"
             },
             {
               "sid": "55384",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What gang was holding you here?",
               "uk_text": "Що за банда вас тут тримала?"
             },
             {
               "sid": "55388",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You're lucky I was passing by. How about a reward for my help?",
               "uk_text": "Пощастило вам, що я трапився поруч. За допомогу купонів підкинеш?"
             },
             {
               "sid": "55560",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here, drink. You'll feel better soon.",
               "uk_text": "Тримай, мужик, попустить."
             },
             {
               "sid": "55563",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sorry, but I've got nothing to give you.",
               "uk_text": "Вибач, але мені нічого тобі дати."
@@ -10746,7 +10746,7 @@
             },
             {
               "sid": "57728",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I've got enough problems of my own. Bye.",
               "uk_text": "Своїх проблем вистачає."
@@ -10760,7 +10760,7 @@
             },
             {
               "sid": "57734",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I've got enough problems of my own. Not now.",
               "uk_text": "Та своїх проблем вистачає. Не час."
@@ -18257,14 +18257,14 @@
             },
             {
               "sid": "68566",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Fine, I’ll help Sidorovich.",
               "uk_text": "Добре, я допоможу Сидоровичу."
             },
             {
               "sid": "68568",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Just try it. I’ll bury you right here.",
               "uk_text": "Або я покладу вас."

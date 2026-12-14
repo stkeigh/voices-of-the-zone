@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:21:54Z",
-  "generated_local": "2026-12-15 03:21 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:24:52Z",
+  "generated_local": "2026-12-15 03:24 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2152,
+  "spoken_wav_count": 2170,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 819,
-      "pending": 2200,
+      "ready": 837,
+      "pending": 2182,
       "keep_uk": 73,
-      "pct": 27.1,
+      "pct": 27.7,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 819,
-          "pending": 2200,
+          "ready": 837,
+          "pending": 2182,
           "keep_uk": 73,
-          "pct": 27.1,
+          "pct": 27.7,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,7 +42,7 @@
               "en_text": "We?"
             },
             {
-              "sid": "54555",
+              "sid": "54560",
               "en_text": "Easy now. I’m already leaving."
             },
             {
@@ -5104,21 +5104,21 @@
             },
             {
               "sid": "48221",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "One of your people is a rat.",
               "uk_text": "Серед ваших людей є «щур»."
             },
             {
               "sid": "48228",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who is Kryvenko? Why do you suspect him?",
               "uk_text": "Хто такий Кривенко? Чому ти його підозрюєш?"
             },
             {
               "sid": "48230",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. We have a deal.",
               "uk_text": "Добре, домовилися."
@@ -5153,7 +5153,7 @@
             },
             {
               "sid": "48248",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Did you find out anything about the Monolithian PDA? Nothing should get in the way of tracking it now.",
               "uk_text": "Вдалося щось дізнатися про монолітівський КПК? Тепер вже ніщо не заважає його запеленгувати."
@@ -5202,21 +5202,21 @@
             },
             {
               "sid": "48290",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Can we track him? I’d like to talk to him too.",
               "uk_text": "Можна його відстежити? Я б із ним теж потеревенив."
             },
             {
               "sid": "48293",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not bad. I found a strange device.",
               "uk_text": "Відносно. Знайшов дивний прилад."
             },
             {
               "sid": "48296",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A psi beacon? What's that?",
               "uk_text": "Що таке псі-маяк?"
@@ -5230,7 +5230,7 @@
             },
             {
               "sid": "48302",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did that psi beacon end up here?",
               "uk_text": "І звідки тут взявся псі-маяк?"
@@ -5244,14 +5244,14 @@
             },
             {
               "sid": "48310",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "From the Ward to the Monolith? How is that possible?",
               "uk_text": "З «Варти» в «Моноліт»? Як це можливо?"
             },
             {
               "sid": "48312",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you know where the lieutenant is?",
               "uk_text": "Ви знаєте, де зараз лейтенант?"
@@ -5265,7 +5265,7 @@
             },
             {
               "sid": "48351",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'll talk to Kryvenko first.",
               "uk_text": "Краще я спочатку з Кривенком поговорю."
@@ -6595,7 +6595,7 @@
             },
             {
               "sid": "50558",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That’s all that’s left of it.",
               "uk_text": "Ось усе, що від нього лишилося."
@@ -7050,7 +7050,7 @@
             },
             {
               "sid": "51490",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I intercepted a message about a plot to sabotage Icarus. It was sent over an old frequency — a Monolithian one. Just like the PDA the traitor used to communicate.",
               "uk_text": "Я перехопив повідомлення про підготовку диверсії на «Ікарі». Частота стара, ще монолітівська. Як і КПК, з якого зрадник виходив на зв'язок."
@@ -7974,7 +7974,7 @@
             },
             {
               "sid": "52546",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What's the point of these antennas?",
               "uk_text": "Навіщо потрібні ці антени?"
@@ -9031,7 +9031,7 @@
             },
             {
               "sid": "54160",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. I’ll take care of it.",
               "uk_text": "Ясно. Зроблю."
@@ -9045,14 +9045,14 @@
             },
             {
               "sid": "54205",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Some weird device. It was giving off more radiation than an anomaly. I didn’t feel right until I broke it to pieces.",
               "uk_text": "Якийсь дивний прилад. Фонив сильніше, ніж в аномалії. Відпустило, тільки коли я розбив його."
             },
             {
               "sid": "54206",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "A compact T installation. I’ve seen one of those before. It had more radiation than any anomaly.",
               "uk_text": "Компактна псіустановка. Я вже таку бачу. Фонить крутиші за будь-яку аномалію."
@@ -9598,7 +9598,7 @@
             },
             {
               "sid": "55666",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remind me where I can find Shterev.",
               "uk_text": "Нагадайте, де шукати Штерєва."

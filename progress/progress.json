@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T19:02:37Z",
-  "generated_local": "2026-12-15 05:02 Australia/Brisbane",
+  "generated_at": "2026-12-14T19:03:24Z",
+  "generated_local": "2026-12-15 05:03 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2672,
+  "spoken_wav_count": 2677,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1339,
-      "pending": 1680,
+      "ready": 1344,
+      "pending": 1675,
       "keep_uk": 73,
-      "pct": 44.4,
+      "pct": 44.5,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1339,
-          "pending": 1680,
+          "ready": 1344,
+          "pending": 1675,
           "keep_uk": 73,
-          "pct": 44.4,
+          "pct": 44.5,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "53809",
-              "en_text": "I’ll find them on my own then."
+              "sid": "54010",
+              "en_text": "Here’s your shipment, take it."
             },
             {
-              "sid": "39085",
-              "en_text": "Looks like you owe money to half of the Zone."
+              "sid": "44309",
+              "en_text": "Why did you kill Mastiff’s men in the tunnel?"
             },
             {
               "sid": "51566",
@@ -9493,28 +9493,28 @@
             },
             {
               "sid": "55595",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m a friendly. Calm down and let me pass.",
               "uk_text": "Я свій. Заспокойся і пропусти."
             },
             {
               "sid": "55598",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I take it you killed those stalkers, huh? The Ward would be proud to have a defender like you.",
               "uk_text": "Я так розумію, ти грохнув цих сталкерів? «Варта» може пишатися таким захисником."
             },
             {
               "sid": "55603",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Chill out. I’m already leaving.",
               "uk_text": "Не гарячкуй. Вже йду."
             },
             {
               "sid": "55608",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Then don’t. What are you guarding here, anyway? Dead bodies?",
               "uk_text": "Навіщо стріляти? Що ти тут охороняєш? Трупи?"
@@ -9563,7 +9563,7 @@
             },
             {
               "sid": "55628",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And then you finished them off?",
               "uk_text": "А потім... ти добив їх?"

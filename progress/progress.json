@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T15:36:09Z",
-  "generated_local": "2026-12-15 01:36 Australia/Brisbane",
+  "generated_at": "2026-12-14T15:49:32Z",
+  "generated_local": "2026-12-15 01:49 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1577,
+  "spoken_wav_count": 1602,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 247,
-      "pending": 2772,
+      "ready": 272,
+      "pending": 2747,
       "keep_uk": 73,
-      "pct": 8.2,
+      "pct": 9.0,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 247,
-          "pending": 2772,
+          "ready": 272,
+          "pending": 2747,
           "keep_uk": 73,
-          "pct": 8.2,
+          "pct": 9.0,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,16 +42,16 @@
               "en_text": "Nope."
             },
             {
-              "sid": "38689",
-              "en_text": "What exactly does a guide do?"
+              "sid": "67411",
+              "en_text": "I’ve already got a detector."
             },
             {
-              "sid": "39085",
-              "en_text": "Looks like you owe money to half of the Zone."
+              "sid": "17091",
+              "en_text": "But it has to be me that goes there. Not you."
             },
             {
-              "sid": "51297",
-              "en_text": "A stalker named Mityay asked me to get a family heirloom of his. A religious icon. It should be somewhere out there in the Poppy Field, in a root cellar."
+              "sid": "51566",
+              "en_text": "Mastiff’s group got wiped out by a deadly mutant. Mastiff himself was rescued by a Monolithian and taken away to recover. Dew and his men came to kill the Monolithian. I had to intervene."
             }
           ],
           "lines": [
@@ -323,28 +323,28 @@
             },
             {
               "sid": "24585",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Need a hand with anything?",
               "uk_text": "Я можу тобі чимось допомогти?"
             },
             {
               "sid": "24588",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right. Where should I start looking?",
               "uk_text": "Добре. Звідки почати пошук?"
             },
             {
               "sid": "24590",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll consider your offer.",
               "uk_text": "Хм. Я подумаю над твоєю пропозицією."
             },
             {
               "sid": "24592",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What could have happened to them?",
               "uk_text": "Що могло з ними статися?"
@@ -2920,7 +2920,7 @@
             },
             {
               "sid": "44363",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need to get going.",
               "uk_text": "Мені треба йти далі."
@@ -2962,7 +2962,7 @@
             },
             {
               "sid": "44420",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I don’t want to get involved in this.",
               "uk_text": "Я не хочу в це втручатися."
@@ -2997,7 +2997,7 @@
             },
             {
               "sid": "44496",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need to keep going.",
               "uk_text": "Я мушу йти далі."
@@ -3025,56 +3025,56 @@
             },
             {
               "sid": "44653",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You can count on me.",
               "uk_text": "Можете розраховувати на мене."
             },
             {
               "sid": "44655",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re on your own here.",
               "uk_text": "Розбирайтеся самі."
             },
             {
               "sid": "44657",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re too late. I already killed him.",
               "uk_text": "Ви спізнилися. Я його вбив."
             },
             {
               "sid": "44659",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I came here to find Mastiff.",
               "uk_text": "Я прийшов сюди за Мастифом."
             },
             {
               "sid": "44661",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Saturday is wrong. The Monolithian didn’t kill anyone. He rescued Mastiff.",
               "uk_text": "Твій Субота помилився. Монолітівець не вбивця. Він врятував Мастифа."
             },
             {
               "sid": "44662",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I already checked the building. There’s nobody there.",
               "uk_text": "Я вже перевірив будинок. Там нікого немає."
             },
             {
               "sid": "44679",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I hear you.",
               "uk_text": "Я тебе почув."
             },
             {
               "sid": "44681",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I talked to the Ninth. He’s innocent.",
               "uk_text": "Я говорив з Дев'ятим. Він невинен."
@@ -7113,56 +7113,56 @@
             },
             {
               "sid": "51527",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kinds of people are these diggers?",
               "uk_text": "Що ще за дигери?"
             },
             {
               "sid": "51530",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "About Mastiff’s group…",
               "uk_text": "Щодо групи Мастифа..."
             },
             {
               "sid": "51532",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The group got wiped out. Mostly.",
               "uk_text": "Група загинула. Майже вся."
             },
             {
               "sid": "51533",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve been there. They're dead.",
               "uk_text": "Я був там. Усі мертві."
             },
             {
               "sid": "51536",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What do you need me to do again?",
               "uk_text": "Повтори деталі задачі."
             },
             {
               "sid": "51542",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I figured out what happened to Mastiff’s group.",
               "uk_text": "Я з'ясував, що трапилося з групою Мастифа."
             },
             {
               "sid": "51543",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Mastiff’s group got wiped out. Mastiff himself was being held hostage by a Monolithian inside an abandoned apartment building. I made sure the Monolithian won’t cause any more problems.",
               "uk_text": "Група Мастифа загинула. Його самого я знайшов заручником у монолітівця, в покинутому будинку. Більше той монолітівець нікому не нашкодить. Можеш бути певен."
             },
             {
               "sid": "51566",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Mastiff’s group got wiped out by a deadly mutant. Mastiff himself was rescued by a Monolithian and taken away to recover. Dew and his men came to kill the Monolithian. I had to intervene.",
               "uk_text": "Група Мастифа загинула через небезпечного мутанта. Його самого врятував монолітівець і відніс лікувати до покинутого будинку. Роса та його люди прийшли туди, щоб убити монолітівця. Мені довелося їх зупинити."
@@ -7463,14 +7463,14 @@
             },
             {
               "sid": "51893",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Mastiff’s group got wiped out, and Mastiff himself got knocked unconscious. A Monolithian took him to an abandoned house.",
               "uk_text": "Група Мастифа загинула, а сам він лежить непритомний у покинутому будинку. Його приніс туди монолітівець."
             },
             {
               "sid": "51895",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I saw Dew and his men on my way out of the Monolithian’s building.",
               "uk_text": "Я бачив Росу і його людей, коли йшов з будинку монолітівця."

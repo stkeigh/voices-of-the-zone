@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:17:29Z",
-  "generated_local": "2026-12-15 03:17 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:19:57Z",
+  "generated_local": "2026-12-15 03:19 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2127,
+  "spoken_wav_count": 2141,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 794,
-      "pending": 2225,
+      "ready": 808,
+      "pending": 2211,
       "keep_uk": 73,
-      "pct": 26.3,
+      "pct": 26.8,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 794,
-          "pending": 2225,
+          "ready": 808,
+          "pending": 2211,
           "keep_uk": 73,
-          "pct": 26.3,
+          "pct": 26.8,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "53391",
-              "en_text": "He didn't pay me for the deal."
+              "sid": "54555",
+              "en_text": "Easy now. I’m already leaving."
             },
             {
-              "sid": "15523",
-              "en_text": "What kind of artifact? How could it help you?"
+              "sid": "32968",
+              "en_text": "I gave it some thought, and I’m not doing it."
             },
             {
               "sid": "51566",
@@ -5174,7 +5174,7 @@
             },
             {
               "sid": "48262",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Found the traitor?",
               "uk_text": "Дізнались, хто зрадник?"
@@ -5293,7 +5293,7 @@
             },
             {
               "sid": "48412",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I didn’t expect to see you two here. You’re working together?",
               "uk_text": "Не чекав побачити вас удвох. Ви працюєте разом?"
@@ -5377,21 +5377,21 @@
             },
             {
               "sid": "48522",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Skif. I'm with Spark.",
               "uk_text": "Скіф. Працюю з «Іскрою»."
             },
             {
               "sid": "48526",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Calm down, I’m a friendly. On a… scouting mission.",
               "uk_text": "Розслабся, я свій. З розвідкою, можна сказати."
             },
             {
               "sid": "48555",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "One squad, but they’re about to get reinforced.",
               "uk_text": "Один загін, але скоро буде підкріплення."
@@ -6315,7 +6315,7 @@
             },
             {
               "sid": "50081",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Will do, doc.",
               "uk_text": "Буде зроблено, докторе."
@@ -9395,14 +9395,14 @@
             },
             {
               "sid": "55285",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What did you want to talk about?",
               "uk_text": "Про що ти хотів поговорити?"
             },
             {
               "sid": "55290",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So what do you want from me?",
               "uk_text": "І чого ви від мене хочете?"
@@ -9416,35 +9416,35 @@
             },
             {
               "sid": "55302",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you think Faust is planning something that involves SIRCAA?",
               "uk_text": "Гадаєте, Фауст планує щось, пов'язане з НДІЧАЗом?"
             },
             {
               "sid": "55307",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Strider wants to know what Faust is up to. I want to get to the bottom of the whole Scanner business. But what’s in it for you?",
               "uk_text": "Бродяга хоче дізнатися, що задумав Фауст, я — розібратися зі сканером. А яка тобі з цього користь?"
             },
             {
               "sid": "55317",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And you're pretty dead for a Warden.",
               "uk_text": "А ви — мертві."
             },
             {
               "sid": "55318",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Spark camp. Follow me, Sergeant. Time to earn your salary.",
               "uk_text": "Табір «Іскри». За мною, сержанте, час відпрацьовувати платню."
             },
             {
               "sid": "55319",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve seen Faust. He mentioned the Wish Granter as well before he disappeared.",
               "uk_text": "Я знайшов Фауста. Перед зникненням він теж казав про Виконавця бажань."
@@ -10004,7 +10004,7 @@
             },
             {
               "sid": "56504",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did you know Spark was here?",
               "uk_text": "Як ви дізналися, що «Іскра» тут?"

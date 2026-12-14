@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:24:52Z",
-  "generated_local": "2026-12-15 03:24 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:25:37Z",
+  "generated_local": "2026-12-15 03:25 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2170,
+  "spoken_wav_count": 2177,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 837,
-      "pending": 2182,
+      "ready": 844,
+      "pending": 2175,
       "keep_uk": 73,
-      "pct": 27.7,
+      "pct": 28.0,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 837,
-          "pending": 2182,
+          "ready": 844,
+          "pending": 2175,
           "keep_uk": 73,
-          "pct": 27.7,
+          "pct": 28.0,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "54560",
-              "en_text": "Easy now. I’m already leaving."
+              "sid": "63432",
+              "en_text": "Your guess is as good as mine."
             },
             {
-              "sid": "44309",
-              "en_text": "Why did you kill Mastiff’s men in the tunnel?"
+              "sid": "39085",
+              "en_text": "Looks like you owe money to half of the Zone."
             },
             {
               "sid": "51566",
@@ -1408,14 +1408,14 @@
             },
             {
               "sid": "36877",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I took care of those mutants.",
               "uk_text": "Я перебив тих мутантів."
             },
             {
               "sid": "37020",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Is this what you asked me to bring you?",
               "uk_text": "Тобі ж це потрібно?"
@@ -5195,7 +5195,7 @@
             },
             {
               "sid": "48286",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So what kind of device is this, Captain?",
               "uk_text": "Так що це за прилад, капітане?"
@@ -9591,7 +9591,7 @@
             },
             {
               "sid": "55663",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Remind me where I can find Shterev?",
               "uk_text": "Нагадай, де шукати Штерєва?"
@@ -13546,21 +13546,21 @@
             },
             {
               "sid": "63819",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I had a little chat with those thugs. There were no survivors.",
               "uk_text": "Поспілкувався зі шпаною. Ніхто не вижив."
             },
             {
               "sid": "63821",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I took care of those stalkers for you.",
               "uk_text": "Я розібрався зі сталкерами, як ти й просив."
             },
             {
               "sid": "63825",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found out what happened to that man of yours. He's dead.",
               "uk_text": "Я з'ясував, що сталося. Твоя людина мертва."

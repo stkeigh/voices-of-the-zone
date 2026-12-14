@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:03:13Z",
-  "generated_local": "2026-12-15 03:03 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:05:14Z",
+  "generated_local": "2026-12-15 03:05 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2027,
+  "spoken_wav_count": 2037,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 695,
-      "pending": 2324,
+      "ready": 705,
+      "pending": 2314,
       "keep_uk": 73,
-      "pct": 23.0,
+      "pct": 23.4,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 695,
-          "pending": 2324,
+          "ready": 705,
+          "pending": 2314,
           "keep_uk": 73,
-          "pct": 23.0,
+          "pct": 23.4,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Skif."
             },
             {
-              "sid": "45493",
-              "en_text": "Alright, I’ll leave you to it."
+              "sid": "49509",
+              "en_text": "Alright. I’ll leave you to it."
             },
             {
-              "sid": "44309",
-              "en_text": "Why did you kill Mastiff’s men in the tunnel?"
+              "sid": "46012",
+              "en_text": "I want some coupons in exchange for your gun."
             },
             {
               "sid": "51566",
@@ -5594,7 +5594,7 @@
             },
             {
               "sid": "48835",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did you end up here, Lieutenant?",
               "uk_text": "Як ти тут опинився, лейтенанте?"
@@ -5643,7 +5643,7 @@
             },
             {
               "sid": "48851",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Too bad, Lieutenant...",
               "uk_text": "Дарма ти так, лейтенанте…"
@@ -6371,14 +6371,14 @@
             },
             {
               "sid": "50187",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Did you activate the Scanner on Wild Island?",
               "uk_text": "Це ти активував сканер на Дикому острові?"
             },
             {
               "sid": "50190",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why are you doing all this?",
               "uk_text": "Навіщо ти все це робиш?"
@@ -6455,7 +6455,7 @@
             },
             {
               "sid": "50334",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Your commander saw me and went straight for the gun. So, no.",
               "uk_text": "Твій командир одразу за ствол ухопився. Тож... уже мертвий."
@@ -7603,7 +7603,7 @@
             },
             {
               "sid": "52018",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "No matter what, you're done for.",
               "uk_text": "Тобі в будь-якому випадку кінець."
@@ -9171,7 +9171,7 @@
             },
             {
               "sid": "54449",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yeah. And inside, there was a really good gun.",
               "uk_text": "Ага. А в ньому — відмінний ствол."
@@ -18299,14 +18299,14 @@
             },
             {
               "sid": "69415",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Not just him. Unknowns on Azimuth took out the Ward before I arrived.",
               "uk_text": "Не тільки він. Невідомі на «Азимуті» перебили «Варту» до того, як я прийшов."
             },
             {
               "sid": "69416",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Foma was with them. He tried to kill me, Strider.",
               "uk_text": "Фома був із ними. Він намагався мене вбити."
@@ -18320,7 +18320,7 @@
             },
             {
               "sid": "69418",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need to get to Icarus, and the sooner the better. Faust had a reason to leave the island just now.",
               "uk_text": "Тому я повинен потрапити на «Ікар», і чим скоріше, тим краще. Фауст не просто так саме зараз вирішив піти з острова."

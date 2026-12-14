@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T21:54:45Z",
-  "generated_local": "2026-12-14 07:54 Australia/Brisbane",
+  "generated_at": "2026-12-14T01:35:17Z",
+  "generated_local": "2026-12-14 11:35 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 3048,
+  "spoken_wav_count": 3061,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1714,
-      "pending": 1305,
+      "ready": 1727,
+      "pending": 1292,
       "keep_uk": 73,
-      "pct": 56.8,
+      "pct": 57.2,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1714,
-          "pending": 1305,
+          "ready": 1727,
+          "pending": 1292,
           "keep_uk": 73,
-          "pct": 56.8,
+          "pct": 57.2,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "49369",
-              "en_text": "Alright, give me that package."
+              "sid": "44369",
+              "en_text": "Tell me exactly what happened."
             },
             {
-              "sid": "51329",
-              "en_text": "That’s a lot of dead bodies. How did they die?"
+              "sid": "48290",
+              "en_text": "Can we track him? I’d like to talk to him too."
             },
             {
               "sid": "51566",
@@ -15705,7 +15705,7 @@
             },
             {
               "sid": "69417",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What happened here?"
             },
@@ -15747,13 +15747,13 @@
             },
             {
               "sid": "69424",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll think about it."
             },
             {
               "sid": "69425",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What was it?"
             },
@@ -15777,13 +15777,13 @@
             },
             {
               "sid": "69429",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That’s it."
             },
             {
               "sid": "69430",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Where is it?.."
             },
@@ -15807,7 +15807,7 @@
             },
             {
               "sid": "69434",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Seems dangerous..."
             },
@@ -16125,7 +16125,7 @@
             },
             {
               "sid": "70489",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Quiet, quiet now..."
             },
@@ -16143,7 +16143,7 @@
             },
             {
               "sid": "70492",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That’s it."
             },
@@ -16155,7 +16155,7 @@
             },
             {
               "sid": "70494",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Seems dangerous..."
             },
@@ -16179,7 +16179,7 @@
             },
             {
               "sid": "70498",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Where is it?.."
             },
@@ -16191,19 +16191,19 @@
             },
             {
               "sid": "70500",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What happened here?"
             },
             {
               "sid": "70501",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What was it?"
             },
             {
               "sid": "70502",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll think about it."
             },

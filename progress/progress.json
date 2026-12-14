@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:10:16Z",
-  "generated_local": "2026-12-15 02:10 Australia/Brisbane",
+  "generated_at": "2026-12-14T16:12:29Z",
+  "generated_local": "2026-12-15 02:12 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1752,
+  "spoken_wav_count": 1767,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 422,
-      "pending": 2597,
+      "ready": 437,
+      "pending": 2582,
       "keep_uk": 73,
-      "pct": 14.0,
+      "pct": 14.5,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 422,
-          "pending": 2597,
+          "ready": 437,
+          "pending": 2582,
           "keep_uk": 73,
-          "pct": 14.0,
+          "pct": 14.5,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -46,8 +46,8 @@
               "en_text": "That's all I was looking for."
             },
             {
-              "sid": "45611",
-              "en_text": "All right. I’ll have a look at your workshop."
+              "sid": "17091",
+              "en_text": "But it has to be me that goes there. Not you."
             },
             {
               "sid": "51566",
@@ -246,7 +246,7 @@
             },
             {
               "sid": "15553",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Skif.",
               "uk_text": "Скіф."
@@ -428,7 +428,7 @@
             },
             {
               "sid": "26477",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Can’t do you any good with this job.",
               "uk_text": "Не допоможу з твоїм завданням. Не вийде."
@@ -449,7 +449,7 @@
             },
             {
               "sid": "26515",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hold onto your package.",
               "uk_text": "Тримай свою посилку."
@@ -470,7 +470,7 @@
             },
             {
               "sid": "27017",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Ready. Now there’ll be less Fleshes.",
               "uk_text": "Готово. Тепер плотей буде менше."
@@ -484,21 +484,21 @@
             },
             {
               "sid": "27309",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "About that artifact you ordered…",
               "uk_text": "Щодо артефакту, який ти замовляв…"
             },
             {
               "sid": "27311",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "May the artifact live.",
               "uk_text": "Тримай артефакт."
             },
             {
               "sid": "27313",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Artifacts isn't here yet.",
               "uk_text": "Артефакту поки немає."
@@ -701,14 +701,14 @@
             },
             {
               "sid": "27514",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Those thugs won’t bother you anymore.",
               "uk_text": "Бандити більше не проблема."
             },
             {
               "sid": "27666",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I took care of those mutants. They weren’t so scary after all.",
               "uk_text": "З мутантами розібрався. Думав, важче буде."
@@ -764,7 +764,7 @@
             },
             {
               "sid": "29023",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I found your newbie. Here’s his PDA.",
               "uk_text": "Я знайшов твого новачка. Ось його КПК."
@@ -1737,7 +1737,7 @@
             },
             {
               "sid": "38832",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s in there? Why all the secrecy?",
               "uk_text": "Що там? Чого така секретність?"
@@ -4222,7 +4222,7 @@
             },
             {
               "sid": "46349",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Since when is the Ward in charge of the Slag Heap? This is a neutral territory.",
               "uk_text": "І давно «Варта» на Териконі свої правила встановлює? Це ж нейтральна територія."
@@ -13238,21 +13238,21 @@
             },
             {
               "sid": "63549",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Can’t do this for you. Won’t work.",
               "uk_text": "З твоїм завданням не допоможу. Не вийде."
             },
             {
               "sid": "63551",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Thought about it. I’ll do it.",
               "uk_text": "Передумав. Зроблю."
             },
             {
               "sid": "63553",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yeah, I’m sure.",
               "uk_text": "Так, упевнений."

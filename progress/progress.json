@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:48:55Z",
-  "generated_local": "2026-12-15 02:48 Australia/Brisbane",
+  "generated_at": "2026-12-14T16:52:27Z",
+  "generated_local": "2026-12-15 02:52 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1977,
+  "spoken_wav_count": 1981,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 645,
-      "pending": 2374,
+      "ready": 649,
+      "pending": 2370,
       "keep_uk": 73,
-      "pct": 21.4,
+      "pct": 21.5,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 645,
-          "pending": 2374,
+          "ready": 649,
+          "pending": 2370,
           "keep_uk": 73,
-          "pct": 21.4,
+          "pct": 21.5,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -46,8 +46,8 @@
               "en_text": "I found your icon. Here it is."
             },
             {
-              "sid": "45611",
-              "en_text": "All right. I’ll have a look at your workshop."
+              "sid": "44309",
+              "en_text": "Why did you kill Mastiff’s men in the tunnel?"
             },
             {
               "sid": "51566",
@@ -7568,28 +7568,28 @@
             },
             {
               "sid": "51998",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Strider said there was a way to trace the source of commands being sent to a Monolith PDA. He told me to talk to you.",
               "uk_text": "Мені потрібно дізнатися, звідки надходили накази на монолітівський КПК. Бродяга сказав, що спосіб є. І направив до вас."
             },
             {
               "sid": "52003",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll go get the inductor you mentioned.",
               "uk_text": "Я дістану цей індуктор."
             },
             {
               "sid": "52006",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s the WPS?",
               "uk_text": "Що за СПВ?"
             },
             {
               "sid": "52009",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Can any PDA be traced that way?",
               "uk_text": "Можливо відстежити будь-який КПК?"

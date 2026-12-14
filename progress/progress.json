@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:02:40Z",
-  "generated_local": "2026-12-15 02:02 Australia/Brisbane",
+  "generated_at": "2026-12-14T16:03:49Z",
+  "generated_local": "2026-12-15 02:03 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1691,
+  "spoken_wav_count": 1702,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 361,
-      "pending": 2658,
+      "ready": 372,
+      "pending": 2647,
       "keep_uk": 73,
-      "pct": 12.0,
+      "pct": 12.3,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 361,
-          "pending": 2658,
+          "ready": 372,
+          "pending": 2647,
           "keep_uk": 73,
-          "pct": 12.0,
+          "pct": 12.3,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Nope."
             },
             {
-              "sid": "46025",
-              "en_text": "That’s none of your business."
+              "sid": "41295",
+              "en_text": "What else is that field like?"
             },
             {
-              "sid": "45642",
-              "en_text": "I’m a man of my word. Here are your sensors."
+              "sid": "15523",
+              "en_text": "What kind of artifact? How could it help you?"
             },
             {
               "sid": "51566",
@@ -4005,7 +4005,7 @@
             },
             {
               "sid": "45994",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I've got a pass. This is your kingpin's gun. Recognize it?",
               "uk_text": "У мене є перепустка — пушка твого пахана. Впізнаєш?"
@@ -4229,42 +4229,42 @@
             },
             {
               "sid": "46499",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Here’s the cash. Hope the amount is good.",
               "uk_text": "Ось гроші. Сподіваюся, сума достатня."
             },
             {
               "sid": "46503",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "About your competition...",
               "uk_text": "Щодо твоїх конкурентів..."
             },
             {
               "sid": "46506",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Roosevelt no longer is a problem. Here’s the proof.",
               "uk_text": "Рузвельт більше не проблема. Ось докази."
             },
             {
               "sid": "46508",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I shot the Shah. Here’s the proof.",
               "uk_text": "Я вбив Шаха. Ось докази."
             },
             {
               "sid": "46510",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The Shah and Roosevelt won’t get in your way again. Here’s the proof.",
               "uk_text": "Шах і Рузвельт більше не будуть тобі заважати. Ось докази."
             },
             {
               "sid": "46522",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That’s all for now.",
               "uk_text": "Наразі це все."
@@ -4446,7 +4446,7 @@
             },
             {
               "sid": "46987",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I figured this out already.",
               "uk_text": "Я вже розібрався з цим."
@@ -4530,21 +4530,21 @@
             },
             {
               "sid": "47075",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me about your boss.",
               "uk_text": "Розкажи про свого пахана."
             },
             {
               "sid": "47079",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Varan said they attacked us and our guys. Tell me more about it.",
               "uk_text": "Варан сказав, що на тебе і твоїх людей напали. Розкажи детальніше."
             },
             {
               "sid": "47082",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you know who they were?",
               "uk_text": "А хто це був, знаєш?"

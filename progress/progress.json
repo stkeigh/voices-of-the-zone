@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T15:06:22Z",
-  "generated_local": "2026-12-15 01:06 Australia/Brisbane",
+  "generated_at": "2026-12-14T15:08:16Z",
+  "generated_local": "2026-12-15 01:08 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1502,
+  "spoken_wav_count": 1514,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 173,
-      "pending": 2846,
+      "ready": 185,
+      "pending": 2834,
       "keep_uk": 73,
-      "pct": 5.7,
+      "pct": 6.1,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 173,
-          "pending": 2846,
+          "ready": 185,
+          "pending": 2834,
           "keep_uk": 73,
-          "pct": 5.7,
+          "pct": 6.1,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Nope."
             },
             {
-              "sid": "65669",
-              "en_text": "I’ve already got a detector."
+              "sid": "67408",
+              "en_text": "You mean Zhorik set you up?"
             },
             {
-              "sid": "15523",
-              "en_text": "What kind of artifact? How could it help you?"
+              "sid": "43941",
+              "en_text": "Does Uncle Lyonya work for you or something?"
             },
             {
               "sid": "3761",
@@ -1751,21 +1751,21 @@
             },
             {
               "sid": "39028",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sure, I can handle it.",
               "uk_text": "Добре, це підходить."
             },
             {
               "sid": "39031",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How much does he owe you?",
               "uk_text": "І багато він тобі винен?"
             },
             {
               "sid": "39035",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who's this Lummox?",
               "uk_text": "Що за Валян?"
@@ -1779,21 +1779,21 @@
             },
             {
               "sid": "39039",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How’s your debtor doing?",
               "uk_text": "Як справи з боржником?"
             },
             {
               "sid": "39042",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me more about Valik Lummox?",
               "uk_text": "Проясни щодо Валяна."
             },
             {
               "sid": "39044",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right, that’s enough.",
               "uk_text": "Поки цього достатньо."
@@ -1828,28 +1828,28 @@
             },
             {
               "sid": "39065",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Got it. Chill the hell out.",
               "uk_text": "Зрозумів я все. Не нервуй."
             },
             {
               "sid": "39069",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re not the only one Valik Lummox owes money to. I have come to collect his debt.",
               "uk_text": "Не одному тобі Валян винен. Я прийшов повернути борг."
             },
             {
               "sid": "39071",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And if I don’t? What are you going to do about that?",
               "uk_text": "І що ти зробиш, якщо я не хочу?"
             },
             {
               "sid": "39075",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I can decide for myself.",
               "uk_text": "Я сам вирішу, що мені робити."
@@ -1933,14 +1933,14 @@
             },
             {
               "sid": "39413",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "There were no artifacts in the cache.",
               "uk_text": "У схроні не було артефактів."
             },
             {
               "sid": "39415",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got a bullet for you, would that do?",
               "uk_text": "Куля є. Підійде?"

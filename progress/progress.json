@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:02:03Z",
-  "generated_local": "2026-12-15 04:02 Australia/Brisbane",
+  "generated_at": "2026-12-14T18:03:55Z",
+  "generated_local": "2026-12-15 04:03 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2427,
+  "spoken_wav_count": 2443,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1094,
-      "pending": 1925,
+      "ready": 1110,
+      "pending": 1909,
       "keep_uk": 73,
-      "pct": 36.2,
+      "pct": 36.8,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1094,
-          "pending": 1925,
+          "ready": 1110,
+          "pending": 1909,
           "keep_uk": 73,
-          "pct": 36.2,
+          "pct": 36.8,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "63432",
-              "en_text": "Your guess is as good as mine."
+              "sid": "54560",
+              "en_text": "Easy now. I’m already leaving."
             },
             {
-              "sid": "55880",
-              "en_text": "I never give up what's mine without a fight."
+              "sid": "50662",
+              "en_text": "Did he say anything at all? Is he conscious?"
             },
             {
               "sid": "51566",
@@ -6434,7 +6434,7 @@
             },
             {
               "sid": "50283",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "When Kalina hired me to kill you.",
               "uk_text": "Коли нам вони табе замовила."
@@ -9689,14 +9689,14 @@
             },
             {
               "sid": "55763",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "In process.",
               "uk_text": "В процесі."
             },
             {
               "sid": "55766",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I searched him. He didn't have it.",
               "uk_text": "Дивився — ключа не було."
@@ -9787,21 +9787,21 @@
             },
             {
               "sid": "55912",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What's going to happen to the Sultansk now?",
               "uk_text": "Що тепер буде з Султанським?"
             },
             {
               "sid": "55915",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What will happen to Kalina now?",
               "uk_text": "Що тепер буде з калиною?"
             },
             {
               "sid": "55917",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right, I have to go.",
               "uk_text": "Ну, я пішов."
@@ -10494,14 +10494,14 @@
             },
             {
               "sid": "57155",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Everything’s under control. No worries.",
               "uk_text": "Усе під контролем. Хвилюватися немає причин."
             },
             {
               "sid": "57159",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "This is Skif. Kalyna put a hit out on you and Beard. Time’s running out — her mercs are already on the way. I suggest you get ready to fight.",
               "uk_text": "Це Скіф. Вас із Бородою замовила Калина. Часу у вас обмаль: найманці на підході. Раджу зайняти оборону."
@@ -10529,35 +10529,35 @@
             },
             {
               "sid": "57244",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What'll happen to Kalyna now?",
               "uk_text": "Що тепер буде з Калиною?"
             },
             {
               "sid": "57246",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What did you do about Kalyna?",
               "uk_text": "Що вирішив із Калиною?"
             },
             {
               "sid": "57248",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What’s going to happen to the Sultansk now?",
               "uk_text": "Що тепер буде із «Султанськом»?"
             },
             {
               "sid": "57251",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "All right, I have to go.",
               "uk_text": "Добре, мені час."
             },
             {
               "sid": "57256",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Where did Kalyna go?",
               "uk_text": "Куди поділася Калина?"
@@ -10571,7 +10571,7 @@
             },
             {
               "sid": "57264",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Used to having Beard back on the Sultansk yet?",
               "uk_text": "Звик до Бороди на «Султанську»?"
@@ -10739,7 +10739,7 @@
             },
             {
               "sid": "57725",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Fine, I'll help you.",
               "uk_text": "Добре. Я допоможу вам."
@@ -10753,7 +10753,7 @@
             },
             {
               "sid": "57732",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Okay, I'll help you.",
               "uk_text": "Добре, мужик. Допоможу."

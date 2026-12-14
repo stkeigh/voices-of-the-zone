@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T19:23:00Z",
-  "generated_local": "2026-12-15 05:23 Australia/Brisbane",
+  "generated_at": "2026-12-14T19:25:42Z",
+  "generated_local": "2026-12-15 05:25 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2827,
+  "spoken_wav_count": 2838,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1494,
-      "pending": 1525,
+      "ready": 1505,
+      "pending": 1514,
       "keep_uk": 73,
-      "pct": 49.5,
+      "pct": 49.9,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1494,
-          "pending": 1525,
+          "ready": 1505,
+          "pending": 1514,
           "keep_uk": 73,
-          "pct": 49.5,
+          "pct": 49.9,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "54560",
-              "en_text": "Easy now. I’m already leaving."
+              "sid": "55091",
+              "en_text": "And what do you want me to do?"
             },
             {
-              "sid": "86653",
-              "en_text": "Why do you need the emitter? Want to sell it?"
+              "sid": "45603",
+              "en_text": "What happened to you? Don’t spare any details."
             },
             {
               "sid": "51566",
@@ -12636,21 +12636,21 @@
             },
             {
               "sid": "60865",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "‘How do you save a Noontider from drowning?’",
               "uk_text": "«Як допомогти полуденцю, який тоне?»."
             },
             {
               "sid": "60866",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Take your foot off his head.",
               "uk_text": "«Перестати його топити»."
             },
             {
               "sid": "60868",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You don’t. The Monolith's calling him to rock bottom.",
               "uk_text": "«Ніяк. Його на дно Моноліт тягне»."
@@ -12671,7 +12671,7 @@
             },
             {
               "sid": "60877",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "‘Because when they drink, they have to toast to all of their dead kingpins.’",
               "uk_text": "«Просто вони постійно паханів поминають»."
@@ -12685,28 +12685,28 @@
             },
             {
               "sid": "60892",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Somehow Sidorovich ended up in the hospital, and the doctor told him...",
               "uk_text": "Потрапив якось Сидорович до лікарні, а лікар йому каже…"
             },
             {
               "sid": "60894",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Apologies in advance, but your neighbor in the next room… is lying dead on the floor.",
               "uk_text": "«Заздалегідь перепрошую, але в сусідній палаті лежить…»"
             },
             {
               "sid": "60895",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sultan. So you guard your own pot!",
               "uk_text": "«Султан. Тож ви судно своє бережіть!»."
             },
             {
               "sid": "60898",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Bloodsucker. Sidorovich in the bushes, and the doctor explains, \"The mutant has liver problems. Diet needs changing, in stalkers one bottle of vodka fits instead of blood!",
               "uk_text": "«Кровосос». Сидорович у шоці, а лікар пояснює: «У мутанта печінка хвора. Раціон міняти пора, у сталкерів замість крові одна горілка!»."
@@ -12720,21 +12720,21 @@
             },
             {
               "sid": "60906",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What's the difference between you and…",
               "uk_text": "«Знаєте, яка різниця між вами та…»."
             },
             {
               "sid": "60907",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "An onion? When I cut into an onion, I cry!",
               "uk_text": "«Цибулею? Коли різатиму цибулю, з очей підуть сльози»."
             },
             {
               "sid": "60909",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Spark? The size of your Scar.",
               "uk_text": "«Іскрою? У розмірах Шрама»."

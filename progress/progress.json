@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:49:17Z",
-  "generated_local": "2026-12-15 03:49 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:52:10Z",
+  "generated_local": "2026-12-15 03:52 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2348,
+  "spoken_wav_count": 2352,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1015,
-      "pending": 2004,
+      "ready": 1019,
+      "pending": 2000,
       "keep_uk": 73,
-      "pct": 33.6,
+      "pct": 33.8,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1015,
-          "pending": 2004,
+          "ready": 1019,
+          "pending": 2000,
           "keep_uk": 73,
-          "pct": 33.6,
+          "pct": 33.8,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "12687",
-              "en_text": "Take care. And get out of here."
+              "sid": "86758",
+              "en_text": "Alright. What do I need to do?"
             },
             {
-              "sid": "45611",
-              "en_text": "All right. I’ll have a look at your workshop."
+              "sid": "46012",
+              "en_text": "I want some coupons in exchange for your gun."
             },
             {
               "sid": "51566",
@@ -4390,7 +4390,7 @@
             },
             {
               "sid": "46757",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The stash you gave me was empty. Quiet had already looted it. When was the last time you checked it?",
               "uk_text": "Сховок, що ти мені дав, обчистив Тихий. Ви давно  до нього заглядали?"
@@ -4404,7 +4404,7 @@
             },
             {
               "sid": "46761",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Judging from everything, you must have some kind of connection to the Monolith. Tell me about it.",
               "uk_text": "Судячи з усього, ви якось пов'язані з «Монолітом». Розкажи мені про це."
@@ -4418,7 +4418,7 @@
             },
             {
               "sid": "46766",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That's all I wanted to know.",
               "uk_text": "Питань більше немає."
@@ -4677,7 +4677,7 @@
             },
             {
               "sid": "47486",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Tell me more about Dubny.",
               "uk_text": "Розкажи мені більше про Дубного."

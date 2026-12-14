@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:39:39Z",
-  "generated_local": "2026-12-15 04:39 Australia/Brisbane",
+  "generated_at": "2026-12-14T18:40:36Z",
+  "generated_local": "2026-12-15 04:40 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2549,
+  "spoken_wav_count": 2552,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1216,
-      "pending": 1803,
+      "ready": 1219,
+      "pending": 1800,
       "keep_uk": 73,
-      "pct": 40.3,
+      "pct": 40.4,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1216,
-          "pending": 1803,
+          "ready": 1219,
+          "pending": 1800,
           "keep_uk": 73,
-          "pct": 40.3,
+          "pct": 40.4,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "86639",
-              "en_text": "Emitter or bullet to the head?"
+              "sid": "86758",
+              "en_text": "Alright. What do I need to do?"
             },
             {
-              "sid": "86653",
-              "en_text": "Why do you need the emitter? Want to sell it?"
+              "sid": "46023",
+              "en_text": "Some information I couldn’t get anywhere else."
             },
             {
               "sid": "51566",
@@ -6728,14 +6728,14 @@
             },
             {
               "sid": "51069",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You won’t hear from me. If you try to go there, you’ll just get yourself and your friends killed.",
               "uk_text": "Тобі не скажу. Полізеш — угробиш і себе, і друзів."
             },
             {
               "sid": "51073",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got another offer: I can sell you the route.",
               "uk_text": "Маю іншу пропозицію: можу продати дорогу."
@@ -6770,7 +6770,7 @@
             },
             {
               "sid": "51085",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "There’s nothing there but rundown old shacks and burnt-out ruins. The place is a wasteland.",
               "uk_text": "Пусто там. Гнилі халупки, мерзота всіляка, таке. Згубне місце."

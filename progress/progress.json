@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:55:42Z",
-  "generated_local": "2026-12-15 03:55 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:58:40Z",
+  "generated_local": "2026-12-15 03:58 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2377,
+  "spoken_wav_count": 2402,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1044,
-      "pending": 1975,
+      "ready": 1069,
+      "pending": 1950,
       "keep_uk": 73,
-      "pct": 34.6,
+      "pct": 35.4,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1044,
-          "pending": 1975,
+          "ready": 1069,
+          "pending": 1950,
           "keep_uk": 73,
-          "pct": 34.6,
+          "pct": 35.4,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "86639",
-              "en_text": "Emitter or bullet to the head?"
+              "sid": "67414",
+              "en_text": "Got anything more interesting?"
             },
             {
-              "sid": "44309",
-              "en_text": "Why did you kill Mastiff’s men in the tunnel?"
+              "sid": "15523",
+              "en_text": "What kind of artifact? How could it help you?"
             },
             {
               "sid": "51566",
@@ -4712,21 +4712,21 @@
             },
             {
               "sid": "47653",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I've got the money. Where do I spend it?",
               "uk_text": "Гроші є. Куди перекинути?"
             },
             {
               "sid": "47655",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You want the money or not?",
               "uk_text": "Ти гроші братимеш, чи ні?"
             },
             {
               "sid": "47658",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "It's time to put an end to this circus.",
               "uk_text": "Час закінчувати цей цирк."
@@ -4845,7 +4845,7 @@
             },
             {
               "sid": "47860",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Who the hell are you?",
               "uk_text": "Ти хто такий?"
@@ -4859,7 +4859,7 @@
             },
             {
               "sid": "47865",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm from Beard. I'm looking for his men.",
               "uk_text": "Я від Бороди. Його людей шукаю"
@@ -4936,7 +4936,7 @@
             },
             {
               "sid": "48073",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did you end up getting captured?",
               "uk_text": "Як опинилися в полоні?"
@@ -4950,7 +4950,7 @@
             },
             {
               "sid": "48075",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "How did you get captured by the bandits?",
               "uk_text": "Як ви потрапили до бандитів?"
@@ -5279,14 +5279,14 @@
             },
             {
               "sid": "48362",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Enough talk. Let them go.",
               "uk_text": "Годі теревенити. Відпускай сталкерів."
             },
             {
               "sid": "48393",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Enough talk. Let him go.",
               "uk_text": "Годі теревенити, відпускай сталкера."
@@ -5433,77 +5433,77 @@
             },
             {
               "sid": "48625",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m looking for work. Got any?",
               "uk_text": "Мені потрібна робота."
             },
             {
               "sid": "48634",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Again, what exactly does Sultan need?",
               "uk_text": "Ще раз, що саме потрібно Султану?"
             },
             {
               "sid": "48640",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Kalyna said you needed help with something.",
               "uk_text": "Калина сказала, тобі в якійсь справі допомогти потрібно."
             },
             {
               "sid": "48646",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You should find another helper.",
               "uk_text": "Шукай іншого помічника."
             },
             {
               "sid": "48649",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What's so important inside the case?",
               "uk_text": "Що такого важливого всередині кейса?"
             },
             {
               "sid": "48651",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why don't you just send your own guys to get the case?",
               "uk_text": "Чому своїх людей не відправиш?"
             },
             {
               "sid": "48653",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'll bring you your case back.",
               "uk_text": "Поверну я тобі твій кейс."
             },
             {
               "sid": "48657",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve got what you asked for.",
               "uk_text": "Я приніс те, що ти просив."
             },
             {
               "sid": "48665",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The Sultan’s problem is solved.",
               "uk_text": "Султанова проблема вирішена."
             },
             {
               "sid": "48667",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And where else would they come from?",
               "uk_text": "І звідки ж?"
             },
             {
               "sid": "48671",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What kind of problem did you say you needed me for again?",
               "uk_text": "Яка в тебе була проблема?"
@@ -6553,14 +6553,14 @@
             },
             {
               "sid": "50477",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "She's a real piece of work.",
               "uk_text": "Та ще сука."
             },
             {
               "sid": "50479",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "But the Zone is still the Zone.",
               "uk_text": "Та Зона як Зона."
@@ -9010,14 +9010,14 @@
             },
             {
               "sid": "54053",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "But it turned out to be empty. So why was it so important to you?",
               "uk_text": "Але він виявився порожнім. У чому була цінність?"
             },
             {
               "sid": "54056",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I dealt with them.",
               "uk_text": "Я розібрався з ними."
@@ -9451,7 +9451,7 @@
             },
             {
               "sid": "55329",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Some loners attacked me. They wanted your briefcase too.",
               "uk_text": "На мене напали вільні. Їм теж потрібен був твій кейс."

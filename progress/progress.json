@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T15:54:35Z",
-  "generated_local": "2026-12-15 01:54 Australia/Brisbane",
+  "generated_at": "2026-12-14T15:57:31Z",
+  "generated_local": "2026-12-15 01:57 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1629,
+  "spoken_wav_count": 1652,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 299,
-      "pending": 2720,
+      "ready": 322,
+      "pending": 2697,
       "keep_uk": 73,
-      "pct": 9.9,
+      "pct": 10.7,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 299,
-          "pending": 2720,
+          "ready": 322,
+          "pending": 2697,
           "keep_uk": 73,
-          "pct": 9.9,
+          "pct": 10.7,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Nope."
             },
             {
-              "sid": "65655",
-              "en_text": "What the fuck happened here?"
+              "sid": "40623",
+              "en_text": "Just tell me what to do next."
             },
             {
-              "sid": "39085",
-              "en_text": "Looks like you owe money to half of the Zone."
+              "sid": "17091",
+              "en_text": "But it has to be me that goes there. Not you."
             },
             {
               "sid": "51566",
@@ -3256,14 +3256,14 @@
             },
             {
               "sid": "44916",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright. I’ll join the assault.",
               "uk_text": "Так. Я доєднаюсь до штурму."
             },
             {
               "sid": "44919",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why is the Ward looking for Nestor?",
               "uk_text": "Навіщо «Варті» шукати Нестора?"
@@ -3389,14 +3389,14 @@
             },
             {
               "sid": "45066",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Diode, Nestor’s tech. He might know where his boss went.",
               "uk_text": "Паяльник, технік Нестора, може знати, де той подівся."
             },
             {
               "sid": "45067",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You didn’t tell me you were going to shoot Chornozem and leave me alone against his entire gang!",
               "uk_text": "Ви не сказали, що збираєтеся пристрелити Чорнозема, а мене залишити самого проти всієї банди!"
@@ -3487,7 +3487,7 @@
             },
             {
               "sid": "45275",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You can’t trust nobody. Always better to ask: what’s in it for me?",
               "uk_text": "Нікому не можна. Справа завжди в вигоді."
@@ -3515,14 +3515,14 @@
             },
             {
               "sid": "45287",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What do you need Nestor for?",
               "uk_text": "А вам Нестор навіщо потрібен?"
             },
             {
               "sid": "45290",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Too organized for drifters. Who are you?",
               "uk_text": "Занадто ви організовані для вільних. Хто ви?"
@@ -3963,28 +3963,28 @@
             },
             {
               "sid": "45918",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You heard anything about this spot?",
               "uk_text": "Знаєш щось про це місце?"
             },
             {
               "sid": "45934",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why were you trying to get here?",
               "uk_text": "А сюди нащо йшов?"
             },
             {
               "sid": "45936",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What happened on the way here with you?",
               "uk_text": "І що ж дорогою сюди з тобою сталося?"
             },
             {
               "sid": "45978",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "He was in good spirits.",
               "uk_text": "В піднесеному."
@@ -4131,7 +4131,7 @@
             },
             {
               "sid": "46064",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I need information about scanners, and I’m looking for a man named Nestor. Do you know him?",
               "uk_text": "Та... Збираю інформацію про сканери, шукаю Нестора. Знаєш такого?"
@@ -4341,21 +4341,21 @@
             },
             {
               "sid": "46648",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I want to talk to this Chornozem guy first.",
               "uk_text": "Хочу особисто поговорити з цим Чорноземом."
             },
             {
               "sid": "46650",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Agree to your terms.",
               "uk_text": "Згоден на ваші умови."
             },
             {
               "sid": "46653",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ll join the assault.",
               "uk_text": "Я доєднаюся до штурму."
@@ -4768,35 +4768,35 @@
             },
             {
               "sid": "47732",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And I hadn’t really thought about it.",
               "uk_text": "Та якось не замислювався."
             },
             {
               "sid": "47737",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "My current goal is to find Nestor.",
               "uk_text": "Зараз моя мета – Нестор."
             },
             {
               "sid": "47740",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why assault it? The bandits would be more talkative alive.",
               "uk_text": "Навіщо штурм? Живі бандити можуть розповісти більше."
             },
             {
               "sid": "47746",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "And who are you working for, anyway?",
               "uk_text": "І на кого ви працюєте?"
             },
             {
               "sid": "47748",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Do you think you can change the Zone? No one’s ever succeeded at that before.",
               "uk_text": "Думаєте, ви здатні змінити Зону? До вас щось ні в кого не вийшло."
@@ -4817,21 +4817,21 @@
             },
             {
               "sid": "47774",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "There’s only information about Nestor.",
               "uk_text": "Там лише дані про Нестора."
             },
             {
               "sid": "47793",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Nothing so far. It might help if I knew what I was looking for.",
               "uk_text": "Нічого. Мабуть, було б легше, якби я знав, що шукаю."
             },
             {
               "sid": "47794",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’ve already looked. Nothing unusual.",
               "uk_text": "Вже дивився. Нічого незвичного."

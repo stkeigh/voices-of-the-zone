@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:15:48Z",
-  "generated_local": "2026-12-15 02:15 Australia/Brisbane",
+  "generated_at": "2026-12-14T16:16:44Z",
+  "generated_local": "2026-12-15 02:16 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 1795,
+  "spoken_wav_count": 1802,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 465,
-      "pending": 2554,
+      "ready": 472,
+      "pending": 2547,
       "keep_uk": 73,
-      "pct": 15.4,
+      "pct": 15.6,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 465,
-          "pending": 2554,
+          "ready": 472,
+          "pending": 2547,
           "keep_uk": 73,
-          "pct": 15.4,
+          "pct": 15.6,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -46,8 +46,8 @@
               "en_text": "That’s none of your business."
             },
             {
-              "sid": "17091",
-              "en_text": "But it has to be me that goes there. Not you."
+              "sid": "15523",
+              "en_text": "What kind of artifact? How could it help you?"
             },
             {
               "sid": "51566",
@@ -309,7 +309,7 @@
             },
             {
               "sid": "20346",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I can deal with that.",
               "uk_text": "Це можна виправити."
@@ -3270,14 +3270,14 @@
             },
             {
               "sid": "44985",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What are you leading up to? Let’s get straight to the point.",
               "uk_text": "До чого ти це ведеш? Давай прямо."
             },
             {
               "sid": "44989",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Hoshan’s gone, and I’m not going to run after him.",
               "uk_text": "Гошан злиняв, і я не збираюся за ним бігати."
@@ -3746,14 +3746,14 @@
             },
             {
               "sid": "45547",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You’re not getting out of here alive.",
               "uk_text": "Ну пояснюй."
             },
             {
               "sid": "45550",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You aren't getting out of here alive.",
               "uk_text": "Ти звідси живим не вийдеш."
@@ -3767,7 +3767,7 @@
             },
             {
               "sid": "45559",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Sure, explain away.",
               "uk_text": "А ти тоді чому ризикнув піти проти Шаха?"
@@ -18782,7 +18782,7 @@
             },
             {
               "sid": "70289",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Worse if you keep wasting my time.",
               "uk_text": "Буде гірше, якщо витрачатимеш мій час."

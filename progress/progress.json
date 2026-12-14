@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:00:31Z",
-  "generated_local": "2026-12-15 04:00 Australia/Brisbane",
+  "generated_at": "2026-12-14T18:02:03Z",
+  "generated_local": "2026-12-15 04:02 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2415,
+  "spoken_wav_count": 2427,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 1082,
-      "pending": 1937,
+      "ready": 1094,
+      "pending": 1925,
       "keep_uk": 73,
-      "pct": 35.8,
+      "pct": 36.2,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 1082,
-          "pending": 1937,
+          "ready": 1094,
+          "pending": 1925,
           "keep_uk": 73,
-          "pct": 35.8,
+          "pct": 36.2,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "We?"
             },
             {
-              "sid": "65665",
-              "en_text": "I’ve already got the artifact."
+              "sid": "63432",
+              "en_text": "Your guess is as good as mine."
             },
             {
-              "sid": "53439",
-              "en_text": "He asked to show you this. You recognize it?"
+              "sid": "55880",
+              "en_text": "I never give up what's mine without a fight."
             },
             {
               "sid": "51566",
@@ -6427,7 +6427,7 @@
             },
             {
               "sid": "50252",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Have you found another contractor for that job yet?",
               "uk_text": "Іншого виконавцясвого замовленняе ще не знайшла ?"
@@ -6672,28 +6672,28 @@
             },
             {
               "sid": "50689",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I did what you asked.",
               "uk_text": "Я виконав твоє замовлення."
             },
             {
               "sid": "50695",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "What are you going to do now?",
               "uk_text": "І що будеш робити далі?"
             },
             {
               "sid": "50701",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Were you following me out there?",
               "uk_text": "Ти стежила за мною?"
             },
             {
               "sid": "50703",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Good luck with the Sultansk.",
               "uk_text": "Удачі тобі з «Султанськом»."
@@ -9717,7 +9717,7 @@
             },
             {
               "sid": "55880",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I never give up what's mine without a fight.",
               "uk_text": "Своє без бою не віддам."
@@ -9731,35 +9731,35 @@
             },
             {
               "sid": "55884",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Explain.",
               "uk_text": "Поясни."
             },
             {
               "sid": "55886",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So what do you want from me?",
               "uk_text": "Що тобі треба від мене?"
             },
             {
               "sid": "55887",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You're trying to play Beard and the Sultan against each other... but why?",
               "uk_text": "Намагаєшся стравити Бороду й Султана? Чому?"
             },
             {
               "sid": "55894",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why can't you run things the same as always? How could Beard and the Sultan make things worse for Zaton?",
               "uk_text": "Чому не можна вести справи по-старому? Як Борода та Султан можуть нашкодити Затону?"
             },
             {
               "sid": "55895",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Suppose I take out Beard and the Sultan. What next? What’s your plan?",
               "uk_text": "Припустимо, я вб'ю Бороду та Султана. Що далі? Які в тебе плани?"
@@ -9808,7 +9808,7 @@
             },
             {
               "sid": "55919",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Listen, the Sultansk used to be called the Skadovsk. What are you going to call her now?",
               "uk_text": "Слухай, раніше «Султанськ» був «Скадовськом». А тепер чим стане?"

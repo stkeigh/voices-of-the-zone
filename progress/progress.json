@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:57:20Z",
-  "generated_local": "2026-12-15 02:57 Australia/Brisbane",
+  "generated_at": "2026-12-14T17:03:13Z",
+  "generated_local": "2026-12-15 03:03 Australia/Brisbane",
   "skip_policy": {
     "keep_ukrainian": [
       "combat_or_vocal_fx",
@@ -12,17 +12,17 @@
     ],
     "synthesize_anyway": "manifest_non_verbal or stage/laugh lines that still contain spoken English"
   },
-  "spoken_wav_count": 2012,
+  "spoken_wav_count": 2027,
   "groups": [
     {
       "id": "skif",
       "title": "Player",
       "priority": 1,
       "notes": "Skif — player character. Highest visibility; finish first.",
-      "ready": 680,
-      "pending": 2339,
+      "ready": 695,
+      "pending": 2324,
       "keep_uk": 73,
-      "pct": 22.5,
+      "pct": 23.0,
       "status_class": "wip",
       "status_label": "Ready for review",
       "speakers": [
@@ -30,10 +30,10 @@
           "speaker_id": "pc",
           "display_name": "Skif (Player)",
           "total": 3092,
-          "ready": 680,
-          "pending": 2339,
+          "ready": 695,
+          "pending": 2324,
           "keep_uk": 73,
-          "pct": 22.5,
+          "pct": 23.0,
           "status_class": "wip",
           "status_label": "Ready for review",
           "samples": [
@@ -42,12 +42,12 @@
               "en_text": "Skif."
             },
             {
-              "sid": "42930",
-              "en_text": "Who should I ask about Solder?"
+              "sid": "45493",
+              "en_text": "Alright, I’ll leave you to it."
             },
             {
-              "sid": "17091",
-              "en_text": "But it has to be me that goes there. Not you."
+              "sid": "44309",
+              "en_text": "Why did you kill Mastiff’s men in the tunnel?"
             },
             {
               "sid": "51566",
@@ -6070,7 +6070,7 @@
             },
             {
               "sid": "49483",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "You show up out of nowhere, acting strangely, poking your nose into my business… why should I listen to you?",
               "uk_text": "Ти з'являєшся нізвідки, поводишся дивно, лізеш не у свої справи. Нагадай, чому я тебе слухаю?"
@@ -6091,7 +6091,7 @@
             },
             {
               "sid": "49495",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "So you're with Spark now, huh?",
               "uk_text": "То ж ти тепер з «Іскрою»?"
@@ -6385,7 +6385,7 @@
             },
             {
               "sid": "50192",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I'm going then.",
               "uk_text": "Я йду."
@@ -7491,28 +7491,28 @@
             },
             {
               "sid": "51953",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Don't you know where I can find Strider?",
               "uk_text": "Не знаєш, де мені знайти Бродягу?"
             },
             {
               "sid": "51956",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Why is that package so important to you?",
               "uk_text": "Чому це було для тебе так важливо?"
             },
             {
               "sid": "51960",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "If it's so important, why didn't you just bring it back yourself?",
               "uk_text": "Якщо це так важливо, чому ти сам за ним не пішов?"
             },
             {
               "sid": "51963",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I've got business to take care of. I have to go.",
               "uk_text": "Я тут у справах. Мені час."
@@ -7526,42 +7526,42 @@
             },
             {
               "sid": "51973",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "If you activate it with anything other than an artifact, this is what happens.",
               "uk_text": "Якщо активувати його чим завгодно крім артефакту, трапиться те, що трапилось."
             },
             {
               "sid": "51975",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "The attackers had a PDA like this one. Looks like someone from your group is involved in this.",
               "uk_text": "У нападників був такий КПК. Схоже, замішаний хтось із твоїх людей."
             },
             {
               "sid": "51977",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I came here because I was attacked and a device like this was taken from me. The attackers had Monolithian PDAs. By all accounts, some of your men are to blame.",
               "uk_text": "Я прийшов сюди, тому що на мене напали й забрали схожий сканер. У нападників були монолітівські КПК. Усе вказує на те, що вони були з «Полудня»."
             },
             {
               "sid": "51982",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I understand. So what do we do now?",
               "uk_text": "Зрозуміли. Що далі?"
             },
             {
               "sid": "51986",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Alright. So what does Noontide want?",
               "uk_text": "Припустимо. А чого взагалі хоче «Полудень»?"
             },
             {
               "sid": "51990",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "I’m not sure I fully understand you. So what do you think Monolith actually was?",
               "uk_text": "Не скажу, що до кінця розумію. Так чим, по-твоєму, був «Моноліт»?"
@@ -8989,7 +8989,7 @@
             },
             {
               "sid": "54020",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "Yes. Unless whoever did this comes back to finish you off. That's what happened to me.",
               "uk_text": "Так. Тільки якщо той, хто це зробив, не повернеться. Щоб вас добити, як було зі мною."
@@ -9241,7 +9241,7 @@
             },
             {
               "sid": "55019",
-              "status": "pending",
+              "status": "ready",
               "keep_reason": "",
               "en_text": "That's a good weapon. But why give it to a stalker while keeping the matching shell casing around your neck?",
               "uk_text": "Гарна зброя. Та навіщо віддавати його сталкеру, але зберігати гільзу від нього на шиї?"

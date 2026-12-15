@@ -76,7 +76,7 @@
     if (!tabs || !table) return;
     var rows = Array.prototype.slice.call(table.querySelectorAll("tbody tr"));
     var buttons = Array.prototype.slice.call(tabs.querySelectorAll("[data-filter]"));
-    var statusFilter = "ready";
+    var statusFilter = tabs.getAttribute("data-default-filter") || "ready";
 
     function rowMeta(tr) {
       var status = tr.classList.contains("ready")

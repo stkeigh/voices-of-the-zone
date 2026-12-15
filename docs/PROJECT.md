@@ -87,11 +87,11 @@ Captured / updated 2026-12-15 (Australia/Brisbane).
 
 Still English-only in ear. Goal of mixing families is **identity separation**, not language mix.
 
-### Skif-anchor signature (probe ran 2026-12-15)
+### Skif-anchor signature (probe)
 
-- `speak_skif_anchor.py` → `spoken_all/experimental/{sid}_pc_anchor.wav` + Experimental tab (`method: skif_anchor_v1`).
-- Recipe: steadier cadence (calmer exag), **−1.2 semitone** register, closer/drier mic EQ (HP + mud cut + presence). Spoken bank untouched.
-- Probe sids: `273, 276, 289, 294, 297, 62492`. Ear A/B vs current VotZ on Experimental.
+- `speak_skif_anchor.py` → `spoken_all/experimental/{sid}_pc_anchor.wav` + Experimental tab.
+- **v1:** steadier cadence, −1.2 st, closer/drier mic (short preview set).
+- **v2 (20 longest lines):** same closer/drier/steady base; **cadence×0.95** (tiny faster), **−1.85 st** (deeper). Spoken bank untouched. `--top-n 20`.
 - Later: NPC strata on other TTS families / accent banks so dialogue partners don’t share Skif’s instrument.
 
 ## Later (design notes)

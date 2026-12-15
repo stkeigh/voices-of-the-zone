@@ -21,9 +21,68 @@
       "notes": "Skif — player character. Highest visibility; finish first."
     },
     {
+      "id": "main_characters",
+      "title": "Main characters",
+      "priority": 2,
+      "speakers": [
+        "rihter",
+        "star",
+        "strelok",
+        "brodaga",
+        "faust",
+        "sidorovic",
+        "boroda",
+        "gonta",
+        "polkovnik_korsunov",
+        "doktor_dalin",
+        "sona_kalina",
+        "sustryj",
+        "korcnoj",
+        "konder",
+        "bronevoj",
+        "bata",
+        "koldun",
+        "professor_lodocka",
+        "professor_german",
+        "professor_dvupalov",
+        "professor_ozerskij",
+        "doktor_krivenko",
+        "doktor_kajmanov",
+        "polkovnik_borodulin",
+        "viktoria_doroznuk",
+        "barmen",
+        "lena_sprot",
+        "guron",
+        "solovej",
+        "hors",
+        "zahar_babaj",
+        "nestor",
+        "agata",
+        "mikluha",
+        "p_hyphen_k_degtarev",
+        "major_dvorenkov",
+        "g_hyphen_l_voronin",
+        "aspirant_serba",
+        "drabadan",
+        "pripoj",
+        "rudoj",
+        "kuvalda",
+        "linza",
+        "tihij",
+        "arni",
+        "garpia",
+        "ruzvelt",
+        "homak",
+        "kuza",
+        "devatyj",
+        "dzamper"
+      ],
+      "notes": "Story / hub main cast — each gets a Skif-style listen page (UK + vanilla EN + VotZ when ready)."
+    },
+    {
       "id": "english_bandits",
       "title": "Heavily English bandits",
-      "priority": 2,
+      "priority": 3,
       "speakers": [
         "general_bandits",
         "gen_bandits_84696429",
@@ -34,14 +93,20 @@
         "bandits",
         "bandit_svory"
       ],
-      "notes": "Generic bandit VO that plays as English-accented in vanilla. Do after Skif."
+      "notes": "Generic bandit VO that plays as English-accented in vanilla."
     },
     {
       "id": "named_bandits",
-      "title": "Named bandit-adjacent",
-      "priority": 3,
-      "speakers": ["sram", "bespredel", "zombirovannyj_bandit_varana_sq103"],
-      "notes": "Named / quest bandits after the generic English pool."
+      "title": "Named bandits",
+      "priority": 4,
+      "speakers": [
+        "sram",
+        "bespredel",
+        "sultan",
+        "varan",
+        "zombirovannyj_bandit_varana_sq103"
+      ],
+      "notes": "Named / quest bandits — own pages like Skif."
     }
   ]
 }

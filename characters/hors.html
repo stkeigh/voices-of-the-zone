@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Review Spoken English lines for Hors.">
+<meta name="color-scheme" content="dark">
+<title>Hors — Voices of the Zone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../assets/zone.css?v=castpages1">
+<script defer src="../assets/site.js?v=castpages1"></script>
+</head>
+<body class="zone" data-speaker="hors">
+<div class="fog" aria-hidden="true"></div>
+<div class="shell">
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topnav">
+  <a class="mark" href="../index.html">Voices of the <span>Zone</span></a>
+  <nav aria-label="Primary"><a href="../index.html">Briefing</a><a href="../characters.html" class="active" aria-current="page">Characters</a><a href="../progress/index.html">Samples</a><a href="../voice-guide.html">Voice guide</a><a href="../field-notes.html">Field notes</a></nav>
+</header>
+<main id="main">
+<script type="application/json" id="line-reviews-seed">{"speaker_id": "hors", "updated": null, "lines": {}}</script>
+<script type="application/json" id="line-experimental-seed">{"speaker_id": "hors", "lines": {}}</script>
+<section class="page-hero">
+  <div class="hero-bg" role="img" aria-label="Zone landscape"></div>
+  <div class="hero-inner">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html">Briefing</a><span aria-hidden="true">/</span>
+      <a href="../characters.html">Characters</a><span aria-hidden="true">/</span>
+      <span aria-current="page">Hors</span>
+    </nav>
+    <div class="stamp-row">
+      <span class="chip">#2 Main characters</span>
+      <span class="chip live">Queued</span>
+      <span class="chip">0.0% speech</span>
+    </div>
+    <h1 class="brand" style="font-size:clamp(2rem,6vw,3.4rem)">Hors</h1>
+    <p class="lede">Story / hub main cast — each gets a Skif-style listen page (UK + vanilla EN + VotZ when ready). Speaker id <code>hors</code>.</p>
+    
+  </div>
+</section>
+<section class="section">
+  <div class="panel">
+    <h3>Status</h3>
+    <div class="stats" style="display:flex;flex-wrap:wrap;gap:1rem;margin:.5rem 0 1rem">
+      <span><b>0</b> ready for review</span>
+      <span><b>62</b> pending</span>
+      <span><b>0</b> keep Ukrainian</span>
+      <span><b>62</b> total lines</span>
+    </div>
+    <div class="bar" style="--p:0.0" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+  </div>
+</section>
+<section class="section" aria-labelledby="samples-h">
+  <h2 id="samples-h">Samples ready for review</h2>
+  <p class="sub">Listen first — this is the review loop. Embedded MP3s from the latest Spoken batch.</p>
+  <div class="samples"><p class="missing">No samples ready for review yet. Check back after the next batch.</p></div>
+</section>
+<section class="section section-wide" aria-labelledby="lines-h" id="line-inventory">
+  <h2 id="lines-h">Line inventory</h2>
+  <p class="sub">Defaults to the <b>ready</b> queue (synthesized, not yet marked Good). Marking <b>Good</b> keeps the approved VotZ take in the <b>Good</b> list — nothing is replaced. Open the <b>Experimental</b> tab for parallel probes; rows with an <b>Experimental+</b> track (hotter emotion/amp) sit at the top. <b>Needs redo</b> has its own list. Unlock ear-review with your passphrase — everyone else sees read-only badges.</p>
+  <div class="list-chrome" id="list-chrome">
+    <div class="list-chrome-inner">
+      <div class="tabs" id="line-tabs" role="tablist" aria-label="Filter lines by status">
+        <button type="button" role="tab" data-filter="ready" aria-selected="true">Ready (0)</button>
+        <button type="button" role="tab" data-filter="good" aria-selected="false">Good (0)</button>
+        <button type="button" role="tab" data-filter="experimental" aria-selected="false">Experimental (0)</button>
+        <button type="button" role="tab" data-filter="redo" aria-selected="false">Needs redo (0)</button>
+        <button type="button" role="tab" data-filter="pending" aria-selected="false">Pending (62)</button>
+        <button type="button" role="tab" data-filter="keep_uk" aria-selected="false">Keep UA (0)</button>
+        <button type="button" role="tab" data-filter="all" aria-selected="false">All (62)</button>
+      </div>
+      <div class="list-vol" title="Master volume for all line players">
+        <button type="button" class="list-vol-mute" id="list-vol-mute" aria-label="Mute" aria-pressed="false">
+          <svg class="lv-icon-on" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M2 6h3l3-3v10L5 10H2V6zm8.5 2a2.5 2.5 0 0 1-1.2 2.1l.7 1.1A3.8 3.8 0 0 0 12 8a3.8 3.8 0 0 0-2-3.3l-.7 1.1A2.5 2.5 0 0 1 10.5 8z"/></svg>
+          <svg class="lv-icon-off" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" hidden><path fill="currentColor" d="M2 6h3l3-3v10L5 10H2V6zm11.1-2.1l-.7.7L14.1 6l-1.7 1.4.7.7L14.8 6.7 16.5 8l.7-.7L15.5 6l1.7-1.4-.7-.7L14.8 5.3z"/></svg>
+        </button>
+        <label class="list-vol-label" for="list-volume">Vol</label>
+        <input class="list-vol-range" id="list-volume" type="range" min="0" max="1" step="0.05" value="1" aria-label="Master volume">
+      </div>
+    </div>
+    <div class="review-chrome" id="review-chrome">
+      <div class="review-actions">
+        <span class="review-lock-state" id="review-lock-state">Review locked</span>
+        <button type="button" class="btn ghost" id="review-unlock">Unlock review</button>
+        <button type="button" class="btn ghost" id="review-lock" hidden>Lock</button>
+        <button type="button" class="btn" id="review-download" hidden>Download reviews.json</button>
+        <button type="button" class="btn ghost" id="review-clear-redo" hidden title="After regenerating audio: drop Needs redo marks and their comments so you can re-listen. Good marks stay.">Clear Needs redo</button>
+        <span class="review-save-meta" id="review-save-meta" aria-live="polite"></span>
+      </div>
+    </div>
+  </div>
+  <p class="filter-meta" id="line-count" aria-live="polite"></p>
+  <table class="lines lines-compare" id="line-table"><thead><tr><th scope="col">sid</th><th scope="col">status</th><th scope="col">ear review</th><th scope="col">compare</th></tr></thead>
+  <tbody><tr class="pending" data-sid="30986" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>30986</td><td>pending</td><td class="line-review" data-sid="30986"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 30986"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 30986"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">А? Ти давно тут?</div><div class="line-player" data-sid="30986-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 30986-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/30986.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Huh? How long have you been here?</div><div class="line-player" data-sid="30986-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 30986-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/30986.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Huh? How long have you been here?</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="30987" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>30987</td><td>pending</td><td class="line-review" data-sid="30987"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 30987"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 30987"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Гарний сьогодні день. Техніка сама ремонтується: до справи хоче!</div><div class="line-player" data-sid="30987-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 30987-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/30987.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">It’s a nice day. The tech practically fixes itself, ready for action!</div><div class="line-player" data-sid="30987-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 30987-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/30987.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">It’s a nice day. The tech practically fixes itself, ready for action!</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="30988" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>30988</td><td>pending</td><td class="line-review" data-sid="30988"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 30988"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 30988"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Ще одну справу зроблено.</div><div class="line-player" data-sid="30988-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 30988-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/30988.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Another job done.</div><div class="line-player" data-sid="30988-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 30988-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/30988.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Another job done.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="30989" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>30989</td><td>pending</td><td class="line-review" data-sid="30989"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 30989"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 30989"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Якщо все вдалося — а я тричі перевірив — генератор працюватиме без перебоїв. А значить і вентиляція теж.</div><div class="line-player" data-sid="30989-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 30989-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/30989.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">If everything works out — and I’ve triple-checked it — the generator should run smoothly. That means the ventilation will too.</div><div class="line-player" data-sid="30989-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 30989-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/30989.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">If everything works out — and I’ve triple-checked it — the generator should run smoothly. That means the ventilation will too.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="43565" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>43565</td><td>pending</td><td class="line-review" data-sid="43565"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 43565"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 43565"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Брати, у нас з&#x27;явилась велика надія. «Моноліт» зникне. Тепер назавжди.</div><div class="line-player" data-sid="43565-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 43565-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/43565.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">There is hope now, brothers. The Monolith is going to disappear. This time, for good.</div><div class="line-player" data-sid="43565-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 43565-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/43565.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">There is hope now, brothers. The Monolith is going to disappear. This time, for good.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="43566" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>43566</td><td>pending</td><td class="line-review" data-sid="43566"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 43566"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 43566"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Бродяга знає, як це зробити. І якщо ми допоможемо йому — усі разом, кожен чим зможе — усе буде так, як він задумав. Я знаю. І вірю йому.</div><div class="line-player" data-sid="43566-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 43566-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/43566.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Strider knows what he’s doing. If we all help him, however we can, everything will turn out just the way he hopes. I know it. And I have faith in him.</div><div class="line-player" data-sid="43566-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 43566-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/43566.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Strider knows what he’s doing. If we all help him, however we can, everything will turn out just the way he hopes. I know it. And I have faith in him.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="43568" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>43568</td><td>pending</td><td class="line-review" data-sid="43568"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 43568"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 43568"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Вірте й ви. Ми обов&#x27;язково повернемось. Усе обов&#x27;язково буде добре.</div><div class="line-player" data-sid="43568-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 43568-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/43568.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">You should have faith too. We’ll be back soon. Everything’s gonna be all right.</div><div class="line-player" data-sid="43568-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 43568-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/43568.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">You should have faith too. We’ll be back soon. Everything’s gonna be all right.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="50120" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>50120</td><td>pending</td><td class="line-review" data-sid="50120"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 50120"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 50120"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">М-м? Вибач, захопився.</div><div class="line-player" data-sid="50120-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 50120-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50120.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Huh? Sorry, I got a little carried away there.</div><div class="line-player" data-sid="50120-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 50120-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50120.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Huh? Sorry, I got a little carried away there.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="50121" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>50121</td><td>pending</td><td class="line-review" data-sid="50121"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 50121"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 50121"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Заходь ще — поспілкуємось.</div><div class="line-player" data-sid="50121-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 50121-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50121.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Stop by again later, okay?</div><div class="line-player" data-sid="50121-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 50121-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50121.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Stop by again later, okay?</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="50371" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>50371</td><td>pending</td><td class="line-review" data-sid="50371"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 50371"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 50371"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Ого! Ти сталкер? А брати знають, що ти тут?</div><div class="line-player" data-sid="50371-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 50371-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50371.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Whoa! Are you a stalker? Do the brothers know you’re here?</div><div class="line-player" data-sid="50371-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 50371-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50371.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Whoa! Are you a stalker? Do the brothers know you’re here?</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="50373" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>50373</td><td>pending</td><td class="line-review" data-sid="50373"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 50373"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 50373"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Справді? Добре. Слухай. У мене ось таке питання. Правда, що на Великій не буває Викидів?</div><div class="line-player" data-sid="50373-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 50373-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50373.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Really? Cool! Look, I’ve got a question. Is it true that there are no Emissions on the Mainland?</div><div class="line-player" data-sid="50373-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 50373-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50373.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Really? Cool! Look, I’ve got a question. Is it true that there are no Emissions on the Mainland?</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="50375" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>50375</td><td>pending</td><td class="line-review" data-sid="50375"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 50375"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 50375"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Кажуть, не вірте сталкерам: вони навіть один одному не вірять. А Ріхтер, виходить, не збрехав, коли мені про це розповідав.</div><div class="line-player" data-sid="50375-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 50375-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50375.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">They say you shouldn’t trust stalkers: they don’t even believe each other. And it looks like Richter wasn’t lying when he told me about this.</div><div class="line-player" data-sid="50375-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 50375-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50375.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">They say you shouldn’t trust stalkers: they don’t even believe each other. And it looks like Richter wasn’t lying when he told me about this.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="50376" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>50376</td><td>pending</td><td class="line-review" data-sid="50376"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 50376"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 50376"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">У мене від Викидів завжди таке дивне відчуття, аж сам не свій. Виходить, мені треба на Великій жити. Шкода, що я навіть звідси піти не можу.</div><div class="line-player" data-sid="50376-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 50376-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50376.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">The Emissions always make me feel kind of weird… like I’m losing myself or something. Guess I should move to the Mainland, huh? Too bad I can’t even leave the base.</div><div class="line-player" data-sid="50376-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 50376-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50376.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">The Emissions always make me feel kind of weird… like I’m losing myself or something. Guess I should move to the Mainland, huh? Too bad I can’t even leave the base.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="50378" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>50378</td><td>pending</td><td class="line-review" data-sid="50378"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 50378"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 50378"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Не знаю. Точніше, не пам&#x27;ятаю.</div><div class="line-player" data-sid="50378-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 50378-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50378.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">I don&#x27;t know. To be honest, I can&#x27;t remember it.</div><div class="line-player" data-sid="50378-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 50378-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50378.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">I don&#x27;t know. To be honest, I can&#x27;t remember it.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="50379" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>50379</td><td>pending</td><td class="line-review" data-sid="50379"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 50379"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 50379"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Ми ж забули все, що було. Ну, до того, як Моноліт замовк.</div><div class="line-player" data-sid="50379-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 50379-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50379.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">We don&#x27;t remember anything that happened before the Monolith fell silent.</div><div class="line-player" data-sid="50379-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 50379-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50379.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">We don&#x27;t remember anything that happened before the Monolith fell silent.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="50380" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>50380</td><td>pending</td><td class="line-review" data-sid="50380"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 50380"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 50380"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">То що, правда? На Великій немає Викидів?</div><div class="line-player" data-sid="50380-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 50380-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50380.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">So, is it true? There really aren’t any Emissions on the Mainland?</div><div class="line-player" data-sid="50380-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 50380-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50380.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">So, is it true? There really aren’t any Emissions on the Mainland?</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="50382" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>50382</td><td>pending</td><td class="line-review" data-sid="50382"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 50382"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 50382"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">А зі мною й словом не обмовишся?</div><div class="line-player" data-sid="50382-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 50382-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50382.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">You wouldn’t even stop to chat with me for a second?</div><div class="line-player" data-sid="50382-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 50382-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50382.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">You wouldn’t even stop to chat with me for a second?</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="50383" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>50383</td><td>pending</td><td class="line-review" data-sid="50383"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 50383"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 50383"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">«Сталкер думає лише про себе та власну вигоду. Тому він завжди один і завжди нещасний».</div><div class="line-player" data-sid="50383-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 50383-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50383.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Stalkers don’t care about anything but themselves. That’s why they’re always alone, and always miserable.</div><div class="line-player" data-sid="50383-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 50383-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50383.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Stalkers don’t care about anything but themselves. That’s why they’re always alone, and always miserable.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="50385" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>50385</td><td>pending</td><td class="line-review" data-sid="50385"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 50385"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 50385"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Вибач, сталкере, гадки не маю.</div><div class="line-player" data-sid="50385-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 50385-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50385.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Sorry, stalker, I don’t know.</div><div class="line-player" data-sid="50385-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 50385-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50385.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Sorry, stalker, I don’t know.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="50386" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>50386</td><td>pending</td><td class="line-review" data-sid="50386"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 50386"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 50386"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Я коли справою зайнятий, то не дуже навкруги розглядаюсь.</div><div class="line-player" data-sid="50386-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 50386-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50386.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">When I’m busy doing something, I get really focused on it.</div><div class="line-player" data-sid="50386-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 50386-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50386.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">When I’m busy doing something, I get really focused on it.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="50388" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>50388</td><td>pending</td><td class="line-review" data-sid="50388"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 50388"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 50388"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Ні, що ти! Бродяга нікому не забороняє уходити. І повертатися теж.</div><div class="line-player" data-sid="50388-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 50388-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50388.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Nah, that’s not it! Everyone here is free to leave or come back whenever they want.</div><div class="line-player" data-sid="50388-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 50388-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50388.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Nah, that’s not it! Everyone here is free to leave or come back whenever they want.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="50389" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>50389</td><td>pending</td><td class="line-review" data-sid="50389"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 50389"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 50389"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Просто він просив мене не йти. Сказав, що одному буде занадто небезпечно. Я вірю братові.</div><div class="line-player" data-sid="50389-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 50389-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50389.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">It’s just that Strider asked me to stay here. He says it’s too dangerous out there, and I trust my brother.</div><div class="line-player" data-sid="50389-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 50389-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50389.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">It’s just that Strider asked me to stay here. He says it’s too dangerous out there, and I trust my brother.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="50391" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>50391</td><td>pending</td><td class="line-review" data-sid="50391"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 50391"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 50391"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Що думати? Добре! У мене тут і інструменти, і станок, і електрику професор Лодочка забезпечив.</div><div class="line-player" data-sid="50391-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 50391-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50391.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">I like it. I’ve got all kinds of tools, and this machine too. Professor Lodochka got it powered up for me.</div><div class="line-player" data-sid="50391-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 50391-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50391.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">I like it. I’ve got all kinds of tools, and this machine too. Professor Lodochka got it powered up for me.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="50392" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>50392</td><td>pending</td><td class="line-review" data-sid="50392"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 50392"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 50392"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Ще би браття не сварились та Викиди трохи рідше… Але Бродяга каже, що в нас усе ще попереду.</div><div class="line-player" data-sid="50392-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 50392-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50392.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">I wish my brothers would stop arguing all the time, though… and I wish there weren’t so many Emissions. But Strider says things are going to get better.</div><div class="line-player" data-sid="50392-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 50392-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50392.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">I wish my brothers would stop arguing all the time, though… and I wish there weren’t so many Emissions. But Strider says things are going to get better.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="50394" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>50394</td><td>pending</td><td class="line-review" data-sid="50394"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 50394"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 50394"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Сталкери тут рідко бувають і надовго не затримуються. Але якщо ти затримаєшся, заходь іще: у мене багато питань.</div><div class="line-player" data-sid="50394-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 50394-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50394.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">It’s not every day stalkers come to the island, and when they do, they never stay here long. If you stick around, stop by again. I’ve got so many questions!</div><div class="line-player" data-sid="50394-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 50394-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/50394.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">It’s not every day stalkers come to the island, and when they do, they never stay here long. If you stick around, stop by again. I’ve got so many questions!</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="51570" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>51570</td><td>pending</td><td class="line-review" data-sid="51570"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 51570"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 51570"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Тепер давай на дах.</div><div class="line-player" data-sid="51570-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 51570-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/51570.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Now get to the roof.</div><div class="line-player" data-sid="51570-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 51570-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/51570.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Now get to the roof.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="51837" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>51837</td><td>pending</td><td class="line-review" data-sid="51837"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 51837"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 51837"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Роботі ваших приладів це заважати не повинно.</div><div class="line-player" data-sid="51837-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 51837-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/51837.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Your devices shouldn’t be affected by this.</div><div class="line-player" data-sid="51837-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 51837-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/51837.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Your devices shouldn’t be affected by this.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="51840" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>51840</td><td>pending</td><td class="line-review" data-sid="51840"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 51840"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 51840"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Ти знову про погане.</div><div class="line-player" data-sid="51840-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 51840-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/51840.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">You&#x27;re always bringing up the negative stuff.</div><div class="line-player" data-sid="51840-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 51840-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/51840.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">You&#x27;re always bringing up the negative stuff.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="51856" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>51856</td><td>pending</td><td class="line-review" data-sid="51856"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 51856"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 51856"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Привіт, сталкере. Це Хорс. Бачу, ти на дах поліз. Це тебе професор відправив?</div><div class="line-player" data-sid="51856-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 51856-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/51856.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Hi there, stalker. This is Khors. I see you’re going up on the roof. Did the Professor send you?</div><div class="line-player" data-sid="51856-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 51856-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/51856.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Hi there, stalker. This is Khors. I see you’re going up on the roof. Did the Professor send you?</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="51857" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>51857</td><td>pending</td><td class="line-review" data-sid="51857"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 51857"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 51857"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Не чіпай Квашку. Будь ласка. Якщо хочеш допомогти — просто антену вимкни.</div><div class="line-player" data-sid="51857-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 51857-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/51857.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Don’t touch Kvashka. Please. If you want to help, just turn the antenna off.</div><div class="line-player" data-sid="51857-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 51857-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/51857.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Don’t touch Kvashka. Please. If you want to help, just turn the antenna off.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="51997" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>51997</td><td>pending</td><td class="line-review" data-sid="51997"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 51997"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 51997"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Індуктор — це добре, сталкере, він спрямовує сигнал. Але знадобиться тобі пізніше. Спочатку треба станцію увімкнути.</div><div class="line-player" data-sid="51997-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 51997-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/51997.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">The inductor is good, stalker. It can direct the signal. But you’ll need it later. First, we need to turn the station on.</div><div class="line-player" data-sid="51997-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 51997-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/51997.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">The inductor is good, stalker. It can direct the signal. But you’ll need it later. First, we need to turn the station on.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="53848" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>53848</td><td>pending</td><td class="line-review" data-sid="53848"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 53848"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 53848"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Про Квашку.</div><div class="line-player" data-sid="53848-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 53848-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/53848.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">His name was Kvashka.</div><div class="line-player" data-sid="53848-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 53848-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/53848.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">His name was Kvashka.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="53871" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>53871</td><td>pending</td><td class="line-review" data-sid="53871"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 53871"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 53871"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Про Квашку. Дякую, що не вбив його. Я вірю, що брат не пішов назавжди. Надія є, а решта не важливо.</div><div class="line-player" data-sid="53871-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 53871-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/53871.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">His name is Kvashka. Thanks for not killing him. I don’t believe that my brother is gone for good. There’s always hope. That’s all that matters.</div><div class="line-player" data-sid="53871-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 53871-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/53871.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">His name is Kvashka. Thanks for not killing him. I don’t believe that my brother is gone for good. There’s always hope. That’s all that matters.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="53872" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>53872</td><td>pending</td><td class="line-review" data-sid="53872"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 53872"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 53872"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Кажи що хочеш, але вбив його ти. Ти не знав точно, що він не повернеться. Просто звик стріляти у все, що тебе лякає.</div><div class="line-player" data-sid="53872-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 53872-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/53872.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Say what you will, but you’re the one who killed him. You couldn’t have known for sure he’s not coming back. You’re just used to shooting at anything that scares you.</div><div class="line-player" data-sid="53872-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 53872-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/53872.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Say what you will, but you’re the one who killed him. You couldn’t have known for sure he’s not coming back. You’re just used to shooting at anything that scares you.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="53926" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>53926</td><td>pending</td><td class="line-review" data-sid="53926"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 53926"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 53926"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Ми зможемо його прослухати! На антені десь поряд Із тобою має бути панель резервного збереження.</div><div class="line-player" data-sid="53926-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 53926-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/53926.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">We can listen to it! There’s got to be a backup storage panel on the antenna near you.</div><div class="line-player" data-sid="53926-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 53926-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/53926.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">We can listen to it! There’s got to be a backup storage panel on the antenna near you.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="56256" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>56256</td><td>pending</td><td class="line-review" data-sid="56256"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 56256"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 56256"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Ми самі були в якомусь сенсі зомбованими. Раптом і його можна врятувати? Просто потрібно більше часу, а спосіб ми знайдемо. Головне, не втрачати надії.</div><div class="line-player" data-sid="56256-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 56256-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/56256.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">We used to be kind of like zombies ourselves. What if he can be saved too? We’ll find a way, just give us time. You should never give up hope.</div><div class="line-player" data-sid="56256-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 56256-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/56256.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">We used to be kind of like zombies ourselves. What if he can be saved too? We’ll find a way, just give us time. You should never give up hope.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="56258" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>56258</td><td>pending</td><td class="line-review" data-sid="56258"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 56258"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 56258"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Мабуть, у Зоні інакше сталкеру не вижити.</div><div class="line-player" data-sid="56258-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 56258-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/56258.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">I guess there’s no other way for a stalker to survive in the Zone.</div><div class="line-player" data-sid="56258-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 56258-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/56258.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">I guess there’s no other way for a stalker to survive in the Zone.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="57030" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>57030</td><td>pending</td><td class="line-review" data-sid="57030"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 57030"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 57030"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Що знову зламав?</div><div class="line-player" data-sid="57030-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 57030-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57030.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">What did you break this time?</div><div class="line-player" data-sid="57030-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 57030-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57030.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">What did you break this time?</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="57031" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>57031</td><td>pending</td><td class="line-review" data-sid="57031"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 57031"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 57031"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">І тобі гарного дня!</div><div class="line-player" data-sid="57031-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 57031-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57031.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">And you, have a good one too.</div><div class="line-player" data-sid="57031-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 57031-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57031.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">And you, have a good one too.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="57032" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>57032</td><td>pending</td><td class="line-review" data-sid="57032"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 57032"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 57032"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Даремно від справ відірвав.</div><div class="line-player" data-sid="57032-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 57032-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57032.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">You’re wasting my time.</div><div class="line-player" data-sid="57032-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 57032-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57032.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">You’re wasting my time.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="57033" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>57033</td><td>pending</td><td class="line-review" data-sid="57033"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 57033"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 57033"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Зараз усе виправимо.</div><div class="line-player" data-sid="57033-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 57033-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57033.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Now we&#x27;ll fix everything up.</div><div class="line-player" data-sid="57033-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 57033-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57033.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Now we&#x27;ll fix everything up.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="57034" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>57034</td><td>pending</td><td class="line-review" data-sid="57034"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 57034"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 57034"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Що ремонтуємо, покращуємо?</div><div class="line-player" data-sid="57034-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 57034-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57034.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Are we fixing or improving something?</div><div class="line-player" data-sid="57034-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 57034-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57034.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Are we fixing or improving something?</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="57035" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>57035</td><td>pending</td><td class="line-review" data-sid="57035"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 57035"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 57035"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Показуй залізо.</div><div class="line-player" data-sid="57035-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 57035-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57035.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Show me your scrap.</div><div class="line-player" data-sid="57035-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 57035-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57035.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Show me your scrap.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="57036" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>57036</td><td>pending</td><td class="line-review" data-sid="57036"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 57036"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 57036"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Чекай, сталкере.</div><div class="line-player" data-sid="57036-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 57036-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57036.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Hold on, stalker.</div><div class="line-player" data-sid="57036-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 57036-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57036.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Hold on, stalker.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="57037" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>57037</td><td>pending</td><td class="line-review" data-sid="57037"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 57037"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 57037"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Сталкер? Ну, якщо брати не проти… Не проти ж? Тоді можеш до мене звертатися.</div><div class="line-player" data-sid="57037-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 57037-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57037.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">A stalker, here? Well, if the brothers are okay with it… they are, right? You can come on in, then.</div><div class="line-player" data-sid="57037-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 57037-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57037.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">A stalker, here? Well, if the brothers are okay with it… they are, right? You can come on in, then.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="57038" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>57038</td><td>pending</td><td class="line-review" data-sid="57038"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 57038"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 57038"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Професор Лодочка відразу помітив мою цікавість до техніки й всьому навчив. Можеш спокійно довірити мені свої прилади.</div><div class="line-player" data-sid="57038-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 57038-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57038.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Professor Lodochka noticed my interest in tech and taught me everything. Your gadgets are safe with me.</div><div class="line-player" data-sid="57038-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 57038-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57038.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Professor Lodochka noticed my interest in tech and taught me everything. Your gadgets are safe with me.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="57039" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>57039</td><td>pending</td><td class="line-review" data-sid="57039"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 57039"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 57039"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Давай, показуй, що відремонтувати.</div><div class="line-player" data-sid="57039-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 57039-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57039.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Come on, show me what needs fixing.</div><div class="line-player" data-sid="57039-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 57039-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57039.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Come on, show me what needs fixing.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="57040" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>57040</td><td>pending</td><td class="line-review" data-sid="57040"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 57040"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 57040"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Тож спати можеш без протигаза: повітря в нас чисте. До наступного ЧП, як мінімум.</div><div class="line-player" data-sid="57040-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 57040-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57040.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">So you can sleep without a gas mask: the air is clean for now. Until the next emergency, that is.</div><div class="line-player" data-sid="57040-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 57040-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57040.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">So you can sleep without a gas mask: the air is clean for now. Until the next emergency, that is.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="57041" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>57041</td><td>pending</td><td class="line-review" data-sid="57041"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 57041"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 57041"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Завгосп завжди жаліється на нестачу ліків, приладів, їжі… Але, як на мене, не все так погано.</div><div class="line-player" data-sid="57041-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 57041-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57041.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Steward’s always complaining about not having enough meds, equipment, food… but I don’t think it’s that bad.</div><div class="line-player" data-sid="57041-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 57041-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57041.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Steward’s always complaining about not having enough meds, equipment, food… but I don’t think it’s that bad.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="57042" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>57042</td><td>pending</td><td class="line-review" data-sid="57042"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 57042"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 57042"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">І буде тільки краще! Ми з професором Лодочкою як раз над цим працюємо.</div><div class="line-player" data-sid="57042-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 57042-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57042.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">And it’s going to get even better! Professor Lodochka and I are working on it.</div><div class="line-player" data-sid="57042-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 57042-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57042.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">And it’s going to get even better! Professor Lodochka and I are working on it.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="57329" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>57329</td><td>pending</td><td class="line-review" data-sid="57329"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 57329"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 57329"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Хто ще не зіграв зі мною в «закладаюся, не відремонтуєш» — завітайте до майстерні.</div><div class="line-player" data-sid="57329-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 57329-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57329.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">If you haven&#x27;t played ‘bet you can’t fix it’ with me yet, drop by my workshop.</div><div class="line-player" data-sid="57329-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 57329-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57329.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">If you haven&#x27;t played ‘bet you can’t fix it’ with me yet, drop by my workshop.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="57359" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>57359</td><td>pending</td><td class="line-review" data-sid="57359"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 57359"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 57359"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Дуже шкода, що брати пішли. Разом було краще.</div><div class="line-player" data-sid="57359-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 57359-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57359.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">It&#x27;s a shame the brothers left. Things were better when we were all together.</div><div class="line-player" data-sid="57359-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 57359-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57359.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">It&#x27;s a shame the brothers left. Things were better when we were all together.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="57360" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>57360</td><td>pending</td><td class="line-review" data-sid="57360"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 57360"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 57360"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Я буду сумувати за Фаустом. Він завжди так цікаво розповідав — неможливо не слухати.</div><div class="line-player" data-sid="57360-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 57360-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57360.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">I&#x27;m going to miss Faust. He always told such interesting stories – it was impossible not to listen.</div><div class="line-player" data-sid="57360-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 57360-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57360.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">I&#x27;m going to miss Faust. He always told such interesting stories – it was impossible not to listen.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="57361" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>57361</td><td>pending</td><td class="line-review" data-sid="57361"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 57361"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 57361"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Ну добре, буду вірити, що вони повернуться. А до того — з чим тобі допомогти?</div><div class="line-player" data-sid="57361-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 57361-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57361.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Well, I&#x27;ll keep hoping they&#x27;ll come back. In the meantime, what can I do for you?</div><div class="line-player" data-sid="57361-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 57361-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57361.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Well, I&#x27;ll keep hoping they&#x27;ll come back. In the meantime, what can I do for you?</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="57370" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>57370</td><td>pending</td><td class="line-review" data-sid="57370"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 57370"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 57370"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Брати, я й професор, ми зробили дещо неймовірне… Завтра покажемо диво науки… що змінить наш дім!</div><div class="line-player" data-sid="57370-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 57370-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57370.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Brothers, even though I&#x27;m a professor, we&#x27;ve done something incredible… Tomorrow we&#x27;re going to show a wonder of science… that will change our home forever!</div><div class="line-player" data-sid="57370-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 57370-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/57370.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Brothers, even though I&#x27;m a professor, we&#x27;ve done something incredible… Tomorrow we&#x27;re going to show a wonder of science… that will change our home forever!</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="59653" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>59653</td><td>pending</td><td class="line-review" data-sid="59653"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 59653"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 59653"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Обирай!</div><div class="line-player" data-sid="59653-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 59653-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/59653.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Pick something!</div><div class="line-player" data-sid="59653-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 59653-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/59653.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Pick something!</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="63905" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>63905</td><td>pending</td><td class="line-review" data-sid="63905"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 63905"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 63905"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Вибір невеликий, але тобі сподобається!</div><div class="line-player" data-sid="63905-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 63905-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/63905.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">My selection is limited, but you’ll still find it worthwhile.</div><div class="line-player" data-sid="63905-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 63905-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/63905.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">My selection is limited, but you’ll still find it worthwhile.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="63906" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>63906</td><td>pending</td><td class="line-review" data-sid="63906"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 63906"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 63906"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Знижок робити не буду.</div><div class="line-player" data-sid="63906-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 63906-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/63906.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">No discounts for you.</div><div class="line-player" data-sid="63906-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 63906-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/63906.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">No discounts for you.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="70256" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>70256</td><td>pending</td><td class="line-review" data-sid="70256"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 70256"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 70256"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Вентиляція підводить. Треба щось вигадати — не хочу, щоб брати захворіли. Дивно. Зазвичай руки пам&#x27;ятають, а я... я просто роблю.</div><div class="line-player" data-sid="70256-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 70256-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/70256.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">The ventilation&#x27;s failing. I need to work something out, otherwise, my brothers can fall ill. So weird. Usually my hands know what to do and I... just trust them.</div><div class="line-player" data-sid="70256-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 70256-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/70256.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">The ventilation&#x27;s failing. I need to work something out, otherwise, my brothers can fall ill. So weird. Usually my hands know what to do and I... just trust them.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="70257" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>70257</td><td>pending</td><td class="line-review" data-sid="70257"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 70257"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 70257"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Намагався замінити клапани. Нові ледь знайшов. Не допомогло. Проте, побачив, що частина запобіжників перегоріла.</div><div class="line-player" data-sid="70257-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 70257-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/70257.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">Tried swapping the valves. It was quite a task to find the new ones. Didn&#x27;t work. But I&#x27;ve found a couple of blown fuses.</div><div class="line-player" data-sid="70257-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 70257-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/70257.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">Tried swapping the valves. It was quite a task to find the new ones. Didn&#x27;t work. But I&#x27;ve found a couple of blown fuses.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="70258" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>70258</td><td>pending</td><td class="line-review" data-sid="70258"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 70258"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 70258"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Згадав! Треба їх замінити, а потім знову перезапустити генератор. Має допомогти.</div><div class="line-player" data-sid="70258-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 70258-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/70258.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">I remembered that they need to be replaced, and then I can restart the generator. This should help.</div><div class="line-player" data-sid="70258-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 70258-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/70258.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">I remembered that they need to be replaced, and then I can restart the generator. This should help.</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr><tr class="pending" data-sid="70259" data-verdict="none" data-experimental="0" data-experimental-plus="0"><td>70259</td><td>pending</td><td class="line-review" data-sid="70259"><div class="review-ro" hidden></div><div class="review-edit" hidden><label class="review-verdict-label"><span class="visually-hidden">Verdict</span><select class="review-verdict" aria-label="Verdict for sid 70259"><option value="">—</option><option value="good">Good</option><option value="redo">Needs redo</option></select></label><textarea class="review-comment" rows="2" maxlength="500" placeholder="Comment (optional)" aria-label="Comment for sid 70259"></textarea></div></td><td class="compare"><div class="compare-grid"><div class="compare-track" data-track="Ukrainian"><div class="compare-label">Ukrainian</div><div class="compare-text">Якщо спрацює, може, я ще щось згадаю? Може, щось про себе...</div><div class="line-player" data-sid="70259-uk">
+  <button type="button" class="lp-play" aria-label="Play Ukrainian 70259-uk">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/70259.uk.mp3"></audio>
+</div></div><div class="compare-track" data-track="English (vanilla)"><div class="compare-label">English (vanilla)</div><div class="compare-text">If this works, maybe, I&#x27;ll remember more? Maybe, something about myself...</div><div class="line-player" data-sid="70259-en">
+  <button type="button" class="lp-play" aria-label="Play English (vanilla) 70259-en">
+    <svg class="lp-icon-play" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path fill="currentColor" d="M2 1.5v9l8-4.5z"/></svg>
+    <svg class="lp-icon-pause" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" hidden><path fill="currentColor" d="M2 1h3v10H2zm5 0h3v10H7z"/></svg>
+  </button>
+  <input class="lp-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span class="lp-time">0:00 / 0:00</span>
+  <audio preload="none" src="hors/audio/70259.en.mp3"></audio>
+</div></div><div class="compare-track" data-track="Voices of the Zone"><div class="compare-label">Voices of the Zone</div><div class="compare-text">If this works, maybe, I&#x27;ll remember more? Maybe, something about myself...</div><span class="line-player-empty" aria-hidden="true">—</span></div></div></td></tr></tbody></table>
+</section>
+<section class="section">
+  <h2>Continue</h2>
+  <div class="cta-row" style="margin-top:.75rem"><a class="btn ghost" href="pc.html">Skif (Player)</a><a class="btn ghost" href="rihter.html">Richter</a><a class="btn ghost" href="star.html">Scar</a><a class="btn ghost" href="strelok.html">Strelok</a><a class="btn ghost" href="brodaga.html">Strider</a><a class="btn ghost" href="faust.html">Faust</a><a class="btn ghost" href="sidorovic.html">Sidorovich</a><a class="btn ghost" href="boroda.html">Beard</a>
+    <a class="btn" href="../characters.html">Full list</a>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot" role="contentinfo">
+  Private archive · Spoken wavs on disk: 2838 ·
+  Updated <span id="gen">2026-12-15 18:01 Australia/Brisbane</span>
+  · Samples play from embedded audio · Vanilla paks untouched
+</footer>
+</div>
+</body></html>

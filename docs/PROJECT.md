@@ -54,21 +54,59 @@ Promoted 2026-12-15 from Experimental Skif probe (`en_delivery_bias_v1`) — ful
 
 See [CHARACTERS.md](CHARACTERS.md). Site UI: [`../index.html`](../index.html) (briefing), [`../characters.html`](../characters.html) (roster), [`../voice-guide.html`](../voice-guide.html) (quality rules), [`../progress/index.html`](../progress/index.html) (samples).
 
-## Later (design notes — not building yet)
+## Findings (playtest + design)
 
-Captured 2026-12-14 (Australia/Brisbane). Intent only; current ship is still full VotZ replace via `zzzz_` packs.
+Captured / updated 2026-12-15 (Australia/Brisbane).
+
+### Experimental delivery → Spoken baseline (done)
+
+- Small Skif probe (`en_delivery_bias_v1`: UA timbre lock, tighter vanilla EN cadence, calmer exag/CFG) sounded **far superior** to the first Spoken bank.
+- Promoted into `speak_all.py` and ran a full Skif re-synth (`EXAG≈0.46`, short `≈0.28`, `CFG≈0.37`, seed `+7777`). Ear feedback: new takes are **almost flawless**.
+- Parallel Experimental folder remains for A/B; main VotZ column is the promoted recipe.
+
+### Speaker identity / “uncanny” same-conversation blur (live finding)
+
+- In-game: when **two VotZ / same-family voices** share a scene (or Skif talks to another similarly processed mouth), it is hard to tell **who** is speaking even though the English is clear.
+- Theory: cocktail-party / **speaker segregation** — the brain tracks dialogue by pitch centre, chest vs head, roughness, pace, mic distance. Same TTS family + same UA-accent lock + similar energy → one “Zone mouth.” Clear words + muddy identity = uncanny.
+- Casting rule (film/dubbing): **lead needs a signature; supporting cast needs contrast.** Same accent *family* is fine; same *instrument* is not.
+- Practical directions (later):
+  - **Skif as anchor** — slightly different register, closer/drier mic feel, steadier cadence than NPCs.
+  - **NPCs spread out** — raspier/older/lighter/faster/more nasal, still English; don’t clone Skif’s profile onto partners.
+  - Keep some **vanilla EN** (and other accent banks) in the mix for contrast.
+  - Consider **other TTS families** for NPC strata so the cast doesn’t all share Chatterbox’s mouth shape (see below).
+
+### TTS families on this machine (mix candidates)
+
+| Family | Where | Role idea |
+|--------|--------|-----------|
+| **Chatterbox** | `venv` + current Spoken | Skif / VotZ spine (proven) |
+| **CosyVoice3** | `venv_cosyvoice`, `models/cosyvoice3`, earlier v5 path | Alternate UA-accent EN colour for some NPCs |
+| **Qwen3-TTS** | `venv_qwen3tts` (`qwen_tts`) | Another neural family for contrast |
+| **Seed-VC** | `models/seed-vc`, `third_party/seed-vc` | Voice-convert / mesh experiments (delivery → timbre) |
+| Vanilla game EN | shipped banks | Diaspora / foreign guns — no TTS |
+
+Still English-only in ear. Goal of mixing families is **identity separation**, not language mix.
+
+### Skif-anchor signature (planned probe)
+
+- Experiment on a few Skif lines (parallel Experimental only): treat Skif as the **cast anchor** — slightly different register, closer/drier mic feel, steadier cadence than NPCs — without replacing the current Spoken bank until ear-approved.
+- Later: NPC strata on other TTS families / accent banks so dialogue partners don’t share Skif’s instrument.
+
+## Later (design notes)
+
+Captured 2026-12-14; amended 2026-12-15 (Australia/Brisbane).
 
 ### World / immersion
 
 - Heart of Chornobyl is ~20 years after Call of Pripyat → plausible **international diaspora** in the Zone (volunteers, mercs, deserters, fortune-seekers), similar gravity to real-world foreign fighters but with artifacts instead of a front.
 - **One language in the ear:** everyone speaks **English**. No mixing Ukrainian/Russian/other languages into spoken gameplay lines — realistic multilingual would break immersion for an English playthrough.
-- Variety = **who** is speaking English (accent / voice bank), not which language they use.
+- Variety = **who** is speaking English (accent / voice bank / TTS family), not which language they use.
 
 ### Voice mix
 
 - Keep **Voices of the Zone** (authentic Ukrainian-accent English) as the local/diaspora spine.
 - Also keep **shipped vanilla English** in the mix so the Zone doesn’t sound monoculture.
-- Goal: more diversity than one casting department everywhere.
+- Goal: more diversity than one casting department — including **not** giving every NPC Skif’s mouth.
 
 ### Bandits (accent palette ideas)
 
@@ -95,10 +133,11 @@ Captured 2026-12-14 (Australia/Brisbane). Intent only; current ship is still ful
 - Each character line inventory has an **Ear review** column: Good / Needs redo + optional comment.
 - **Owner unlock** (passphrase) enables the dropdowns; everyone else sees read-only badges only.
 - Marks save in the browser; **Download reviews.json** → drop into `reviews/{speaker}.json` (e.g. `pc.json`) then rebuild/push.
-- Line tabs: **Ready** · **Good** (approved VotZ — kept) · **Experimental** (parallel upgrades only; empty until mesh exists) · **Needs redo** · Pending · Keep UA · All.
+- Line tabs: **Ready** · **Good** (approved VotZ — kept) · **Experimental** (parallel upgrades only) · **Needs redo** · Pending · Keep UA · All.
 - Marking Good does **not** replace the take and does **not** move it into Experimental.
 - After regenerating audio: unlock → **Clear Needs redo** drops redo marks + comments (Good stays) so you can re-listen and mark Good / redo again.
-- **Experimental mesh (idea, not built):** try vanilla Skif *delivery/timing* × VotZ *timbre* on Good sids; store results in `reviews/{speaker}.experimental.json` + audio beside Good for A/B — never overwrite Good/Spoken.
+- **In-game VO (now):** `pack_spoken_to_game.py --speaker pc --all-ready --deploy` → `~mods/zzzzz_VotZ_Skif_VO_*` (bulk dump of Spoken Skif). **Later:** `--only-good` once ear-review Good marks are downloaded — only all-clear lines in the pack.
+- **Experimental mesh:** first probe built (`speak_experimental.py` / `reviews/pc.experimental.json`); recipe promoted to Spoken. Further probes (Skif-anchor signature, other TTS families) stay parallel — never overwrite Good/Spoken until approved.
 
 ## Playing audio from GitHub
 

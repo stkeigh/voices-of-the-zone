@@ -8,6 +8,8 @@ Last updated: 2026-12-15 ~00:40 Australia/Brisbane
 
 **Spoken baseline (Skif re-run):** Experimental `en_delivery_bias_v1` promoted — `EXAG≈0.46`, `SHORT_LINE_EXAG≈0.28`, `CFG≈0.37`, tighter EN cadence match, seed offset `+7777`. UA timbre lock unchanged.
 
+**Casting / identity:** Same TTS family + similar UA lock across Skif and NPCs makes dialogue partners hard to tell apart (speaker segregation). Skif should stay a signature anchor; NPCs need contrast (register, mic distance, energy, or another TTS family). See PROJECT.md § Findings.
+
 ---
 
 ## 1. Goals (pass / fail)

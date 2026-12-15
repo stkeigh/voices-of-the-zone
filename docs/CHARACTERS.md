@@ -56,6 +56,13 @@ After new wavs land, refresh + push:
 ..\venv\Scripts\python.exe build_character_progress.py --push
 ```
 
+## Character page heroes
+
+Drop a still into `github_listen/assets/characters/{speaker_id}.jpg` (also `.webp` / `.png`).  
+On rebuild, that character’s page header uses it instead of the default Zone plant shot — same full-bleed treatment as the briefing hero.
+
+Example: `viktoria_doroznuk.jpg` → Viktoria Dorozhnyuk’s page.
+
 ## Live progress
 
 Open [`../progress/index.html`](../progress/index.html) (clone the repo or download the folder). The page reads `progress.json` next to it and lists each priority character: done / pending / keep-UA / samples ready to play. Rebuild after each Spoken batch so “newly available” lines show up with audio.

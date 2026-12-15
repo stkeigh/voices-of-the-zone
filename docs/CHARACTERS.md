@@ -7,9 +7,10 @@ We stopped the unbounded “speak everything” pass. Quality feedback is cleare
 | Order | Group | Speakers | Why |
 |------:|-------|----------|-----|
 | 1 | **Skif** | `pc` | Player hears this constantly |
-| 2 | **Heavily English bandits** | `general_bandits`, `gen_bandits_84696429`–`33`, `bandits`, `bandit_svory` | Vanilla EN bandit pool; high contact early game |
-| 3 | Named bandit-adjacent | `sram`, `bespredel`, … | After the generic pool |
-| later | Everyone else | — | After Skif + bandits are solid |
+| 2 | **Main characters** | Richter, Scar, Strelok, Strider, Faust, Sidorovich, Beard, Gonta, Korshunov, Dalin, Kalyna, … | Story / hub cast — each has a Skif-style listen page |
+| 3 | **Heavily English bandits** | `general_bandits`, `gen_bandits_84696429`–`33`, `bandits`, `bandit_svory` | Vanilla EN bandit pool; high contact early game |
+| 4 | **Named bandits** | `sram`, `bespredel`, `sultan`, `varan`, … | Named / quest bandits |
+| later | Everyone else | — | After Skif + main + bandits are solid |
 
 **Later (bandit diaspora accents):** mix Russian / Ukrainian (VotZ) / Albanian–Balkan / some vanilla EN — English only; sticky accent at NPC creation. Full write-up: [PROJECT.md § Later](PROJECT.md#later-design-notes--not-building-yet).
 

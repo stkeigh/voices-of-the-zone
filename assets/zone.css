@@ -297,6 +297,15 @@ a:hover {
   transform: none;
   background-position: center 55%;
 }
+.page-hero .hero-bg.hero-portrait {
+  /* Per-character still: --hero-img set inline from build */
+  background-image:
+    linear-gradient(180deg, rgba(10, 12, 8, 0.15) 0%, rgba(10, 12, 8, 0.35) 35%, rgba(10, 12, 8, 0.88) 72%, var(--void) 100%),
+    linear-gradient(90deg, rgba(10, 12, 8, 0.45), transparent 42%),
+    var(--hero-img);
+  background-position: center 22%;
+  background-size: cover;
+}
 .page-hero .hero-inner {
   position: relative;
   z-index: 1;

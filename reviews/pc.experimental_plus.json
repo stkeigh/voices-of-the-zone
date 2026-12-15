@@ -1,21 +1,147 @@
 {
   "speaker_id": "pc",
   "notes": "Parallel Experimental+ takes (hotter emotion/amp). Never replaces Good / Spoken / Experimental.",
-  "updated": "2026-12-15T02:43:39.975105+00:00",
+  "updated": "2026-12-15T04:47:40.796354+00:00",
   "lines": {
     "3761": {
       "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\3761_pc_anchor_plus.wav",
-      "method": "skif_anchor_plus",
-      "notes": "Skif-anchor Experimental+: hotter emotion (exag×1.62), cadence×0.86, -1.35 st, +4.8 dB amp, closer/drier. Parallel only.",
-      "seconds": 11.844,
-      "updated": "2026-12-15T02:41:44.255991+00:00"
+      "method": "skif_anchor_plus_v3",
+      "notes": "Skif-anchor Experimental+ v3 punch: exag×1.85, cadence×0.82, -1.15 st, +6.0 dB amp, presence 0.34. Parallel only.",
+      "seconds": 10.487,
+      "updated": "2026-12-15T03:08:15.300372+00:00"
     },
     "51306": {
       "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\51306_pc_anchor_plus.wav",
-      "method": "skif_anchor_plus",
-      "notes": "Skif-anchor Experimental+: hotter emotion (exag×1.62), cadence×0.86, -1.35 st, +4.8 dB amp, closer/drier. Parallel only.",
-      "seconds": 7.076,
-      "updated": "2026-12-15T02:43:39.974101+00:00"
+      "method": "skif_anchor_plus_v3",
+      "notes": "Skif-anchor Experimental+ v3 punch: exag×1.85, cadence×0.82, -1.15 st, +6.0 dB amp, presence 0.34. Parallel only.",
+      "seconds": 7.273,
+      "updated": "2026-12-15T03:09:08.308518+00:00"
+    },
+    "51297": {
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\51297_pc_anchor_plus.wav",
+      "method": "skif_anchor_plus_v3",
+      "notes": "Skif-anchor Experimental+ v3 punch: exag×1.85, cadence×0.82, -1.15 st, +6.0 dB amp, presence 0.34. Parallel only.",
+      "seconds": 9.029,
+      "updated": "2026-12-15T03:17:22.197534+00:00"
+    },
+    "51543": {
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\51543_pc_anchor_plus.wav",
+      "method": "skif_anchor_plus_v3",
+      "notes": "Skif-anchor Experimental+ v3 punch: exag×1.85, cadence×0.82, -1.15 st, +6.0 dB amp, presence 0.34. Parallel only.",
+      "seconds": 12.243,
+      "updated": "2026-12-15T03:23:02.563376+00:00"
+    },
+    "51566": {
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\51566_pc_anchor_plus.wav",
+      "method": "skif_anchor_plus_v3",
+      "notes": "Skif-anchor Experimental+ v3 punch: exag×1.85, cadence×0.82, -1.15 st, +6.0 dB amp, presence 0.34. Parallel only.",
+      "seconds": 13.43,
+      "updated": "2026-12-15T03:24:02.589344+00:00"
+    },
+    "57184": {
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\57184_pc_anchor_plus.wav",
+      "method": "skif_anchor_plus_v3",
+      "notes": "Skif-anchor Experimental+ v3 punch: exag×1.85, cadence×0.82, -1.15 st, +6.0 dB amp, presence 0.34. Parallel only.",
+      "seconds": 7.911,
+      "updated": "2026-12-15T03:27:34.441927+00:00"
+    },
+    "61164": {
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\61164_pc_anchor_plus.wav",
+      "method": "skif_anchor_plus_v3",
+      "notes": "Skif-anchor Experimental+ v3 punch: exag×1.85, cadence×0.82, -1.15 st, +6.0 dB amp, presence 0.34. Parallel only.",
+      "seconds": 7.58,
+      "updated": "2026-12-15T03:27:52.563918+00:00"
+    },
+    "51977": {
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\51977_pc_anchor_plus.wav",
+      "method": "skif_anchor_plus_v3",
+      "notes": "Skif-anchor Experimental+ v3 punch: exag×1.85, cadence×0.82, -1.15 st, +6.0 dB amp, presence 0.34. Parallel only.",
+      "seconds": 11.296,
+      "updated": "2026-12-15T03:32:46.022382+00:00"
+    },
+    "55307": {
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\55307_pc_anchor_plus.wav",
+      "method": "skif_anchor_plus_v3",
+      "notes": "Skif-anchor Experimental+ v3 punch: exag×1.85, cadence×0.82, -1.15 st, +6.0 dB amp, presence 0.34. Parallel only.",
+      "seconds": 8.692,
+      "updated": "2026-12-15T03:35:49.722450+00:00"
+    },
+    "51490": {
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\51490_pc_anchor_plus.wav",
+      "method": "skif_anchor_plus_v3",
+      "notes": "Skif-anchor Experimental+ v3 punch: exag×1.85, cadence×0.82, -1.15 st, +6.0 dB amp, presence 0.34. Parallel only.",
+      "seconds": 11.849,
+      "updated": "2026-12-15T03:40:48.529885+00:00"
+    },
+    "57159": {
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\57159_pc_anchor_plus.wav",
+      "method": "skif_anchor_plus_v3",
+      "notes": "Skif-anchor Experimental+ v3 punch: exag×1.85, cadence×0.82, -1.15 st, +6.0 dB amp, presence 0.34. Parallel only.",
+      "seconds": 11.185,
+      "updated": "2026-12-15T03:51:36.408405+00:00"
+    },
+    "66593": {
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\66593_pc_anchor_plus.wav",
+      "method": "skif_anchor_plus_v3",
+      "notes": "Skif-anchor Experimental+ v3 punch: exag×1.85, cadence×0.82, -1.15 st, +6.0 dB amp, presence 0.34. Parallel only.",
+      "seconds": 10.375,
+      "updated": "2026-12-15T04:01:30.435350+00:00"
+    },
+    "80727": {
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\80727_pc_anchor_plus.wav",
+      "method": "skif_anchor_plus_v3",
+      "notes": "Skif-anchor Experimental+ v3 punch: exag×1.85, cadence×0.82, -1.15 st, +6.0 dB amp, presence 0.34. Parallel only.",
+      "seconds": 9.275,
+      "updated": "2026-12-15T04:02:28.522308+00:00"
+    },
+    "80729": {
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\80729_pc_anchor_plus.wav",
+      "method": "skif_anchor_plus_v3",
+      "notes": "Skif-anchor Experimental+ v3 punch: exag×1.85, cadence×0.82, -1.15 st, +6.0 dB amp, presence 0.34. Parallel only.",
+      "seconds": 8.84,
+      "updated": "2026-12-15T04:07:16.276367+00:00"
+    },
+    "60898": {
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\60898_pc_anchor_plus.wav",
+      "method": "skif_anchor_plus_v3",
+      "notes": "Skif-anchor Experimental+ v3 punch: exag×1.85, cadence×0.82, -1.15 st, +6.0 dB amp, presence 0.34. Parallel only.",
+      "seconds": 13.239,
+      "updated": "2026-12-15T04:16:19.340271+00:00"
+    },
+    "60935": {
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\60935_pc_anchor_plus.wav",
+      "method": "skif_anchor_plus_v3",
+      "notes": "Skif-anchor Experimental+ v3 punch: exag×1.85, cadence×0.82, -1.15 st, +6.0 dB amp, presence 0.34. Parallel only.",
+      "seconds": 11.332,
+      "updated": "2026-12-15T04:18:45.926834+00:00"
+    },
+    "45326": {
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\45326_pc_anchor_plus.wav",
+      "method": "skif_anchor_plus_v3",
+      "notes": "Skif-anchor Experimental+ v3 punch: exag×1.85, cadence×0.82, -1.15 st, +6.0 dB amp, presence 0.34. Parallel only.",
+      "seconds": 11.783,
+      "updated": "2026-12-15T04:24:02.398113+00:00"
+    },
+    "45260": {
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\45260_pc_anchor_plus.wav",
+      "method": "skif_anchor_plus_v3",
+      "notes": "Skif-anchor Experimental+ v3 punch: exag×1.85, cadence×0.82, -1.15 st, +6.0 dB amp, presence 0.34. Parallel only.",
+      "seconds": 10.322,
+      "updated": "2026-12-15T04:29:10.757526+00:00"
+    },
+    "55722": {
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\55722_pc_anchor_plus.wav",
+      "method": "skif_anchor_plus_v3",
+      "notes": "Skif-anchor Experimental+ v3 punch: exag×1.85, cadence×0.82, -1.15 st, +6.0 dB amp, presence 0.34. Parallel only.",
+      "seconds": 13.439,
+      "updated": "2026-12-15T04:40:48.797846+00:00"
+    },
+    "53195": {
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\53195_pc_anchor_plus.wav",
+      "method": "skif_anchor_plus_v3",
+      "notes": "Skif-anchor Experimental+ v3 punch: exag×1.85, cadence×0.82, -1.15 st, +6.0 dB amp, presence 0.34. Parallel only.",
+      "seconds": 10.459,
+      "updated": "2026-12-15T04:47:40.794347+00:00"
     }
   }
 }

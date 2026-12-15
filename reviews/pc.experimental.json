@@ -1,49 +1,49 @@
 {
   "speaker_id": "pc",
   "notes": "Parallel experimental takes only. Never replaces Good / Spoken VotZ banks. When a Good line gets a vanilla-delivery × VotZ-timbre mesh probe, add its sid here (and audio later).",
-  "updated": "2026-12-14T14:30:40.162539+00:00",
+  "updated": "2026-12-15T00:06:23.199801+00:00",
   "lines": {
     "62492": {
-      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\62492_pc.wav",
-      "method": "en_delivery_bias_v1",
-      "notes": "UA timbre lock; tighter vanilla EN cadence; calmer exag. Parallel only.",
-      "seconds": 5.972,
-      "updated": "2026-12-14T14:30:11.479967+00:00"
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\62492_pc_anchor.wav",
+      "method": "skif_anchor_v1",
+      "notes": "Skif-anchor v1: steadier cadence, -1.2 st register, closer/drier mic EQ. Parallel only.",
+      "seconds": 5.487,
+      "updated": "2026-12-15T00:06:00.475357+00:00"
     },
     "276": {
-      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\276_pc.wav",
-      "method": "en_delivery_bias_v1",
-      "notes": "UA timbre lock; tighter vanilla EN cadence; calmer exag. Parallel only.",
-      "seconds": 1.242,
-      "updated": "2026-12-14T14:30:15.615130+00:00"
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\276_pc_anchor.wav",
+      "method": "skif_anchor_v1",
+      "notes": "Skif-anchor v1: steadier cadence, -1.2 st register, closer/drier mic EQ. Parallel only.",
+      "seconds": 2.244,
+      "updated": "2026-12-15T00:06:05.403919+00:00"
     },
     "297": {
-      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\297_pc.wav",
-      "method": "en_delivery_bias_v1",
-      "notes": "UA timbre lock; tighter vanilla EN cadence; calmer exag. Parallel only.",
-      "seconds": 1.449,
-      "updated": "2026-12-14T14:30:24.755355+00:00"
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\297_pc_anchor.wav",
+      "method": "skif_anchor_v1",
+      "notes": "Skif-anchor v1: steadier cadence, -1.2 st register, closer/drier mic EQ. Parallel only.",
+      "seconds": 1.593,
+      "updated": "2026-12-15T00:06:09.161266+00:00"
     },
     "273": {
-      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\273_pc.wav",
-      "method": "en_delivery_bias_v1",
-      "notes": "UA timbre lock; tighter vanilla EN cadence; calmer exag. Parallel only.",
-      "seconds": 0.703,
-      "updated": "2026-12-14T14:30:32.212159+00:00"
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\273_pc_anchor.wav",
+      "method": "skif_anchor_v1",
+      "notes": "Skif-anchor v1: steadier cadence, -1.2 st register, closer/drier mic EQ. Parallel only.",
+      "seconds": 0.911,
+      "updated": "2026-12-15T00:06:13.137746+00:00"
     },
     "289": {
-      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\289_pc.wav",
-      "method": "en_delivery_bias_v1",
-      "notes": "UA timbre lock; tighter vanilla EN cadence; calmer exag. Parallel only.",
-      "seconds": 1.186,
-      "updated": "2026-12-14T14:30:35.789234+00:00"
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\289_pc_anchor.wav",
+      "method": "skif_anchor_v1",
+      "notes": "Skif-anchor v1: steadier cadence, -1.2 st register, closer/drier mic EQ. Parallel only.",
+      "seconds": 1.275,
+      "updated": "2026-12-15T00:06:16.267486+00:00"
     },
     "294": {
-      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\294_pc.wav",
-      "method": "en_delivery_bias_v1",
-      "notes": "UA timbre lock; tighter vanilla EN cadence; calmer exag. Parallel only.",
-      "seconds": 1.68,
-      "updated": "2026-12-14T14:30:40.156731+00:00"
+      "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\294_pc_anchor.wav",
+      "method": "skif_anchor_v1",
+      "notes": "Skif-anchor v1: steadier cadence, -1.2 st register, closer/drier mic EQ. Parallel only.",
+      "seconds": 1.71,
+      "updated": "2026-12-15T00:06:23.193795+00:00"
     }
   }
 }

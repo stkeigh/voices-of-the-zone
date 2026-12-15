@@ -136,6 +136,22 @@
 
     function apply() {
       var shown = 0;
+      var tbody = rows.length ? rows[0].parentNode : null;
+      // When browsing Experimental, float Experimental+ rows to the top.
+      if (tbody && statusFilter === "experimental") {
+        var plus = [];
+        var rest = [];
+        rows.forEach(function (tr) {
+          if (tr.getAttribute("data-experimental-plus") === "1") plus.push(tr);
+          else rest.push(tr);
+        });
+        plus.concat(rest).forEach(function (tr) {
+          tbody.appendChild(tr);
+        });
+        rows = Array.prototype.slice.call(
+          document.querySelectorAll("#line-table tbody tr[data-sid]")
+        );
+      }
       rows.forEach(function (tr) {
         var match = rowMatches(tr);
         tr.hidden = !match;
@@ -152,7 +168,7 @@
           statusFilter === "good"
             ? "marked Good (approved VotZ — kept)"
             : statusFilter === "experimental"
-              ? "Experimental (upgrades; Good untouched)"
+              ? "Experimental (Experimental+ at top)"
               : statusFilter === "redo"
                 ? "Needs redo"
                 : statusFilter === "ready"

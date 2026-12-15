@@ -7,8 +7,8 @@
 <title>Sidorovich — Voices of the Zone</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="../assets/zone.css?v=charhero2">
-<script defer src="../assets/site.js?v=charhero2"></script>
+<link rel="stylesheet" href="../assets/zone.css?v=charhero3">
+<script defer src="../assets/site.js?v=charhero3"></script>
 </head>
 <body class="zone" data-speaker="sidorovic">
 <div class="fog" aria-hidden="true"></div>
@@ -59,17 +59,17 @@
 </section>
 <section class="section section-wide" aria-labelledby="lines-h" id="line-inventory">
   <h2 id="lines-h">Line inventory</h2>
-  <p class="sub">Defaults to the <b>ready</b> queue (synthesized, not yet marked Good). Marking <b>Good</b> keeps the approved VotZ take in the <b>Good</b> list — nothing is replaced. Open the <b>Experimental</b> tab for parallel probes; rows with an <b>Experimental+</b> track (hotter emotion/amp) sit at the top. <b>Needs redo</b> has its own list. Unlock ear-review with your passphrase — everyone else sees read-only badges.</p>
+  <p class="sub">Defaults to <b>All</b> while this character has no synthesized Ready queue — UK/EN baselines still play below. Marking <b>Good</b> keeps the approved VotZ take in the <b>Good</b> list — nothing is replaced. Open the <b>Experimental</b> tab for parallel probes; rows with an <b>Experimental+</b> track (hotter emotion/amp) sit at the top. <b>Needs redo</b> has its own list. Unlock ear-review with your passphrase — everyone else sees read-only badges.</p>
   <div class="list-chrome" id="list-chrome">
     <div class="list-chrome-inner">
-      <div class="tabs" id="line-tabs" role="tablist" aria-label="Filter lines by status">
-        <button type="button" role="tab" data-filter="ready" aria-selected="true">Ready (0)</button>
+      <div class="tabs" id="line-tabs" role="tablist" aria-label="Filter lines by status" data-default-filter="all">
+        <button type="button" role="tab" data-filter="ready" aria-selected="false">Ready (0)</button>
         <button type="button" role="tab" data-filter="good" aria-selected="false">Good (0)</button>
         <button type="button" role="tab" data-filter="experimental" aria-selected="false">Experimental (0)</button>
         <button type="button" role="tab" data-filter="redo" aria-selected="false">Needs redo (0)</button>
         <button type="button" role="tab" data-filter="pending" aria-selected="false">Pending (145)</button>
         <button type="button" role="tab" data-filter="keep_uk" aria-selected="false">Keep UA (0)</button>
-        <button type="button" role="tab" data-filter="all" aria-selected="false">All (145)</button>
+        <button type="button" role="tab" data-filter="all" aria-selected="true">All (145)</button>
       </div>
       <div class="list-vol" title="Master volume for all line players">
         <button type="button" class="list-vol-mute" id="list-vol-mute" aria-label="Mute" aria-pressed="false">
@@ -2425,7 +2425,7 @@
 
 <footer class="site-foot" role="contentinfo">
   Private archive · Spoken wavs on disk: 4334 ·
-  Updated <span id="gen">2026-12-15 23:55 Australia/Brisbane</span>
+  Updated <span id="gen">2026-12-16 00:59 Australia/Brisbane</span>
   · Samples play from embedded audio · Vanilla paks untouched
 </footer>
 </div>

@@ -1,21 +1,21 @@
 {
   "speaker_id": "pc",
   "notes": "Parallel Experimental+ takes (hotter emotion/amp). Never replaces Good / Spoken / Experimental.",
-  "updated": "2026-12-15T02:35:32.368856+00:00",
+  "updated": "2026-12-15T02:43:39.975105+00:00",
   "lines": {
     "3761": {
       "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\3761_pc_anchor_plus.wav",
       "method": "skif_anchor_plus",
-      "notes": "Skif-anchor Experimental+: hotter emotion (exag×1.38), cadence×0.9, -1.55 st, +3.2 dB amp, closer/drier. Parallel only.",
-      "seconds": 12.32,
-      "updated": "2026-12-15T02:35:11.630801+00:00"
+      "notes": "Skif-anchor Experimental+: hotter emotion (exag×1.62), cadence×0.86, -1.35 st, +4.8 dB amp, closer/drier. Parallel only.",
+      "seconds": 11.844,
+      "updated": "2026-12-15T02:41:44.255991+00:00"
     },
     "51306": {
       "wav": "D:\\Stalker2_VoiceMod_Work\\v5_cosyvoice\\spoken_all\\experimental\\51306_pc_anchor_plus.wav",
       "method": "skif_anchor_plus",
-      "notes": "Skif-anchor Experimental+: hotter emotion (exag×1.38), cadence×0.9, -1.55 st, +3.2 dB amp, closer/drier. Parallel only.",
-      "seconds": 7.02,
-      "updated": "2026-12-15T02:35:32.368856+00:00"
+      "notes": "Skif-anchor Experimental+: hotter emotion (exag×1.62), cadence×0.86, -1.35 st, +4.8 dB amp, closer/drier. Parallel only.",
+      "seconds": 7.076,
+      "updated": "2026-12-15T02:43:39.974101+00:00"
     }
   }
 }

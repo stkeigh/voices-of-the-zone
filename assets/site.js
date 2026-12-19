@@ -420,7 +420,7 @@
         }, 0);
         if (saveMeta) {
           saveMeta.textContent =
-            "Downloaded — drop into github_listen/reviews/" + speaker + ".json then rebuild/push";
+            "Downloaded — drop the reviews file into github_listen/reviews/ then rebuild/push";
         }
       });
     }

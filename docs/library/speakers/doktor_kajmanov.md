@@ -2,6 +2,8 @@
 
 Spoken inventory: 97 lines across E10–E14 main quests. Ukrainian name: доктор Кайманов / Доктор. English localization: Dr. Kaymanov / the Doctor. Ukrainian voice: Oleksandr Hannochenko (credits / Fandom). English voice: Kevin Clarke (credits / Fandom). Fandom gives the initial B. Kaymanov.
 
+Lore status: substantial. Returning Doctor of *Shadow of Chernobyl*, revealed here as Kaymanov. Ending fates are path-dependent.
+
 Tag key: **confirmed lore** = public game/wiki/credits or a line in this inventory. **inferred from this character's lines** = reading of the spoken text. **uncertain** = not settled by the sources checked.
 
 ## Origin and role
@@ -43,7 +45,7 @@ He speaks in parables: caged dogs, a free dog, a fish that thinks a tank is an o
 
 **Confirmed lore / inventory:**
 
-- Old colleague/rival: Valentyn Dalin and the other pod researchers.
+- Old colleague/rival: Valentyn Dalin, whom he names as leader of C-Consciousness and as the Representative’s current image. Later lines also address “Dalin” about Noosphere surgery; **uncertain** whether every late “Dalin” is Valentyn or Dmytro.
 - Old companion: Strelok, now distant.
 - Practical contact: Sidorovich, for X-3 rumors.
 - Later path figures: Dmytro Dalin, the Representative, Strider.

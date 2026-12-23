@@ -1,47 +1,79 @@
-# spica — Needle
+# Needle (`spica`)
 
-**Lore status:** thin on public biography. Role is confirmed: Malachite medic. Wiki page is a stub. This dossier is built mainly from his lines.
-**Inventory:** 60 lines; 376.0 s; mean 6.27 s. Quest groups: `VO_RSQ09` (34), `VO_Malahit_Hub` (26). 59 synthesize, 1 keep Ukrainian (sigh).
+Spoken inventory: 60 lines. Quest groups: `VO_RSQ09` (34), `VO_Malahit_Hub` (26). Ukrainian nickname implied by id `spica`; public English name: Needle. Voice actors: unconfirmed.
 
-## Identity
+Lore status: **thin**. Fandom page is a stub. Role is confirmed: Malachite medic. This dossier is built mainly from his lines.
 
-- **Confirmed lore:** Speaker id `spica`; public English name Needle, STC Malachite medic. He heals, sells medical stock, and gives “A Commission from Needle.”
-- **Line evidence:** He examines Skif like a patient, talks about Scorcher brain effects, wants a SIRCAA transfer, and mentions Dr. Kryvenko, Professor Ozersky, and Viktoria Dorozhnyuk. He says escaped patients underwent “certain procedures.”
+Tag key: **confirmed lore** = public game/wiki or a line in this inventory. **inferred from this character's lines** = reading of the spoken text. **uncertain** = not settled by the sources checked.
 
-## Confirmed lore
+## Origin and role
 
-- Malachite medic and repeatable job giver: mutant culls, artifact fetches, package runs, rebooting field gear, killing escaped test subjects.
-- He studies Scorcher effects and regrets the Scorcher was shut down as a research opportunity, while calling it no longer a threat.
-- He is preparing for SIRCAA once it is rebuilt.
+**Confirmed lore** (Fandom; inventory): Needle is the STC Malachite medic. He heals, sells medical stock, and gives repeatable jobs: mutant culls, artifact fetches, package runs, rebooting field gear, and killing escaped test subjects.
 
-## Line inference
+**Confirmed lore** (inventory): he studies Scorcher effects, regrets the Scorcher was shut down as a research opportunity, and says he has requested a transfer to SIRCAA once it is rebuilt. He mentions Dr. Kryvenko, Professor Ozersky, and Viktoria Dorozhnyuk.
 
-- Clinical, dry, slightly amoral. He jokes that more deaths mean more research material, “no offense.”
-- He wants classified work kept quiet and will pay from his own stash.
+**Uncertain:** real name, age, and the exact nature of the “procedures” escaped patients underwent.
+
+## What he wants in the Zone
+
+**Inferred from this character's lines:** research time, SIRCAA, and a breakthrough before the transfer. He wants mutants thinned so he can work. He wants classified jobs kept quiet.
+
+## Moral compass
+
+**Inferred from this character's lines:**
+
+- Curiosity outruns bedside warmth. He jokes that more deaths mean more research material, “no offense.”
+- He will pay from his own stash if funding fails.
+- He asks Skif to kill escaped patients, humanely if possible, but swiftly.
 - Reputation changes the bedside manner: favorite patient vs “I won’t miss you.”
-- He is ambitious and blocked by mutants, funding, and bureaucracy.
-
-## Uncertainty
-
-- Real name beyond Needle / Spica is not in the lines.
-- Exact nature of the “procedures” is not specified.
-- Public wiki has no background section.
+- A bad-rep heal line jokes that a well-fixed patient needs no anesthesia.
 
 ## Psychology
 
-Field scientist in a medic’s coat. Curiosity outruns bedside warmth. He is useful, paid, and not fully safe.
+**Inferred from this character's lines:** field scientist in a medic’s coat. Ambitious, blocked by mutants, funding, and bureaucracy. Dry, slightly amoral, useful, and not fully safe.
 
-## Voice
+## How he speaks to Skif
 
-Measured: median F0 ~133 Hz (p25 107, p75 174); centroid ~1749 Hz; RMS ~0.043.
+**Inferred from this character's lines:** exam-room questions first, then research talk. He uses `сталкере` rarely and never uses Skif’s name in this inventory. He checks light reaction and cognition, then says Skif will live if he stays out of Prypiat and the Scorcher stays off.
 
-Delivery: exam-room questions, then research talk. Bad-rep heal line is a dark joke about anesthesia.
+## Allies, rivals, factions
 
-TTS direction: adult male, mid pitch, dry clinical tone. Not a kindly village doctor.
+**Confirmed lore / inventory:**
 
-## Sources
+- STC Malachite.
+- Aspirant contact who wants Kryvenko lecture notes.
+- Kryvenko: hoped-for patron.
+- Ozersky: Dorozhnyuk gathers research materials under his orders.
+- Ward: he says they understand that science needs flexibility.
 
-- Inventory CSV
-- https://stalker.fandom.com/wiki/Needle (stub)
-- https://stalker.fandom.com/wiki/A_Commission_from_Needle
-- Lore is thin; lines are the main source
+## Speech habits
+
+From this inventory:
+
+- 59 spoken lines. Median about 5.3 s and 9 tokens. Pace about 1.72 tokens/second.
+- Clinical diction, then a dark joke.
+- 1 keep-UA line: a heavy sigh.
+
+Paraphrased examples:
+
+- He examines Skif like a patient and says cognitive function seems intact.
+- He says it is a shame the Scorcher was shut down, because the brain changes were unique.
+- He says escaped patients underwent certain procedures and are dangerous.
+- He asks Skif to keep a classified job between them.
+- He says he has requested a transfer to SIRCAA once it is rebuilt.
+
+## Voice direction (Ukrainian performance)
+
+- **Register:** probe median near 133 Hz, p25 107, p75 175. Adult male, mid pitch. Spectral centroid is dark (~1749 Hz); keep the voice dry, not bright.
+- **Pace:** exam-room brisk. Research talk can lengthen.
+- **Warmth:** thin. “Favorite patient” is a joke with a clipboard.
+- **Threat:** clinical, not shouted.
+- **Accent notes:** educated Ukrainian, medic diction, dry humor.
+- **Acting notes:** do not play him as a kindly village doctor. Play a researcher who happens to stitch stalkers.
+
+## Unconfirmed or weakly sourced
+
+- Voice actors.
+- Real name.
+- Exact procedures.
+- Public wiki has no background section. Lore is thin; lines are the main source.

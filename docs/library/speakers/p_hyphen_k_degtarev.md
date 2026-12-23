@@ -2,13 +2,15 @@
 
 Spoken inventory: 118 lines. Quest groups: `VO_E14_MQ01` (83), `VO_E14_MQ02` (26), `VO_E14_Bossfight_Korshunov` (5), `VO_Yanov_Hub` (4). Ukrainian name: Дегтярьов. English localization: Degtyarev. Ukrainian voice / model: Serhii Strelnikov (Fandom). English voice: Robert Orr (Fandom).
 
+Lore status: substantial. Returning *Call of Pripyat* protagonist. This inventory covers Yaniv/Prypiat Corps command, not the full Fairway campaign.
+
 Tag key: **confirmed lore** = public game/wiki/credits or a line in this inventory. **inferred from this character's lines** = reading of the spoken text. **uncertain** = not settled by the sources checked.
 
 ## Origin and role
 
 **Confirmed lore** (Fandom): Alexander / Oleksandr Degtyarev is the *Call of Pripyat* protagonist, born in Prypiat in 1978, later an SSU undercover major. After Fairway he was promoted to colonel and returned to the Zone. In *Heart of Chornobyl* he leads the Corps from Yaniv and holds the Prypiat approaches.
 
-**Confirmed lore** (inventory): he introduces himself as Degtyarev, commander of the Corps. He calls the Enerhetyk Palace of Culture the last Prypiat outpost where his men can rest. He says that in a way he was born in this city and will die here if he has to.
+**Confirmed lore** (inventory): he introduces himself as Degtyarev, commander of the Corps. He calls the Enerhetyk Palace of Culture the last Prypiat outpost where his men can rest. He says that in a way he was born in this city and will die here if he has to. Ukrainian SID 66056 says the Laundromat was the military HQ during Fairway and that he was one of those men; the English inventory string omits “I was one of them.”
 
 **Uncertain from this inventory:** the full Fairway biography is series lore, not retold in these 118 lines.
 
@@ -54,7 +56,7 @@ On a hostile path he says the Corps will not help and that Skif may stay only fo
 
 From this inventory:
 
-- 111 spoken lines. Median about 3.8 s and 5 tokens. Shortest talker in this batch. Pace about 1.63 tokens/second.
+- 111 spoken lines. Median about 3.8 s and 5 tokens. Pace about 1.63 tokens/second. Voronin’s spoken median is shorter still (about 3.2 s); Degtyarev is among the most clipped talkers in this batch.
 - Command barks, sector numbers, radio sitreps.
 - A few longer lines when he explains Fairway, the Foundation, or Harpy’s injury.
 - 7 keep-UA lines: hit reactions, death breath.

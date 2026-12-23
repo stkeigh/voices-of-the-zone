@@ -1,48 +1,92 @@
-# doktor_krivenko — Dr. Kryvenko
+# Dr. Kryvenko (`doktor_krivenko`)
 
-**Lore status:** moderate to substantial (story scientist; public pages are thinner than the inventory).
-**Inventory:** 90 lines; 773.1 s; mean 8.59 s. Quest groups: `VO_E05_MQ05` (49), `VO_E06_MQ01` (26), plus Icarus, SIRCAA, and late-game lines. All 90 marked synthesize English.
+Spoken inventory: 90 lines. Quest groups: `VO_E05_MQ05` (49), `VO_E06_MQ01` (26), `VO_E08_MQ03` (6), `VO_E16_MQ01` (6), `VO_E05_MQ02` (3). Ukrainian name: доктор Кривенко. English localization: Dr. Kryvenko. Voice actors: unconfirmed in the credits lists checked.
 
-## Identity
+Lore status: story scientist with a documented plot role. Public biography pages are thin; most character detail is from his own lines.
 
-- **Confirmed lore:** SIRCAA scientist. He tells Skif he heads the joint Cryptobiology and Psi-Medicine Laboratory and rarely leaves SIRCAA except for special fieldwork. Public guides place him at Camp Icarus during “Like a Moth to a Flame,” in conflict with Captain Senkevych.
-- **Line evidence:** He meets Skif at Icarus, reads psi-signatures, identifies a modified Monolith psi-beacon, and later treats the injured Korshunov. He says Agatha promised him a research-center directorship.
+Tag key: **confirmed lore** = public game/wiki or a line in this inventory. **inferred from this character's lines** = reading of the spoken text. **uncertain** = not settled by the sources checked.
 
-## Confirmed lore
+## Origin and role
 
-- At Icarus he investigates unknown psi-exposure among Ward soldiers and asks Skif for antenna readings.
-- He identifies Lt. Shterev’s psi-signature as nearly identical to former Monolithians and points toward Echo Station.
-- He clashes with Senkevych over dosage, antennas, and competence, while still calling the captain’s concern for his men understandable.
-- At SIRCAA he explains a spatial anomaly in Cryptobiology, restricted special projects, and Aegis lockdown.
-- He describes Ward psi-tolerance experiments: only Korshunov adapted. He later monitors Korshunov’s spine injury and class-5 protection.
+**Confirmed lore** (inventory): he introduces himself as Dr. Kryvenko, head of the joint Cryptobiology and Psi-Medicine Laboratory. He says he rarely leaves SIRCAA except when a special project needs fieldwork.
 
-## Line inference
+**Confirmed lore** (walkthroughs; inventory): at Camp Icarus he investigates unknown psi-exposure among Ward soldiers, asks Skif for antenna readings, identifies a modified Monolith psi-beacon, and ties Lt. Shterev’s psi-signature to former Monolithians. He later treats Colonel Korshunov’s spine injury and describes Ward psi-tolerance trials in which only Korshunov adapted.
 
-- Precise, slightly condescending toward stalkers, proud of clearance and method.
-- He can be dryly funny (“even a stalker could understand”).
-- He is career-minded: SIRCAA politics, Kryvenko vs Dalin/Korshunov, Agatha’s promised post.
-- He is willing to let a patient get worse to diagnose the cause, which reads as clinical rather than cruel in his own words.
+**Confirmed lore** (inventory, Ward late path): he says Agatha promised him the directorship of a research center.
 
-## Uncertainty
+**Uncertain:** given name, age, and life before SIRCAA. The lines do not give them.
 
-- Full given name is not in the inventory.
-- Public wiki page is a stub; biography beyond role and quests is thin.
-- Whether he survives every ending is not established by these lines.
+## What he wants in the Zone
+
+**Inferred from this character's lines:** usable data, clearance, and a career peak. He wants psi-signatures, antenna readings, and living subjects he can study. He wants SIRCAA politics settled in his favor: Dalin and Korshunov may argue, but he says the Institute is in capable hands and that the final call is not theirs.
+
+**Confirmed lore:** on the late Ward path he says this is the most important day of his career and that class-5 protection made the moment possible.
+
+## Moral compass
+
+**Inferred from this character's lines:**
+
+- Method outranks comfort. He says a patient sometimes has to get worse before the cause is clear, and that the situation is under his control.
+- He will not double a dose without warning about cumulative effects.
+- He respects Senkevych’s care for his men, then calls the captain under-qualified for the psi problem.
+- He threatens Senkevych’s Ward career if the equipment is damaged.
+- He treats Skif as a useful field hand, not as a colleague. He asks how to explain a psi-signature so even a stalker could understand.
 
 ## Psychology
 
-Institutional scientist. Data first, field risk second. He respects results more than rank, but he still wants status. Late lines show open ambition.
+**Inferred from this character's lines:**
 
-## Voice
+- Institutional pride. Clearance is a wall: not even Dr. Dalin has access to some lab material.
+- Dry superiority, with a crack when he is hurt: “I need a goddamn medkit.”
+- Clinical curiosity about Skif’s own psi-signature.
+- Late ambition is open. The courtesy stays; the hunger for the promised post is audible.
 
-Measured: median F0 ~126 Hz (p25 106, p75 154); centroid ~2466 Hz; RMS ~0.040.
+## How he speaks to Skif
 
-Delivery: lecture cadence, careful qualifiers, then a sharper tone when Senkevych or Skif wastes time. Defeat line is unusually crude (“goddamn medkit”), so the polish can crack.
+**Inferred from this character's lines:** first as a doctor checking headaches at Icarus, then as a lab head giving coordinates, then as a man who already knows Skif from Icarus. He uses `сталкере` and `Скіфе`. He lectures, then cuts the lecture short because Skif is a stalker, not a scientist.
 
-TTS direction: adult male scientist, mid pitch, clean diction, slightly cool. Not a field stalker.
+He asks Skif to hurry before Senkevych does something brave and foolish. After the work he can say working with Skif is a pleasure.
 
-## Sources
+## Allies, rivals, factions
 
-- Inventory CSV
-- ScreenRant antenna-choice guide; NamuWiki character notes
-- Public medic/scientist listings
+**Confirmed lore / inventory:**
+
+- Institution: SIRCAA. Lab: Cryptobiology and Psi-Medicine.
+- Field conflict: Captain Senkevych and Lt. Shterev at Icarus.
+- Patient / test subject: Colonel Korshunov.
+- Colleagues: Echo Station researchers; Professor Hermann on spatial anomalies.
+- Patron, late path: Agatha.
+- Needle at Malachite names Kryvenko as a scientist whose lecture notes are worth an artifact. That is Needle’s line, not Kryvenko’s.
+
+## Speech habits
+
+From this inventory:
+
+- 90 spoken lines, all marked for English synthesis. Median about 8.7 s and 15 tokens. Pace about 1.64 tokens/second: unhurried lecture cadence.
+- Questions are common (19 lines). Exclamations are few (8 lines).
+- Qualifiers: unknown origin, unknown power, for now unidentified.
+- Combat/pain lines drop the polish.
+
+Paraphrased examples:
+
+- He asks a stalker at Icarus how he feels, then says Monolith influence is impossible because he would have noticed.
+- He calls the recovered device old Monolith tech with recent modifications.
+- He says Shterev’s psi-signature is almost identical to those of former Monolithians.
+- He says only Korshunov adapted to the rising psi doses.
+- He says Agatha promised him a research-center directorship.
+
+## Voice direction (Ukrainian performance)
+
+- **Register:** probe median near 126 Hz, p25 106, p75 154. Adult male scientist, mid pitch, not a field growl.
+- **Pace:** measured. Keep the long explanations intelligible. Do not rush the qualifiers.
+- **Warmth:** thin. Courtesy is professional. Real heat is status and method.
+- **Threat:** bureaucratic, not shouted. The career threat to Senkevych is calm.
+- **Accent notes:** educated Ukrainian, lab diction, slightly cool. Keep the dry joke about stalkers. Ukrainian `г` stays Ukrainian.
+- **Acting notes:** three rooms. Icarus: clinician and investigator. SIRCAA: clearance and protocol. Late Ward path: career triumph, still precise.
+
+## Unconfirmed or weakly sourced
+
+- Voice actors.
+- Full given name.
+- Whether he survives every ending: not settled by these 90 lines.
+- Public wiki coverage of his biography is a stub; do not invent a civilian past.

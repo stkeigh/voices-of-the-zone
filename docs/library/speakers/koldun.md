@@ -2,6 +2,8 @@
 
 Spoken inventory: 120 lines. Quest groups include `VO_RSQ01`, `VO_Zalesie_Hub`, `VO_E07_SQ01`, `VO_SQ01`, and `VO_E02_MQ03`. Ukrainian name: Колдун; one prop line calls the bar Мольфар. English localization: Warlock. Voice actors: unconfirmed in the credits lists checked.
 
+Lore status: moderate. Public wiki confirms the Zalissya bartender role and the Cordon/Sphere backstory. Life before the Cordon is not given.
+
 Tag key: **confirmed lore** = public game/wiki or a line in this inventory. **inferred from this character's lines** = reading of the spoken text. **uncertain** = not settled by the sources checked.
 
 ## Origin and role

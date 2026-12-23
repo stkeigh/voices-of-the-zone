@@ -1,50 +1,79 @@
-# temnyj — Dark
+# Dark (`temnyj`)
 
-**Lore status:** substantial for the X-3 plot; civilian past is still thin.
-**Inventory:** 57 lines; 436.7 s; mean 7.66 s. All `VO_E11_MQ01`. 54 synthesize, 3 keep Ukrainian.
+Spoken inventory: 57 lines, all `VO_E11_MQ01`. Ukrainian name: Темний. English localization: Dark. Voice actors: unconfirmed.
 
-## Identity
+Lore status: substantial for the X-3 plot. Civilian past is still thin.
 
-- **Confirmed lore:** Dark (Темний), Cordon stalker who knows Lab X-3. Public Ukrainian wiki and walkthroughs: Sidorovich sends Skif to him; he guides the lab; Strelok later reveals him as a S.T.A.L.K.E.R. program agent tasked to kill Strelok; his mind is destroyed by psi “TVs.” A Neurolaboratory archive profile exists (`Dark's Profile`).
-- **Line evidence:** He bargains with Skif, says the lab map is in his head, and that one lock cannot be opened without him. He showed Sidorovich Oasis documents, then became unwelcome in the village. He says the Oasis names are code, not stalker fairy tales.
+Tag key: **confirmed lore** = public game/wiki or a line in this inventory. **inferred from this character's lines** = reading of the spoken text. **uncertain** = not settled by the sources checked.
 
-## Confirmed lore
+## Origin and role
 
-- Hiding in a tunnel camp; mercenaries hunt him.
-- Joint venture into X-3 with Skif: stash pickup, decoder, blast doors, pseudo-giant fight.
-- He does not explain personal motives: “why” is personal; their relationship is business.
-- He remembers a childhood cap-gun Mauser when shooting starts.
+**Confirmed lore** (stalker.wiki; walkthroughs): Dark is a Cordon stalker who knows Lab X-3. Sidorovich sends Skif to him. He guides the lab. Strelok later reveals him as a S.T.A.L.K.E.R. program agent tasked to kill Strelok; his mind is destroyed by psi “TVs.” A Neurolaboratory archive profile exists.
+
+**Confirmed lore** (inventory): he bargains with Skif, says the lab map is in his head, and that one lock cannot be opened without him. He showed Sidorovich Oasis documents, then became unwelcome in the village. He says the Oasis names are code, not stalker fairy tales.
+
+**Uncertain:** whether he knows he is an agent. His own 57 lines do not confess it. Real name is not given. Tattoo and PDA “Kill Strelok” are public/document lore, not spoken here.
+
+## What he wants in the Zone
+
+**Inferred from this character's lines:** the lab, the decoder, and a living partner who can open doors. He says “why” is personal and their relationship is business. He wants to be indispensable.
+
+## Moral compass
+
+**Inferred from this character's lines:**
+
+- Deals are deals. He corrects Skif if the bargain changes.
+- He does not believe in luck, then admits Skif seems to attract it.
 - He once did guerrilla work against the Ward and got bored of it.
 - He thinks Scar looked familiar and nodded at him like an old acquaintance.
 
-## Line inference
-
-- Cool, ironic, controlling. He likes being indispensable.
-- He is amused by luck and by Skif’s usefulness.
-- Combat lines are sharp and practical.
-- The agent reveal is not spoken by him in these 57 lines; it comes from Strelok / documents. His own lines still read as a man who believes he is choosing.
-
-## Uncertainty
-
-- Whether he knows he is an agent is not settled by his own dialogue.
-- Real name is not given.
-- Tattoo and PDA “Kill Strelok” are public/document lore, not spoken here.
-
 ## Psychology
 
-Professional survivor with a hidden program. On the surface: dealmaker, lab guide, dry humor. Underneath, public plot says the will is not fully his.
+**Inferred from this character's lines:** cool, ironic, controlling. Combat lines are sharp and practical. He remembers a childhood cap-gun Mauser when shooting starts. On the surface he believes he is choosing. Public plot says the will is not fully his.
 
-## Voice
+## How he speaks to Skif
 
-Measured: median F0 ~130 Hz (p25 113, p75 166); centroid ~4166 Hz; RMS ~0.041.
+**Inferred from this character's lines:** dry, slightly mocking, then practical in the lab. He uses `Скіфе` five times. He asks who the unknown gunslinger is. He says cleanup first, the rest can wait.
 
-Delivery: mid-low, dry, slightly mocking. Radio lines stay controlled even when pinned down.
+## Allies, rivals, factions
 
-TTS direction: adult male, mid pitch, cool and economical. Not a raving agent.
+**Confirmed lore / inventory:**
 
-## Sources
+- Temporary partner: Skif.
+- Former contact: Sidorovich, then unwelcome.
+- Hunters: mercenaries.
+- Old acquaintance?: Scar.
+- Plot reveal: Strelok / documents, not Dark’s own confession in this inventory.
 
-- Inventory CSV
-- https://stalker.wiki/article/temnyi
-- Gamepressure / Game8 Legends of the Zone walkthroughs
-- Fandom documents list: Dark’s Profile
+## Speech habits
+
+From this inventory:
+
+- 54 spoken lines. Median about 6.7 s and 10 tokens. Pace about 1.50 tokens/second.
+- Economical. Radio lines stay controlled even when pinned down.
+- 3 keep-UA lines.
+
+Paraphrased examples:
+
+- He says the lab is a joint venture and the map is in his head.
+- He says one lock cannot be opened without him, even with a decoder.
+- He says Oasis names are code, and stalkers invented the rest.
+- He says guerrilla work against the Ward bored him to tears.
+- He says Scar’s face looked familiar, and Scar nodded like an old pal.
+
+## Voice direction (Ukrainian performance)
+
+- **Register:** probe median near 130 Hz, p25 113, p75 166. Adult male, mid pitch, cool.
+- **Pace:** economical. Do not play him as a raving agent.
+- **Warmth:** thin. Partnership is professional.
+- **Threat:** quiet. Indispensability is the leverage.
+- **Accent notes:** contemporary Ukrainian, dry irony, lab-guide precision.
+- **Acting notes:** dealmaker and guide. The agent reveal belongs to later plot, not to a sudden change in these lines.
+
+## Unconfirmed or weakly sourced
+
+- Voice actors.
+- Real name.
+- Whether he knows he is an agent.
+- Tattoo / PDA: document lore, not spoken here.
+- Civilian past is thin.

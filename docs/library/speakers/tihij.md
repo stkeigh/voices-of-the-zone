@@ -1,47 +1,80 @@
-# tihij — Quiet
+# Quiet (`tihij`)
 
-**Lore status:** moderate for role, thin for biography. Public wiki page is mostly stub plus trade tables. Character comes mainly from his lines.
-**Inventory:** 63 lines; 469.7 s; mean 7.46 s. Quest groups: `VO_NoonBase_Hub` (32), `VO_SQ06` (31). All synthesize English.
+Spoken inventory: 63 lines. Quest groups: `VO_NoonBase_Hub` (32), `VO_SQ06` (31). Ukrainian name: Тихий. English localization: Quiet. Voice actors: unconfirmed.
 
-## Identity
+Lore status: **thin** for biography. Fandom page is a stub plus trade tables. Role is documented. Character comes mainly from his lines.
 
-- **Confirmed lore:** Former Noontider who left Wild Island and runs Quiet’s Camp, the trader post south of the Shelter. Quest: “A Light at the End of the Tunnel.” Public NamuWiki notes a flashy look and a self-interested streak; those appearance claims are not in the inventory.
-- **Line evidence:** He says Strider promised him a shop at the base, then Strider and Faust fought and the trade ban stayed. He left, worked as a courier, and now lives for today. He does not care who he was before Monolith.
+Tag key: **confirmed lore** = public game/wiki or a line in this inventory. **inferred from this character's lines** = reading of the spoken text. **uncertain** = not settled by the sources checked.
 
-## Confirmed lore
+## Origin and role
 
-- Noontide trader who broke away to trade with outsiders.
-- He asks Skif to recover a portable psi-installation from the Cordon for Sidorovich, because such devices are banned at Noontide.
-- After Faust takes half the island he expands his customer base and stays close because Noontiders still sneak over.
+**Confirmed lore** (Fandom; inventory): he is a former Noontider who left Wild Island and trades at Quiet’s Camp south of the Shelter. He gives “A Light at the End of the Tunnel.”
 
-## Line inference
+**Confirmed lore** (inventory): he says Strider promised him a shop at the base, then Strider and Faust fought and the trade ban stayed. He left, worked as a courier after Monolith fell, and now lives for today. He does not care who he was before Monolith.
 
-- Easy, chatty, commercial, a little slippery.
-- He presents himself as honest work for a fair price, then sells banned Monolith leftovers as souvenirs.
-- He likes people and connections; trade is how he stays human after Monolith.
+**Uncertain:** pre-Monolith identity. He says he does not know and does not care. NamuWiki describes a flashy look and a selfish streak; appearance is not in the inventory.
+
+## What he wants in the Zone
+
+**Inferred from this character's lines:** a shop, customers, and a life that is today. He wants the portable psi-installation recovered from the Cordon for Sidorovich, because such devices are banned at Noontide. After Faust takes half the island he expands his customer base and stays close because Noontiders still sneak over.
+
+## Moral compass
+
+**Inferred from this character's lines:**
+
+- He presents honest work for a fair price.
+- He sells banned Monolith leftovers as souvenirs.
 - He is disappointed rather than vengeful if Skif lies about the payment.
-
-## Uncertainty
-
-- Gender: Ukrainian first-person forms in the lines are masculine. One public wiki summary used “she”; that conflicts with the Ukrainian text. Treat Quiet as male unless a later source overrides the lines.
-- Pre-Monolith identity is unknown even to him.
-- Fate after Noontide is re-brainwashed is unclear in public notes.
+- He likes people and connections. Trade is how he stays human after Monolith.
 
 ## Psychology
 
-Survivor of a cult who chose commerce over belonging. Cheerful surface, practical ethics. He wants a life that is “today,” not Faust’s yesterday or Strider’s tomorrow.
+**Inferred from this character's lines:** survivor of a cult who chose commerce over belonging. Cheerful surface, practical ethics. Faust was yesterday; Strider was tomorrow; Quiet wants today.
 
-## Voice
+Ukrainian first-person forms are masculine (`я повівся`, `я пішов`). Treat Quiet as male unless a later source overrides the lines.
 
-Measured: median F0 ~117 Hz (p25 103, p75 137); centroid ~2629 Hz; RMS ~0.042.
+## How he speaks to Skif
 
-Delivery: friendly shop talk, radio mic-check, light jokes. Not a soldier bark.
+**Inferred from this character's lines:** friendly shop talk, radio mic-check, light jokes. He uses `сталкере` and once `Скіфе`. He calls himself Quiet in the third person once, then corrects: that is him.
 
-TTS direction: adult male, mid-low, relaxed, slightly playful. Keep the trader smile; do not make him mystical.
+## Allies, rivals, factions
 
-## Sources
+**Confirmed lore / inventory:**
 
-- Inventory CSV
-- https://stalker.fandom.com/wiki/Quiet
-- Wild Island / Quiet’s Camp wiki
-- Biography is thin; lines carry the dossier
+- Former Noontide. Left after the trade ban.
+- Client: Sidorovich.
+- Missing courier: Peat / Торф.
+- Neighbors: Zalissya traders and “the lady from the Swamps.”
+- Jumper later treats Quiet as a man who left Noontide and became a trader.
+
+## Speech habits
+
+From this inventory:
+
+- 63 spoken lines. Median about 7.6 s and 14 tokens. Pace about 1.88 tokens/second: easy, chatty.
+- Questions are common (19 lines).
+- Shop lines are short. Origin talk is longer.
+
+Paraphrased examples:
+
+- He says Faust lived in yesterday and Strider only saw tomorrow.
+- He says Strider promised him a shop, and he fell for it.
+- He asks Skif to fetch a psi-installation from the Cordon and leave it with Sidorovich.
+- He says life is only today, which is why he left.
+- After Faust’s split he says he is building a customer base.
+
+## Voice direction (Ukrainian performance)
+
+- **Register:** probe median near 117 Hz, p25 103, p75 137. Adult male, mid-low, relaxed.
+- **Pace:** conversational, slightly playful. Not a soldier bark.
+- **Warmth:** commercial smile. Not mystical.
+- **Threat:** almost none. A bad-reputation line is a shrug.
+- **Accent notes:** colloquial Ukrainian, trader ease, former Noontide vocabulary without sermon.
+- **Acting notes:** keep the trader smile. The psi-lamp job should sound like business, not cult talk.
+
+## Unconfirmed or weakly sourced
+
+- Voice actors.
+- Appearance claims from NamuWiki.
+- Fate after Noontide is re-brainwashed: public notes say the camp loses safe-zone status; Quiet’s own fate is unclear.
+- Biography is thin; lines carry the dossier.

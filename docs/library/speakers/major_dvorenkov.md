@@ -1,49 +1,89 @@
-# major_dvorenkov — Major Dvoryankov
+# Major Dvoryankov (`major_dvorenkov`)
 
-**Lore status:** moderate. Public mentions exist; no full biography page was found. Most of this dossier is from his own lines.
-**Inventory:** 66 lines; 506.9 s; mean 7.68 s. Quest groups: `VO_Himzavod_Hub` (37), `VO_E14_MQ01` (16), `VO_E14_MQ02` (6), plus a few earlier Ward missions. All synthesize English.
+Spoken inventory: 66 lines. Quest groups: `VO_Himzavod_Hub` (37), `VO_E14_MQ01` (16), `VO_E14_MQ02` (6), plus earlier Ward missions. Ukrainian name: майор Дворянков. English spellings vary: Dvoryankov / Dvorenkov. Voice actors: unconfirmed in the credits lists checked.
 
-## Identity
+Lore status: moderate. Public walkthroughs place him as Chemical Plant garrison commander. No full biography page was found. Most character detail is from his own lines.
 
-- **Confirmed lore:** Ward major. Public walkthroughs place him as Chemical Plant garrison commander; Japanese wiki notes he later supports the Prypiat expedition on Korshunov’s orders and can die underground depending on path. Ukrainian/English spellings vary: Dvorenkov / Dvoryankov / Дворянков.
-- **Line evidence:** He enforces Chemical Plant rules, later announces “Major Dvoryankov in command,” and in Prypiat is exhausted, short of men, and uneasy about sending soldiers to buy a stalker time.
+Tag key: **confirmed lore** = public game/wiki or a line in this inventory. **inferred from this character's lines** = reading of the spoken text. **uncertain** = not settled by the sources checked.
 
-## Confirmed lore
+## Origin and role
 
-- Chemical Plant hub officer: discipline first, specialists for specific requests, colonel’s trust.
-- He issues Emission shelter orders.
-- He dismisses Zone “ghost” stories after a SIRCAA acoustician blamed an old vent.
-- He criticizes Senkevych after Icarus losses, later says evacuating Icarus was necessary.
-- After Korshunov is down he inherits death notifications and says half the files are stamped KIA.
-- In Prypiat he reports being squeezed between Monolith and the Corps, with too few medics and reserves.
+**Confirmed lore** (walkthroughs; inventory): he is a Ward major at the Chemical Plant. He enforces Korshunov’s order that leaving the plant is forbidden, receives equipment for the colonel, and later announces that Major Dvoryankov is in command.
 
-## Line inference
+**Confirmed lore** (inventory): after Korshunov is down he inherits death notifications, including Senkevych and Tkachenko, and says half the personnel files are stamped killed in action. In Prypiat he reports being squeezed between Monolith and the Corps, short of medics and reserves.
 
-- Professional, tired, loyal to the colonel even when he hates the order.
-- He cares about his men more than about Skif, and says so.
-- He can be dryly grateful after a successful fight, then immediately practical.
-- Dying line is unfinished: “They’re… still around…”
+**Uncertain:** pre-Zone career, age, and family. The lines do not give them. NamuWiki says that at the end of the game he can be released to the Prypiat expedition; treat that as secondary until checked against the build in use.
 
-## Uncertainty
+## What he wants in the Zone
 
-- Pre-Zone career, age, and family are not in the lines.
-- Whether he dies on a given playthrough is path-dependent.
-- No dedicated English wiki biography was found; treat public plot placement as secondary to the inventory.
+**Inferred from this character's lines:** a disciplined garrison, living soldiers, and orders carried out. He wants Skif useful and quiet. He wants the Ward not to look weak after the SIRCAA failure. He wants Monolith finished, then Duty and Freedom sorted if they break the treaty.
+
+**Confirmed lore:** he cares about his men more than about Skif, and says so.
+
+## Moral compass
+
+**Inferred from this character's lines:**
+
+- Discipline first. Initiative is welcome only inside an order, without stalker improvisation.
+- Ghost stories are stupidity until a SIRCAA acoustician blames an old vent.
+- Senkevych is an idiot for waving a gun instead of using his head; later he says evacuating Icarus was necessary.
+- A Ward soldier does not question orders. He still hates sending men to die to buy a stalker time.
+- He hopes the colonel knows what he is doing. If not, he asks what is left for him.
 
 ## Psychology
 
-Staff officer under attrition. Pride in Ward discipline, fear of looking weak after SIRCAA, grief he does not know how to deliver to families. He is not a fanatic; he is a man running out of people.
+**Inferred from this character's lines:**
 
-## Voice
+- Staff officer under attrition. Pride in Ward procedure, fear of looking weak.
+- Grief he does not know how to deliver: he does not want to open the filing cabinet, and he does not know what to tell the families.
+- Exhaustion in Prypiat: he needs sleep, then asks what Skif wants.
+- Loyalty is obedience with a private complaint. He is a good soldier, and he says so.
 
-Measured: median F0 ~132 Hz (p25 113, p75 151); centroid ~3110 Hz; RMS ~0.045.
+## How he speaks to Skif
 
-Delivery: officer cadence, numbered briefings, radio formality. Later Prypiat lines are hoarser in content if not proven in acoustics: sleep-deprived, bitter, still obedient.
+**Inferred from this character's lines:** as a civilian contractor under watch. He uses `сталкере` and `Скіфе`. Early talk is briefing language: get to the point, about-face, discipline. Later he is frank that he has no time to babysit Skif. After Faust falls he can thank Skif for avenging the men.
 
-TTS direction: adult male military, mid pitch, clear consonants, little slang except when exhausted.
+On a hostile path he says he warned Skif, and that his men will keep Skif in their sights because it is the colonel’s order.
 
-## Sources
+## Allies, rivals, factions
 
-- Inventory CSV
-- Neoseeker Chemical Plant walkthrough; Japanese STALKER 2 character wiki
-- Lines themselves for command change, Icarus, and Prypiat
+**Confirmed lore / inventory:**
+
+- Ward. Commander: Colonel Korshunov.
+- Garrison: Chemical Plant. Technician contact mentioned in early Ward lines.
+- Rivals in Prypiat: Monolith, the Corps, and Spark, whom he cannot spare men to watch.
+- Icarus: Senkevych, whom he criticizes, then later defends the evacuation.
+- Duty and Freedom: he notes they are fighting again despite the treaty.
+
+## Speech habits
+
+From this inventory:
+
+- 66 spoken lines. Median about 7.5 s and 11 tokens. Pace about 1.49 tokens/second: slower officer cadence.
+- Emission orders are repeated and numbered. Hub talk is short.
+- Late Prypiat lines get longer, bitter, and profane.
+- Dying line is unfinished: “They’re… still around…”
+
+Paraphrased examples:
+
+- He tells Skif that here discipline comes first.
+- He says the colonel trusts Skif, and that Skif should not disappoint either of them.
+- He says Senkevych should think with his head, not wave a gun.
+- He says half the files are stamped killed in action.
+- In Prypiat he says he is sending men to die to buy time for a stalker.
+
+## Voice direction (Ukrainian performance)
+
+- **Register:** probe median near 132 Hz, p25 113, p75 151. Adult male officer, mid pitch. Spectral centroid is bright (~3110 Hz); keep consonants clear.
+- **Pace:** steady, a little slower than the hub traders. Briefings should land. Prypiat lines can sag with fatigue without becoming a whisper.
+- **Warmth:** rare. Thanks after a successful fight are short, then practical.
+- **Threat:** procedural. He will put a man in a cell; he will not monologue.
+- **Accent notes:** Ukrainian military, contemporary. Keep the rank formality. Avoid Russian-series bark pastiche.
+- **Acting notes:** three gears. Plant: quartermaster-officer. After command change: tired inheritor of the dead. Prypiat: sleepless, obedient, privately furious.
+
+## Unconfirmed or weakly sourced
+
+- Voice actors.
+- Pre-Zone biography.
+- Exact death staging: path-dependent; the unfinished dying line is in this inventory.
+- NamuWiki’s late-game Prypiat expedition note.

@@ -1,48 +1,80 @@
-# dzamper — Jumper
+# Jumper (`dzamper`)
 
-**Lore status:** moderate. Side-quest character with a public Ukrainian write-up; English wiki is thinner.
-**Inventory:** 60 lines; 684.2 s; mean 11.40 s; longest line 26.36 s. Mostly `VO_SQ10` (57) plus 3 E07 audiolog lines. All synthesize English.
+Spoken inventory: 60 lines. Mostly `VO_SQ10` (57), plus 3 E07 audiolog lines. Ukrainian name: Джампер. English localization: Jumper. Voice actors: unconfirmed.
 
-## Identity
+Lore status: moderate. Side-quest character with a public Ukrainian write-up. English wiki is thinner.
 
-- **Confirmed lore:** Noontider at the Waste Processing Station. Quest “Shift Change”: SOS after a controller attack; partner Bluish / Sinukh is down. Public Ukrainian wiki: after Dubny sends mercenary Hog to silence witnesses, Jumper leaves Noontide with Bluish and joins Quiet.
-- **Line evidence:** He begs Skif to kill the thing in the basement, refuses Dubny’s order to abandon Bluish, and later says living at Quiet’s is easier to breathe.
+Tag key: **confirmed lore** = public game/wiki or a line in this inventory. **inferred from this character's lines** = reading of the spoken text. **uncertain** = not settled by the sources checked.
 
-## Confirmed lore
+## Origin and role
 
-- Waste-station shift worker who believed recycling waste was a way to clean the Zone.
-- Controller / psi attack: brothers shoot each other; only he and Bluish get out.
-- Dubny tells him to leave Bluish; he stays and broadcasts SOS.
-- After the rescue, Hog arrives with orders to kill them. Jumper defends Skif.
-- He then denounces Dubny, explains that Noontide used to be Monolith, and decides to leave.
+**Confirmed lore** (stalker.wiki; inventory): he is a Noontider at the Waste Processing Station. Quest “Shift Change”: SOS after a psi attack; partner Bluish / Синюх is down. He begs Skif to kill the thing in the basement, refuses Dubny’s order to abandon Bluish, and later leaves Noontide.
 
-## Line inference
+**Confirmed lore** (inventory): after the rescue, mercenaries arrive. Jumper defends Skif, denounces Dubny, explains that Noontide used to be Monolith, and decides to leave. Later he says living at Quiet’s is easier to breathe, and that he is learning artifacts.
 
-- Frightened, loyal, talkative under stress. Long breathless explanations.
-- Brotherhood matters more to him than leadership slogans.
-- He is naive about Dubny until the mercenaries arrive, then bitter.
-- After leaving he is lighter: learning artifacts, proud of a “light hand.”
+**Confirmed lore** (stalker.wiki): Quiet looted his stash, so he pays coupons instead. His lines say they are not allowed in and he pays coupons. The wiki names the mercenary Hog; that name is not spoken in these lines.
 
-## Uncertainty
+**Uncertain:** real name and pre-Monolith life.
 
-- Real name is not given.
-- Whether Quiet looted his stash is in the Ukrainian wiki; his lines say they are not allowed in and he pays coupons instead.
-- Pre-Monolith life is unknown.
+## What he wants in the Zone
+
+**Inferred from this character's lines:** Bluish alive, the basement creature dead, and a life that does not require Dubny’s slogans. After leaving he wants to hunt artifacts and live like a person.
+
+## Moral compass
+
+**Inferred from this character's lines:**
+
+- Brotherhood outranks leadership. He will not leave Bluish.
+- He believed recycling waste was a way to clean the Zone, then doubts it.
+- After the mercenaries he says Dubny and Strider can go to hell.
+- He is grateful to Skif and defends him.
 
 ## Psychology
 
-Gentle Noontider whose faith in the group breaks on one betrayal. Fear, then loyalty, then a small new freedom.
+**Inferred from this character's lines:** frightened, loyal, talkative under stress. Long breathless explanations. Naive about Dubny until the mercenaries arrive, then bitter. After leaving he is lighter and proud of a “light hand.”
 
-## Voice
+## How he speaks to Skif
 
-Measured: median F0 ~185 Hz (p25 119, p75 226); centroid ~4324 Hz; RMS ~0.039. Wide pitch range; distress raises the top.
+**Inferred from this character's lines:** SOS first, then pleading quest talk, then calmer camp talk. He uses `сталкере`. He offers a stash code, then coupons. He answers questions only after the monster is dead.
 
-Delivery: panicked SOS, long pleading quest talk, later calmer camp talk. Mean line length is high.
+## Allies, rivals, factions
 
-TTS direction: younger adult male, mid-high when afraid, earnest rather than comic.
+**Confirmed lore / inventory:**
 
-## Sources
+- Partner: Bluish / Синюх.
+- Supervisor: North / Північ, who has the basement key.
+- Noontide security: Dubny. Leader: Strider.
+- Later host: Quiet.
+- Enemy: the basement creature; later Dubny’s hired guns.
 
-- Inventory CSV
-- https://stalker.wiki/article/dzhamper
-- Game8 Jumper location / Shift Change
+## Speech habits
+
+From this inventory:
+
+- 60 spoken lines. Median about 10.2 s and 14 tokens. Pace about 1.32 tokens/second: slow because the lines are long and breathless. Longest line about 26 s.
+- High exclamation count (19 lines). SOS repeats.
+- Later camp lines are shorter and lighter.
+
+Paraphrased examples:
+
+- He radios that the station is under attack and Bluish cannot be woken.
+- He says Dubny told him to leave Bluish and come to base, and that he stayed.
+- He begs Skif to kill the thing downstairs.
+- He tells the mercenaries to leave the loner alone because Skif killed the beast.
+- At Quiet’s he says the air is easier to breathe.
+
+## Voice direction (Ukrainian performance)
+
+- **Register:** probe median near 185 Hz, p25 119, p75 226. Wide pitch range; distress raises the top. Younger adult male, mid-high when afraid.
+- **Pace:** breathless in the SOS, slower when explaining. Later camp talk can lighten.
+- **Warmth:** loyal, earnest, not comic.
+- **Threat:** almost none. Fear is the engine.
+- **Accent notes:** colloquial Ukrainian, Noontide “brother” diction, then freer loner speech.
+- **Acting notes:** three gears. Panic. Loyalty. Small new freedom.
+
+## Unconfirmed or weakly sourced
+
+- Voice actors.
+- Real name.
+- Mercenary name Hog: wiki, not spoken here.
+- Pre-Monolith life.

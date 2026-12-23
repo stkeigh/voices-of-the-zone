@@ -2,6 +2,8 @@
 
 Spoken inventory: 127 lines. Quest groups: `VO_E08_SQ01` (92), `VO_E08_MQ03` (34), `VO_E08_EQ03` (1). Ukrainian name: аспірант Щерба. English localization: Shcherba. Ukrainian and English voice actors: unconfirmed in the credits lists checked.
 
+Lore status: public Fandom page is a stub. Role and quest plot are documented in walkthroughs; personal biography beyond Malachite and Dvupalov is thin. Most character detail below is from his own lines.
+
 Tag key: **confirmed lore** = public game/wiki or a line in this inventory. **inferred from this character's lines** = reading of the spoken text. **uncertain** = not settled by the sources checked.
 
 ## Origin and role

@@ -1,0 +1,22 @@
+# ivan_kurgan
+
+Compact remaining-cast profile. Built only from `speaker_roster.csv` and `voice_inventory.csv` lines. Inference is labeled. No invented backstory.
+
+- **Line count:** 1 inventory lines (1 unique English lines)
+- **Average original duration:** 3.57s
+- **Role:** Named quest speaker. Inference from id `ivan_kurgan`, quest groups (E05_SQ04), and line content. No biography beyond the lines.
+- **Speech manner:** medium conversational lines; mostly clean wording.
+- **Who they address:** the player or nearby NPCs; no strong named addressee in the lines.
+- **Voice direction:** Zone field voice matching the line register. Stay with what the lines support; do not add accent, age, or biography that the text does not show.
+
+## Evidence
+
+- Quest groups: VO_E05_SQ04 (1)
+- Sample lines:
+  - "I got nothing to say to you. Talk to the Paw."
+
+## Inference notes
+
+- Role, affiliation, and voice direction are inferences from speaker id, quest groups, and wording.
+- Rank titles in the id (sergeant, doctor, professor, and so on) are treated as role labels, not as a full biography.
+- Do not add motives, relationships, or history that the lines do not state.

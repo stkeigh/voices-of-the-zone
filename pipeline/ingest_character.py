@@ -33,6 +33,22 @@ def cosine_similarity(a: np.ndarray, b: np.ndarray) -> float:
     return float(np.dot(a, b) / (na * nb))
 
 
+def glottis_supports_source_lang(glottis_bin: str) -> bool:
+    """Return True if the installed `glottis` CLI binary advertises `--source-lang`."""
+    try:
+        proc = subprocess.run(
+            [glottis_bin, "--help"],
+            capture_output=True,
+            text=True,
+            check=False,
+            timeout=10,
+        )
+        combined = f"{proc.stdout}\n{proc.stderr}"
+        return "--source-lang" in combined
+    except OSError:
+        return False
+
+
 def read_wav_mono_f32(path: Path) -> Tuple[np.ndarray, int]:
     """Read 16-bit, 24-bit, or 32-bit PCM WAV into mono float32 in [-1.0, 1.0]."""
     with wave.open(str(path), "rb") as wf:
@@ -199,18 +215,11 @@ def ingest_character_bundle(
     glottis_profile_path = char_dir / f"{speaker_id}.glottis"
 
     if glottis_bin and kept:
-        subprocess.run(
-            [
-                glottis_bin,
-                "--clone",
-                str(kept[0].path),
-                "--source-lang",
-                "uk",
-                "--save-profile",
-                str(glottis_profile_path),
-            ],
-            check=True,
-        )
+        cmd = [glottis_bin, "--clone", str(kept[0].path)]
+        if glottis_supports_source_lang(glottis_bin):
+            cmd.extend(["--source-lang", "uk"])
+        cmd.extend(["--save-profile", str(glottis_profile_path)])
+        subprocess.run(cmd, check=True)
 
     bundle = CharacterBundle(
         speaker_id=speaker_id,
